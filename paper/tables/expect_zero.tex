@@ -1,0 +1,24 @@
+\begin{table}[tbp]
+\caption{\label{stab:expect_zero}Expected and found: the best possible decoder near zero noise, on ordinary runs, and in qubits. Several values stand in the order of the first column; bold: outside of what was written; $\dagger$: outside on the favorable side.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lll}
+quantity & expected & found \\
+\colrule
+\multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{Near zero noise: matching over the best possible decoder, at odd distances in the limit $p\to0$ (Table~\ref{stab:doubtful}); before, circuit B, $Z$, $d=3$ to 7 had been looked at}}} \\[1pt]
+\cell{0.52\textwidth}{circuit B, $Z$: $d=9$; $d=8$} & \cell{0.20\textwidth}{9.7--10.7; 8.0--8.9} & \cell{0.21\textwidth}{{\boldmath\textbf{11.5}}; 8.7} \\[1pt]
+\cell{0.52\textwidth}{circuit A, $X$, $d=3$ to 9: factor per step of two; largest deviation from their mean in \%} & \cell{0.20\textwidth}{1.80--2.30; $\le6.0$} & \cell{0.21\textwidth}{{\boldmath\textbf{2.04 to 2.35}}; {\boldmath\textbf{7.0}}} \\[1pt]
+\cell{0.52\textwidth}{circuit B, $X$, $d=3$ to 7: factor per step of two} & \cell{0.20\textwidth}{1.80--2.30} & \cell{0.21\textwidth}{1.89 to 2.09} \\[1pt]
+\cell{0.52\textwidth}{from the shortest paths of the circuit, less $0.25/d$: circuit A, $d=11$; 13; circuit B, $d=11$; 13} & \cell{0.20\textwidth}{27.5--31.0; 62.0--72.0; 21.5--24.5; 46.0--54.0} & \cell{0.21\textwidth}{30.4; 66.1; {\boldmath\textbf{25.4}}; 53.2} \\[1pt]
+\cell{0.52\textwidth}{the factor per step of two rises: $d=9$ to 11 and 11 to 13 in circuit A; the same in circuit B} & \cell{0.20\textwidth}{$\ge2.10$; $\ge2.20$; $\ge2.10$; $\ge2.20$} & \cell{0.21\textwidth}{2.23; {\boldmath\textbf{2.17}}; 2.20; {\boldmath\textbf{2.09}}} \\[1pt]
+\colrule \multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{The decoder in three steps on ordinary runs, circuit B; before, its speed and its errors in short trials at $d=5$, 9 and 13}}} \\[1pt]
+\cell{0.52\textwidth}{0.2\,\%, $d=5$ to 11: distance from the published rates in standard errors, largest} & \cell{0.20\textwidth}{$<3.0$} & \cell{0.21\textwidth}{1.0} \\[1pt]
+\cell{0.52\textwidth}{errors of correlated matching over its errors, 0.2\,\%, $d=5$, 7, 9} & \cell{0.20\textwidth}{1.45--1.65; 1.70--1.95; 1.85--2.25} & \cell{0.21\textwidth}{1.56; 1.84; 2.16} \\[1pt]
+\cell{0.52\textwidth}{mean time over that of correlated matching: 0.2\,\%, $d=9$, 11, 13; 0.1\,\%, $d=9$, 13} & \cell{0.20\textwidth}{$\le1.30$; $\le0.90$; $\le0.70$; $\le1.40$; $\le0.80$} & \cell{0.21\textwidth}{{\boldmath\textbf{1.40}}; 0.72; 0.63; 1.18; 0.66} \\[1pt]
+\cell{0.52\textwidth}{no other decoder makes fewer errors in the same runs where it makes 100 or more} & \cell{0.20\textwidth}{all} & \cell{0.21\textwidth}{7 of 7} \\[1pt]
+\colrule \multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{What any decoder can save, in \% of the qubits, circuit A; known: $D=7$, and at 0.1\,\% $D=9$ and 11}}} \\[1pt]
+\cell{0.52\textwidth}{0.1\,\%: against matching at $D=9$ to 17; against correlated matching at $D=9$ to 13} & \cell{0.20\textwidth}{35--39; 9--15} & \cell{0.21\textwidth}{36 to 38; 12 to 13} \\[1pt]
+\cell{0.52\textwidth}{against matching from $D=9$ on: at 0.05\,\%; at 0.2\,\%} & \cell{0.20\textwidth}{28--34; 42--48} & \cell{0.21\textwidth}{30 to 32; 46 to 46} \\[1pt]
+\end{tabular}
+\end{ruledtabular}
+\end{table}

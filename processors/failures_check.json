@@ -1,0 +1,61 @@
+{
+ "d": 5,
+ "rounds": 5,
+ "p": 0.003,
+ "runs": 1000000,
+ "rows": [
+  {
+   "decoder": "matching",
+   "failures": 3318,
+   "with odds": 3000,
+   "error rate": 0.003318,
+   "left": 0.5048498962978507,
+   "left.se": 0.007968013935616906,
+   "limit": 0.0016750919559162687,
+   "limit.se": 3.930179363559566e-05
+  },
+  {
+   "decoder": "matching with correlations",
+   "failures": 2431,
+   "with odds": 2431,
+   "error rate": 0.002431,
+   "left": 0.689045356343367,
+   "left.se": 0.0080074602319125,
+   "limit": 0.0016750692612707253,
+   "limit.se": 3.9155193013723365e-05
+  },
+  {
+   "decoder": "matching, last layer not seen",
+   "failures": 86783,
+   "with odds": 3000,
+   "error rate": 0.086783,
+   "left": 0.019006043568162507,
+   "left.se": 0.0022531760134603214,
+   "limit": 0.0016494014789758468,
+   "limit.se": 0.0001956175176661093
+  },
+  {
+   "decoder": "matching, all weights the same",
+   "failures": 6230,
+   "with odds": 3000,
+   "error rate": 0.00623,
+   "left": 0.26835089114766264,
+   "left.se": 0.007091386825883716,
+   "limit": 0.0016718260518499384,
+   "limit.se": 4.899438832243025e-05
+  },
+  {
+   "decoder": "always 0",
+   "failures": 153976,
+   "with odds": 3000,
+   "error rate": 0.153976,
+   "left": 0.010888566414958039,
+   "left.se": 0.0016006495385974186,
+   "limit": 0.0016765779023095791,
+   "limit.se": 0.0002464986458125606
+  }
+ ],
+ "counted": 1711,
+ "mean": 0.001673942196188052,
+ "chi2": 0.019402570729235014
+}

@@ -1,0 +1,434 @@
+{
+ "what": "pieces of real wrong paths that the rule forbids (there must be none), and the same for two wrong rules; check_ways.py and certificate/test_rule.py",
+ "sums": [
+  {
+   "kind": "finite",
+   "d": 5,
+   "T": 5,
+   "basis": "X",
+   "p_weights": 0.001,
+   "p_shots": 0.006,
+   "K": 3,
+   "unit": 0.5,
+   "seed": 11,
+   "paths": 4000,
+   "steps": 23010,
+   "pieces": 57030,
+   "forbidden": {
+    "rule": 0,
+    "ties the other way": 15088,
+    "one unit less": 15117
+   }
+  },
+  {
+   "kind": "finite",
+   "d": 7,
+   "T": 7,
+   "basis": "Z",
+   "p_weights": 0.001,
+   "p_shots": 0.005,
+   "K": 3,
+   "unit": 0.5,
+   "seed": 12,
+   "paths": 2000,
+   "steps": 16836,
+   "pieces": 44508,
+   "forbidden": {
+    "rule": 0,
+    "ties the other way": 10994,
+    "one unit less": 11018
+   }
+  },
+  {
+   "kind": "strip",
+   "d": 5,
+   "T": 5,
+   "basis": "X",
+   "p_weights": 0.001,
+   "p_shots": 0.006,
+   "K": 3,
+   "unit": 0.5,
+   "seed": 13,
+   "paths": 4000,
+   "steps": 23063,
+   "pieces": 57189,
+   "forbidden": {
+    "rule": 0,
+    "ties the other way": 15016,
+    "one unit less": 15034
+   }
+  },
+  {
+   "kind": "strip",
+   "d": 7,
+   "T": 7,
+   "basis": "Z",
+   "p_weights": 0.001,
+   "p_shots": 0.005,
+   "K": 3,
+   "unit": 0.5,
+   "seed": 14,
+   "paths": 2000,
+   "steps": 16979,
+   "pieces": 44937,
+   "forbidden": {
+    "rule": 0,
+    "ties the other way": 11029,
+    "one unit less": 11035
+   }
+  },
+  {
+   "kind": "strip",
+   "d": 7,
+   "T": 4,
+   "basis": "X",
+   "p_weights": 0.002,
+   "p_shots": 0.006,
+   "K": 3,
+   "unit": 0.5,
+   "seed": 15,
+   "paths": 2500,
+   "steps": 20365,
+   "pieces": 53595,
+   "forbidden": {
+    "rule": 0,
+    "ties the other way": 15328,
+    "one unit less": 15344
+   }
+  },
+  {
+   "kind": "strip",
+   "d": 9,
+   "T": 5,
+   "basis": "X",
+   "p_weights": 0.0005,
+   "p_shots": 0.004,
+   "K": 3,
+   "unit": 0.5,
+   "seed": 16,
+   "paths": 1500,
+   "steps": 15697,
+   "pieces": 42591,
+   "forbidden": {
+    "rule": 0,
+    "ties the other way": 13194,
+    "one unit less": 13203
+   }
+  }
+ ],
+ "certificates": [
+  {
+   "circuit": "stim",
+   "basis": "Z",
+   "d": 9,
+   "T": 4,
+   "paths": 2878,
+   "longest": 15,
+   "pieces": 70912,
+   "K": 4,
+   "forbidden": {
+    "rule": 0,
+    "opposite order": 6453,
+    "one unit less": 42019
+   }
+  },
+  {
+   "circuit": "stim",
+   "basis": "X",
+   "d": 7,
+   "T": 5,
+   "paths": 2801,
+   "longest": 14,
+   "pieces": 48646,
+   "K": 4,
+   "forbidden": {
+    "rule": 0,
+    "opposite order": 4764,
+    "one unit less": 23847
+   }
+  },
+  {
+   "circuit": "ours",
+   "basis": "Z",
+   "d": 7,
+   "T": 6,
+   "paths": 2809,
+   "longest": 12,
+   "pieces": 46162,
+   "K": 4,
+   "forbidden": {
+    "rule": 0,
+    "opposite order": 4253,
+    "one unit less": 23823
+   }
+  },
+  {
+   "circuit": "ours",
+   "basis": "X",
+   "d": 7,
+   "T": 5,
+   "paths": 2834,
+   "longest": 14,
+   "pieces": 46796,
+   "K": 4,
+   "forbidden": {
+    "rule": 0,
+    "opposite order": 4320,
+    "one unit less": 23793
+   }
+  }
+ ],
+ "joint": [
+  {
+   "circuit": "joint measurements",
+   "d": 3,
+   "rounds": 8,
+   "joinings": [
+    [
+     [
+      3,
+      6
+     ]
+    ]
+   ],
+   "sides": [
+    "0.0"
+   ],
+   "paths": 4389,
+   "left out": 1611,
+   "most events": 10,
+   "longest": 10,
+   "pieces": 14384,
+   "K": 4,
+   "forbidden": {
+    "rule": 0,
+    "opposite order": 472,
+    "one unit less": 4615
+   }
+  },
+  {
+   "circuit": "joint measurements",
+   "d": 3,
+   "rounds": 11,
+   "joinings": [
+    [
+     [
+      3,
+      5
+     ],
+     [
+      7,
+      9
+     ]
+    ]
+   ],
+   "sides": [
+    "0.0",
+    "0.1"
+   ],
+   "paths": 4076,
+   "left out": 1924,
+   "most events": 10,
+   "longest": 8,
+   "pieces": 9728,
+   "K": 4,
+   "forbidden": {
+    "rule": 0,
+    "opposite order": 184,
+    "one unit less": 3025
+   }
+  },
+  {
+   "circuit": "joint measurements",
+   "d": 3,
+   "rounds": 8,
+   "joinings": [
+    [
+     [
+      3,
+      5
+     ]
+    ],
+    [
+     [
+      2,
+      4
+     ]
+    ]
+   ],
+   "sides": [
+    "left",
+    "0.0",
+    "0.1"
+   ],
+   "paths": 2890,
+   "left out": 2110,
+   "most events": 10,
+   "longest": 10,
+   "pieces": 6609,
+   "K": 4,
+   "forbidden": {
+    "rule": 0,
+    "opposite order": 81,
+    "one unit less": 2774
+   }
+  },
+  {
+   "circuit": "joint measurements",
+   "d": 5,
+   "rounds": 5,
+   "joinings": [
+    [
+     [
+      2,
+      4
+     ]
+    ]
+   ],
+   "sides": [
+    "0.0"
+   ],
+   "paths": 1608,
+   "left out": 2392,
+   "most events": 10,
+   "longest": 12,
+   "pieces": 7261,
+   "K": 4,
+   "forbidden": {
+    "rule": 0,
+    "opposite order": 297,
+    "one unit less": 2459
+   }
+  },
+  {
+   "circuit": "joint measurements",
+   "d": 5,
+   "rounds": 7,
+   "joinings": [
+    [
+     [
+      2,
+      3
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   ],
+   "sides": [
+    "0.0",
+    "0.1"
+   ],
+   "paths": 1133,
+   "left out": 2867,
+   "most events": 10,
+   "longest": 11,
+   "pieces": 2427,
+   "K": 4,
+   "forbidden": {
+    "rule": 0,
+    "opposite order": 102,
+    "one unit less": 695
+   }
+  },
+  {
+   "circuit": "joint measurements",
+   "d": 3,
+   "rounds": 10,
+   "joinings": [
+    [
+     [
+      2,
+      3
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      8,
+      9
+     ]
+    ]
+   ],
+   "sides": [
+    "0.0",
+    "0.1",
+    "0.2"
+   ],
+   "paths": 3047,
+   "left out": 953,
+   "most events": 10,
+   "longest": 9,
+   "pieces": 5543,
+   "K": 4,
+   "forbidden": {
+    "rule": 0,
+    "opposite order": 59,
+    "one unit less": 1573
+   }
+  }
+ ],
+ "joint, edges to the sides too heavy": [
+  {
+   "circuit": "joint measurements",
+   "d": 3,
+   "rounds": 8,
+   "joinings": [
+    [
+     [
+      3,
+      6
+     ]
+    ]
+   ],
+   "sides": [
+    "0.0"
+   ],
+   "paths": 2168,
+   "left out": 832,
+   "most events": 10,
+   "longest": 12,
+   "pieces": 8362,
+   "K": 4,
+   "forbidden": {
+    "rule": 26,
+    "opposite order": 502,
+    "one unit less": 3305
+   }
+  },
+  {
+   "circuit": "joint measurements",
+   "d": 3,
+   "rounds": 11,
+   "joinings": [
+    [
+     [
+      3,
+      5
+     ],
+     [
+      7,
+      9
+     ]
+    ]
+   ],
+   "sides": [
+    "0.0",
+    "0.1"
+   ],
+   "paths": 2017,
+   "left out": 983,
+   "most events": 10,
+   "longest": 10,
+   "pieces": 5628,
+   "K": 4,
+   "forbidden": {
+    "rule": 22,
+    "opposite order": 304,
+    "one unit less": 2603
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+\begin{table}[tbp]
+\caption{\label{stab:test}The test on data that had played no part: standard circuit at $d=5$ on the smaller processor of 2024, 35 samples in time taken together. $P$: error of the reference. $y/\sqrt x$: the law says one; standard error of the last digits in brackets. $a=2\ln y/g$ at $g=3$, and the slope of a single exponential for whole runs. $W/P$, $B/P$: worst and all-knowing decoder over the reference at $g=3$, in pieces of $d$ cycles. Last line: the same runs with the weights of the noise model, which do not depend on the run.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lrrlllllllll}
+ & & & \multicolumn{5}{c}{$y/\sqrt x$ at margin $g=$} & \multicolumn{2}{c}{slope} & \multicolumn{2}{c}{pieces} \\
+cycles & runs & $P$ (\%) & 1 & 2 & 3 & 4 & 5 & $a$ & whole & $W/P$ & $B/P$ \\
+\colrule
+10 & 3\,500\,000 & 4.39 & 1.008(5) & 0.992(4) & 0.978(5) & 0.942(5) & 0.916(6) & 0.723(2) & 0.717 & 3.18 & 0.236 \\
+20 & 3\,450\,000 & 8.62 & 1.001(4) & 0.993(3) & 0.977(3) & 0.947(4) & 0.897(5) & 0.713(2) & 0.676 & 3.14 & 0.237 \\
+30 & 3\,450\,000 & 12.43 & 0.999(3) & 0.989(3) & 0.971(3) & 0.941(3) & 0.898(5) & 0.704(1) & 0.647 & 3.12 & 0.235 \\
+40 & 3\,500\,000 & 15.73 & 1.013(3) & 0.997(2) & 0.969(3) & 0.935(4) & 0.896(5) & 0.708(1) & 0.622 & 3.13 & 0.234 \\
+50 & 3\,500\,000 & 19.08 & 1.007(3) & 0.993(2) & 0.968(3) & 0.937(4) & 0.886(5) & 0.710(1) & 0.595 & 3.11 & 0.232 \\
+\colrule
+all & 17\,400\,000 & 12.06 & 1.006(1) & 0.993(1) & 0.971(1) & 0.940(2) & 0.898(2) & -- & -- & 3.13 & 0.234 \\
+\colrule
+all, plain & 17\,400\,000 & 17.08 & 0.994(1) & 0.984(1) & 0.977(1) & 0.964(2) & 0.931(3) & -- & -- & 3.21 & 0.220 \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}

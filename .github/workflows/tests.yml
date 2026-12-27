@@ -1,0 +1,25 @@
+name: tests
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -r requirements-all.txt
+      - name: the statements of the paper on small codes
+        run: python tests/test_all.py
+      - name: the certificates of the threshold
+        run: python certificates/check_all.py && python certificates/check_all.py certificates/half
+      - name: the law on processors, from the histograms
+        run: python processors/law_from_doubts.py --compare
+      - name: every number of the text
+        run: |
+          python results/values.py
+          python results/values.py --check paper/main.tex
+          python results/values.py --check paper/supplement.tex

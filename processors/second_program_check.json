@@ -1,0 +1,1174 @@
+{
+ "experiments": {
+  "d3_q10_7_X_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 0,
+    "difference of the weights (largest deviation)": 4.748756659012088e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 0
+   },
+   "errors": {
+    "matching": [
+     3483,
+     3483
+    ],
+    "pred_harmony_rl": [
+     3367,
+     3351
+    ],
+    "pred_harmony_si": [
+     3545,
+     3436
+    ],
+    "pred_corr_rl": [
+     3444,
+     3410
+    ],
+    "pred_corr_si": [
+     3691,
+     3470
+    ],
+    "always wrong": [
+     50000,
+     9341
+    ]
+   },
+   "seconds": 25.0
+  },
+  "d3_q10_7_Z_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 0,
+    "difference of the weights (largest deviation)": 4.763131329355019e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 0
+   },
+   "errors": {
+    "matching": [
+     3450,
+     3450
+    ],
+    "pred_harmony_rl": [
+     3429,
+     3393
+    ],
+    "pred_harmony_si": [
+     3735,
+     3612
+    ],
+    "pred_corr_rl": [
+     3502,
+     3485
+    ],
+    "pred_corr_si": [
+     4137,
+     3828
+    ],
+    "always wrong": [
+     50000,
+     8904
+    ]
+   },
+   "seconds": 23.5
+  },
+  "d3_q2_7_X_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 0,
+    "difference of the weights (largest deviation)": 4.7500940070221986e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 0
+   },
+   "errors": {
+    "matching": [
+     3774,
+     3774
+    ],
+    "pred_harmony_rl": [
+     3655,
+     3656
+    ],
+    "pred_harmony_si": [
+     3842,
+     3706
+    ],
+    "pred_corr_rl": [
+     3628,
+     3636
+    ],
+    "pred_corr_si": [
+     4056,
+     3857
+    ],
+    "always wrong": [
+     50000,
+     8342
+    ]
+   },
+   "seconds": 26.2
+  },
+  "d3_q2_7_Z_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 0,
+    "difference of the weights (largest deviation)": 4.7199477926085365e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 0
+   },
+   "errors": {
+    "matching": [
+     3411,
+     3411
+    ],
+    "pred_harmony_rl": [
+     3262,
+     3266
+    ],
+    "pred_harmony_si": [
+     3584,
+     3514
+    ],
+    "pred_corr_rl": [
+     3389,
+     3377
+    ],
+    "pred_corr_si": [
+     3893,
+     3673
+    ],
+    "always wrong": [
+     50000,
+     8166
+    ]
+   },
+   "seconds": 25.0
+  },
+  "d3_q4_5_X_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 1,
+    "difference of the weights (largest deviation)": 4.721803819052184e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 1
+   },
+   "errors": {
+    "matching": [
+     4163,
+     4163
+    ],
+    "pred_harmony_rl": [
+     4029,
+     4037
+    ],
+    "pred_harmony_si": [
+     4441,
+     4334
+    ],
+    "pred_corr_rl": [
+     4195,
+     4179
+    ],
+    "pred_corr_si": [
+     4690,
+     4478
+    ],
+    "always wrong": [
+     50000,
+     10231
+    ]
+   },
+   "seconds": 23.4
+  },
+  "d3_q4_5_Z_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 1,
+    "difference of the weights (largest deviation)": 4.763529233287045e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 1
+   },
+   "errors": {
+    "matching": [
+     3399,
+     3399
+    ],
+    "pred_harmony_rl": [
+     3322,
+     3336
+    ],
+    "pred_harmony_si": [
+     3526,
+     3460
+    ],
+    "pred_corr_rl": [
+     3374,
+     3372
+    ],
+    "pred_corr_si": [
+     3899,
+     3616
+    ],
+    "always wrong": [
+     50000,
+     8993
+    ]
+   },
+   "seconds": 22.9
+  },
+  "d3_q4_9_X_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 0,
+    "difference of the weights (largest deviation)": 4.759311948987488e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 0
+   },
+   "errors": {
+    "matching": [
+     4223,
+     4223
+    ],
+    "pred_harmony_rl": [
+     4069,
+     4068
+    ],
+    "pred_harmony_si": [
+     4245,
+     4122
+    ],
+    "pred_corr_rl": [
+     4280,
+     4254
+    ],
+    "pred_corr_si": [
+     4510,
+     4347
+    ],
+    "always wrong": [
+     50000,
+     10184
+    ]
+   },
+   "seconds": 23.9
+  },
+  "d3_q4_9_Z_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 1,
+    "difference of the weights (largest deviation)": 4.750649011953101e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 1
+   },
+   "errors": {
+    "matching": [
+     3888,
+     3888
+    ],
+    "pred_harmony_rl": [
+     3746,
+     3738
+    ],
+    "pred_harmony_si": [
+     3849,
+     3798
+    ],
+    "pred_corr_rl": [
+     3842,
+     3833
+    ],
+    "pred_corr_si": [
+     4199,
+     3936
+    ],
+    "always wrong": [
+     50000,
+     9379
+    ]
+   },
+   "seconds": 24.1
+  },
+  "d3_q6_11_X_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 0,
+    "difference of the weights (largest deviation)": 4.7602852148997954e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 0
+   },
+   "errors": {
+    "matching": [
+     4316,
+     4316
+    ],
+    "pred_harmony_rl": [
+     4235,
+     4232
+    ],
+    "pred_harmony_si": [
+     4509,
+     4378
+    ],
+    "pred_corr_rl": [
+     4391,
+     4356
+    ],
+    "pred_corr_si": [
+     4772,
+     4483
+    ],
+    "always wrong": [
+     50000,
+     10983
+    ]
+   },
+   "seconds": 24.0
+  },
+  "d3_q6_11_Z_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 0,
+    "difference of the weights (largest deviation)": 4.7460905605589687e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 0
+   },
+   "errors": {
+    "matching": [
+     4345,
+     4345
+    ],
+    "pred_harmony_rl": [
+     4274,
+     4249
+    ],
+    "pred_harmony_si": [
+     4396,
+     4391
+    ],
+    "pred_corr_rl": [
+     4305,
+     4320
+    ],
+    "pred_corr_si": [
+     4788,
+     4620
+    ],
+    "always wrong": [
+     50000,
+     11563
+    ]
+   },
+   "seconds": 25.4
+  },
+  "d3_q6_3_X_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 0,
+    "difference of the weights (largest deviation)": 4.719895425608911e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 0
+   },
+   "errors": {
+    "matching": [
+     3581,
+     3581
+    ],
+    "pred_harmony_rl": [
+     3426,
+     3455
+    ],
+    "pred_harmony_si": [
+     3726,
+     3603
+    ],
+    "pred_corr_rl": [
+     3613,
+     3614
+    ],
+    "pred_corr_si": [
+     3940,
+     3679
+    ],
+    "always wrong": [
+     50000,
+     8150
+    ]
+   },
+   "seconds": 25.4
+  },
+  "d3_q6_3_Z_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 1,
+    "difference of the weights (largest deviation)": 4.754132181261639e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 1
+   },
+   "errors": {
+    "matching": [
+     3422,
+     3422
+    ],
+    "pred_harmony_rl": [
+     3161,
+     3243
+    ],
+    "pred_harmony_si": [
+     3446,
+     3386
+    ],
+    "pred_corr_rl": [
+     3411,
+     3396
+    ],
+    "pred_corr_si": [
+     3836,
+     3588
+    ],
+    "always wrong": [
+     50000,
+     10473
+    ]
+   },
+   "seconds": 27.1
+  },
+  "d3_q6_7_X_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 0,
+    "difference of the weights (largest deviation)": 4.765319641109045e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 0
+   },
+   "errors": {
+    "matching": [
+     6204,
+     6204
+    ],
+    "pred_harmony_rl": [
+     6043,
+     6073
+    ],
+    "pred_harmony_si": [
+     6755,
+     6323
+    ],
+    "pred_corr_rl": [
+     6262,
+     6269
+    ],
+    "pred_corr_si": [
+     7014,
+     6461
+    ],
+    "always wrong": [
+     50000,
+     14100
+    ]
+   },
+   "seconds": 26.5
+  },
+  "d3_q6_7_Z_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 3,
+    "difference of the weights (largest deviation)": 4.749565682971024e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 3
+   },
+   "errors": {
+    "matching": [
+     4993,
+     4993
+    ],
+    "pred_harmony_rl": [
+     4771,
+     4813
+    ],
+    "pred_harmony_si": [
+     4915,
+     4910
+    ],
+    "pred_corr_rl": [
+     4944,
+     4935
+    ],
+    "pred_corr_si": [
+     5328,
+     5172
+    ],
+    "always wrong": [
+     50000,
+     11857
+    ]
+   },
+   "seconds": 26.3
+  },
+  "d3_q8_5_X_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 0,
+    "difference of the weights (largest deviation)": 4.752065088098334e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 0
+   },
+   "errors": {
+    "matching": [
+     3999,
+     3999
+    ],
+    "pred_harmony_rl": [
+     3949,
+     3924
+    ],
+    "pred_harmony_si": [
+     4252,
+     4171
+    ],
+    "pred_corr_rl": [
+     4026,
+     4015
+    ],
+    "pred_corr_si": [
+     4427,
+     4269
+    ],
+    "always wrong": [
+     50000,
+     8951
+    ]
+   },
+   "seconds": 25.6
+  },
+  "d3_q8_5_Z_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 0,
+    "difference of the weights (largest deviation)": 4.767764298918564e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 0
+   },
+   "errors": {
+    "matching": [
+     3326,
+     3326
+    ],
+    "pred_harmony_rl": [
+     3212,
+     3234
+    ],
+    "pred_harmony_si": [
+     3163,
+     3202
+    ],
+    "pred_corr_rl": [
+     3320,
+     3307
+    ],
+    "pred_corr_si": [
+     3525,
+     3356
+    ],
+    "always wrong": [
+     50000,
+     8556
+    ]
+   },
+   "seconds": 31.9
+  },
+  "d3_q8_9_X_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 0,
+    "difference of the weights (largest deviation)": 4.5736586962163983e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 0
+   },
+   "errors": {
+    "matching": [
+     6241,
+     6241
+    ],
+    "pred_harmony_rl": [
+     6100,
+     6090
+    ],
+    "pred_harmony_si": [
+     6644,
+     6380
+    ],
+    "pred_corr_rl": [
+     6271,
+     6254
+    ],
+    "pred_corr_si": [
+     6828,
+     6492
+    ],
+    "always wrong": [
+     50000,
+     14442
+    ]
+   },
+   "seconds": 35.2
+  },
+  "d3_q8_9_Z_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 2,
+    "difference of the weights (largest deviation)": 4.7228128252641e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 2
+   },
+   "errors": {
+    "matching": [
+     5432,
+     5432
+    ],
+    "pred_harmony_rl": [
+     5242,
+     5244
+    ],
+    "pred_harmony_si": [
+     5627,
+     5466
+    ],
+    "pred_corr_rl": [
+     5454,
+     5446
+    ],
+    "pred_corr_si": [
+     6135,
+     5698
+    ],
+    "always wrong": [
+     50000,
+     14876
+    ]
+   },
+   "seconds": 30.9
+  },
+  "d5_q4_7_X_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 0,
+    "difference of the weights (largest deviation)": 9.516254451114037e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 0
+   },
+   "errors": {
+    "matching": [
+     2151,
+     2151
+    ],
+    "pred_harmony_rl": [
+     1992,
+     2015
+    ],
+    "pred_harmony_si": [
+     2101,
+     2092
+    ],
+    "pred_corr_rl": [
+     2229,
+     2189
+    ],
+    "pred_corr_si": [
+     2353,
+     2288
+    ],
+    "always wrong": [
+     50000,
+     6267
+    ]
+   },
+   "seconds": 92.8
+  },
+  "d5_q4_7_Z_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 1,
+    "difference of the weights (largest deviation)": 9.534876781458479e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 1
+   },
+   "errors": {
+    "matching": [
+     1733,
+     1733
+    ],
+    "pred_harmony_rl": [
+     1581,
+     1594
+    ],
+    "pred_harmony_si": [
+     1696,
+     1656
+    ],
+    "pred_corr_rl": [
+     1774,
+     1753
+    ],
+    "pred_corr_si": [
+     1939,
+     1829
+    ],
+    "always wrong": [
+     50000,
+     5323
+    ]
+   },
+   "seconds": 95.6
+  },
+  "d5_q6_5_X_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 0,
+    "difference of the weights (largest deviation)": 9.535448199926577e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 0
+   },
+   "errors": {
+    "matching": [
+     2232,
+     2232
+    ],
+    "pred_harmony_rl": [
+     2060,
+     2063
+    ],
+    "pred_harmony_si": [
+     2237,
+     2207
+    ],
+    "pred_corr_rl": [
+     2267,
+     2227
+    ],
+    "pred_corr_si": [
+     2506,
+     2413
+    ],
+    "always wrong": [
+     50000,
+     6699
+    ]
+   },
+   "seconds": 82.9
+  },
+  "d5_q6_5_Z_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 0,
+    "difference of the weights (largest deviation)": 9.531338918122856e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 0
+   },
+   "errors": {
+    "matching": [
+     1742,
+     1742
+    ],
+    "pred_harmony_rl": [
+     1532,
+     1557
+    ],
+    "pred_harmony_si": [
+     1734,
+     1696
+    ],
+    "pred_corr_rl": [
+     1713,
+     1703
+    ],
+    "pred_corr_si": [
+     1941,
+     1810
+    ],
+    "always wrong": [
+     50000,
+     5528
+    ]
+   },
+   "seconds": 79.7
+  },
+  "d5_q6_9_X_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 0,
+    "difference of the weights (largest deviation)": 9.51785292357954e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 0
+   },
+   "errors": {
+    "matching": [
+     2584,
+     2584
+    ],
+    "pred_harmony_rl": [
+     2347,
+     2360
+    ],
+    "pred_harmony_si": [
+     2452,
+     2424
+    ],
+    "pred_corr_rl": [
+     2626,
+     2595
+    ],
+    "pred_corr_si": [
+     2717,
+     2625
+    ],
+    "always wrong": [
+     50000,
+     7684
+    ]
+   },
+   "seconds": 90.6
+  },
+  "d5_q6_9_Z_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 1,
+    "difference of the weights (largest deviation)": 9.536077811844734e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 1
+   },
+   "errors": {
+    "matching": [
+     2317,
+     2317
+    ],
+    "pred_harmony_rl": [
+     2100,
+     2101
+    ],
+    "pred_harmony_si": [
+     2264,
+     2218
+    ],
+    "pred_corr_rl": [
+     2317,
+     2312
+    ],
+    "pred_corr_si": [
+     2614,
+     2487
+    ],
+    "always wrong": [
+     50000,
+     7282
+    ]
+   },
+   "seconds": 84.2
+  },
+  "d5_q8_7_X_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 0,
+    "difference of the weights (largest deviation)": 9.532548759239035e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 0
+   },
+   "errors": {
+    "matching": [
+     2488,
+     2488
+    ],
+    "pred_harmony_rl": [
+     2284,
+     2296
+    ],
+    "pred_harmony_si": [
+     2434,
+     2413
+    ],
+    "pred_corr_rl": [
+     2489,
+     2450
+    ],
+    "pred_corr_si": [
+     2836,
+     2706
+    ],
+    "always wrong": [
+     50000,
+     7227
+    ]
+   },
+   "seconds": 82.3
+  },
+  "d5_q8_7_Z_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 0,
+    "difference of the weights (largest deviation)": 9.527579187817992e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 0
+   },
+   "errors": {
+    "matching": [
+     2137,
+     2137
+    ],
+    "pred_harmony_rl": [
+     1914,
+     1924
+    ],
+    "pred_harmony_si": [
+     2036,
+     2019
+    ],
+    "pred_corr_rl": [
+     2127,
+     2108
+    ],
+    "pred_corr_si": [
+     2378,
+     2265
+    ],
+    "always wrong": [
+     50000,
+     6457
+    ]
+   },
+   "seconds": 88.4
+  },
+  "d7_q6_7_X_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 0,
+    "difference of the weights (largest deviation)": 9.535791392067949e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 0
+   },
+   "errors": {
+    "matching": [
+     1263,
+     1263
+    ],
+    "pred_harmony_rl": [
+     1100,
+     1111
+    ],
+    "pred_harmony_si": [
+     1126,
+     1117
+    ],
+    "pred_corr_rl": [
+     1288,
+     1267
+    ],
+    "pred_corr_si": [
+     1305,
+     1252
+    ],
+    "always wrong": [
+     50000,
+     3771
+    ]
+   },
+   "seconds": 203.9
+  },
+  "d7_q6_7_Z_r013": {
+   "shots": 50000,
+   "deviations": {
+    "answer of matching": 0,
+    "both answers have a proof": 0,
+    "difference of the weights (largest deviation)": 9.53552515170486e-07,
+    "lightest explanation without a proof": 0,
+    "of these, two lightest explanations of equal weight, one with a proof and one without": 0
+   },
+   "errors": {
+    "matching": [
+     972,
+     972
+    ],
+    "pred_harmony_rl": [
+     816,
+     813
+    ],
+    "pred_harmony_si": [
+     900,
+     869
+    ],
+    "pred_corr_rl": [
+     986,
+     956
+    ],
+    "pred_corr_si": [
+     1110,
+     1001
+    ],
+    "always wrong": [
+     50000,
+     3110
+    ]
+   },
+   "seconds": 272.9
+  }
+ },
+ "d3": {
+  "shots": 900000,
+  "errors": {
+   "matching": [
+    75650,
+    75650
+   ],
+   "pred_harmony_rl": [
+    73292,
+    73402
+   ],
+   "pred_harmony_si": [
+    78200,
+    76192
+   ],
+   "pred_corr_rl": [
+    75651,
+    75458
+   ],
+   "pred_corr_si": [
+    83668,
+    79023
+   ],
+   "always wrong": [
+    900000,
+    187491
+   ]
+  },
+  "deviations": {
+   "answer of matching": 0,
+   "both answers have a proof": 9,
+   "difference of the weights (largest deviation)": 4.767764298918564e-07,
+   "lightest explanation without a proof": 0,
+   "of these, two lightest explanations of equal weight, one with a proof and one without": 9
+  }
+ },
+ "d5": {
+  "shots": 400000,
+  "errors": {
+   "matching": [
+    17384,
+    17384
+   ],
+   "pred_harmony_rl": [
+    15810,
+    15910
+   ],
+   "pred_harmony_si": [
+    16954,
+    16725
+   ],
+   "pred_corr_rl": [
+    17542,
+    17337
+   ],
+   "pred_corr_si": [
+    19284,
+    18423
+   ],
+   "always wrong": [
+    400000,
+    52467
+   ]
+  },
+  "deviations": {
+   "answer of matching": 0,
+   "both answers have a proof": 2,
+   "difference of the weights (largest deviation)": 9.536077811844734e-07,
+   "lightest explanation without a proof": 0,
+   "of these, two lightest explanations of equal weight, one with a proof and one without": 2
+  }
+ },
+ "d7": {
+  "shots": 100000,
+  "errors": {
+   "matching": [
+    2235,
+    2235
+   ],
+   "pred_harmony_rl": [
+    1916,
+    1924
+   ],
+   "pred_harmony_si": [
+    2026,
+    1986
+   ],
+   "pred_corr_rl": [
+    2274,
+    2223
+   ],
+   "pred_corr_si": [
+    2415,
+    2253
+   ],
+   "always wrong": [
+    100000,
+    6881
+   ]
+  },
+  "deviations": {
+   "answer of matching": 0,
+   "both answers have a proof": 0,
+   "difference of the weights (largest deviation)": 9.535791392067949e-07,
+   "lightest explanation without a proof": 0,
+   "of these, two lightest explanations of equal weight, one with a proof and one without": 0
+  }
+ },
+ "errors": {
+  "matching": [
+   95269,
+   95269
+  ],
+  "pred_harmony_rl": [
+   91018,
+   91236
+  ],
+  "pred_harmony_si": [
+   97180,
+   94903
+  ],
+  "pred_corr_rl": [
+   95467,
+   95018
+  ],
+  "pred_corr_si": [
+   105367,
+   99699
+  ],
+  "always wrong": [
+   1400000,
+   246839
+  ]
+ }
+}

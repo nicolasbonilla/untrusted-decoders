@@ -1,0 +1,773 @@
+[
+ {
+  "d": 5,
+  "cycles": 10,
+  "tag": "d5ev",
+  "runs": 200000,
+  "matching": 10288.0,
+  "alone": {
+   "odds": 5764.0,
+   "joint": 7227.0,
+   "corr_rl": 6822.0,
+   "corr_si": 7444.0,
+   "harmony_rl": 6214.0,
+   "harmony_si": 6662.0,
+   "libra_rl": 6023.0
+  },
+  "behind": {
+   "G9 g3": {
+    "worst": 25518.0,
+    "all-knowing": 1479.0,
+    "open": 0.120195,
+    "decoders": {
+     "odds": 5822.0,
+     "joint": 7227.0,
+     "corr_rl": 6722.0,
+     "corr_si": 7123.0,
+     "harmony_rl": 6229.0,
+     "harmony_si": 6624.0,
+     "libra_rl": 6051.0
+    }
+   },
+   "G9 g1": {
+    "worst": 11258.0,
+    "all-knowing": 4435.0,
+    "open": 0.034115,
+    "decoders": {
+     "odds": 6254.0,
+     "joint": 7227.0,
+     "corr_rl": 6694.0,
+     "corr_si": 6781.0,
+     "harmony_rl": 6469.0,
+     "harmony_si": 6614.0,
+     "libra_rl": 6373.0
+    }
+   },
+   "G6 g3": {
+    "worst": 25168.0,
+    "all-knowing": 1533.0,
+    "open": 0.118175,
+    "decoders": {
+     "odds": 5839.0,
+     "joint": 7237.0,
+     "corr_rl": 6731.0,
+     "corr_si": 7123.0,
+     "harmony_rl": 6236.0,
+     "harmony_si": 6629.0,
+     "libra_rl": 6063.0
+    }
+   },
+   "G6 g1": {
+    "worst": 11240.0,
+    "all-knowing": 4458.0,
+    "open": 0.03391,
+    "decoders": {
+     "odds": 6271.0,
+     "joint": 7237.0,
+     "corr_rl": 6707.0,
+     "corr_si": 6789.0,
+     "harmony_rl": 6482.0,
+     "harmony_si": 6626.0,
+     "libra_rl": 6388.0
+    }
+   },
+   "G99 g3": {
+    "worst": 25530.0,
+    "all-knowing": 1478.0,
+    "open": 0.12026,
+    "decoders": {
+     "odds": 5822.0,
+     "joint": 7227.0,
+     "corr_rl": 6723.0,
+     "corr_si": 7125.0,
+     "harmony_rl": 6229.0,
+     "harmony_si": 6625.0,
+     "libra_rl": 6051.0
+    }
+   },
+   "G99 g1": {
+    "worst": 11258.0,
+    "all-knowing": 4435.0,
+    "open": 0.034115,
+    "decoders": {
+     "odds": 6254.0,
+     "joint": 7227.0,
+     "corr_rl": 6694.0,
+     "corr_si": 6781.0,
+     "harmony_rl": 6469.0,
+     "harmony_si": 6614.0,
+     "libra_rl": 6373.0
+    }
+   },
+   "G3 g99": {
+    "worst": 34970.0,
+    "all-knowing": 2308.0,
+    "open": 0.16331,
+    "decoders": {
+     "odds": 6306.0,
+     "joint": 7477.0,
+     "corr_rl": 7115.0,
+     "corr_si": 7497.0,
+     "harmony_rl": 6630.0,
+     "harmony_si": 6970.0,
+     "libra_rl": 6491.0
+    }
+   },
+   "G1 g99": {
+    "worst": 15882.0,
+    "all-knowing": 6504.0,
+    "open": 0.04689,
+    "decoders": {
+     "odds": 8081.0,
+     "joint": 8626.0,
+     "corr_rl": 8408.0,
+     "corr_si": 8557.0,
+     "harmony_rl": 8212.0,
+     "harmony_si": 8348.0,
+     "libra_rl": 8162.0
+    }
+   }
+  }
+ },
+ {
+  "d": 5,
+  "cycles": 10,
+  "tag": "d5rl",
+  "runs": 200000,
+  "matching": 10505.0,
+  "alone": {
+   "odds": 5805.0,
+   "joint": 7326.0,
+   "corr_rl": 6952.0,
+   "corr_si": 7484.0,
+   "harmony_rl": 6297.0,
+   "harmony_si": 6694.0,
+   "libra_rl": 6109.0
+  },
+  "behind": {
+   "G9 g3": {
+    "worst": 25595.0,
+    "all-knowing": 1537.0,
+    "open": 0.12029,
+    "decoders": {
+     "odds": 5852.0,
+     "joint": 7326.0,
+     "corr_rl": 6815.0,
+     "corr_si": 7133.0,
+     "harmony_rl": 6310.0,
+     "harmony_si": 6652.0,
+     "libra_rl": 6143.0
+    }
+   },
+   "G9 g1": {
+    "worst": 11376.0,
+    "all-knowing": 4497.0,
+    "open": 0.034395,
+    "decoders": {
+     "odds": 6293.0,
+     "joint": 7326.0,
+     "corr_rl": 6748.0,
+     "corr_si": 6838.0,
+     "harmony_rl": 6560.0,
+     "harmony_si": 6694.0,
+     "libra_rl": 6438.0
+    }
+   },
+   "G6 g3": {
+    "worst": 25262.0,
+    "all-knowing": 1586.0,
+    "open": 0.11838,
+    "decoders": {
+     "odds": 5860.0,
+     "joint": 7325.0,
+     "corr_rl": 6815.0,
+     "corr_si": 7132.0,
+     "harmony_rl": 6309.0,
+     "harmony_si": 6660.0,
+     "libra_rl": 6149.0
+    }
+   },
+   "G6 g1": {
+    "worst": 11356.0,
+    "all-knowing": 4513.0,
+    "open": 0.034215,
+    "decoders": {
+     "odds": 6296.0,
+     "joint": 7325.0,
+     "corr_rl": 6749.0,
+     "corr_si": 6843.0,
+     "harmony_rl": 6562.0,
+     "harmony_si": 6699.0,
+     "libra_rl": 6441.0
+    }
+   },
+   "G99 g3": {
+    "worst": 25601.0,
+    "all-knowing": 1536.0,
+    "open": 0.120325,
+    "decoders": {
+     "odds": 5851.0,
+     "joint": 7326.0,
+     "corr_rl": 6815.0,
+     "corr_si": 7133.0,
+     "harmony_rl": 6310.0,
+     "harmony_si": 6651.0,
+     "libra_rl": 6142.0
+    }
+   },
+   "G99 g1": {
+    "worst": 11376.0,
+    "all-knowing": 4496.0,
+    "open": 0.0344,
+    "decoders": {
+     "odds": 6292.0,
+     "joint": 7326.0,
+     "corr_rl": 6748.0,
+     "corr_si": 6838.0,
+     "harmony_rl": 6560.0,
+     "harmony_si": 6693.0,
+     "libra_rl": 6437.0
+    }
+   },
+   "G3 g99": {
+    "worst": 34677.0,
+    "all-knowing": 2356.0,
+    "open": 0.161605,
+    "decoders": {
+     "odds": 6304.0,
+     "joint": 7579.0,
+     "corr_rl": 7222.0,
+     "corr_si": 7519.0,
+     "harmony_rl": 6639.0,
+     "harmony_si": 7032.0,
+     "libra_rl": 6532.0
+    }
+   },
+   "G1 g99": {
+    "worst": 15962.0,
+    "all-knowing": 6577.0,
+    "open": 0.046925,
+    "decoders": {
+     "odds": 8095.0,
+     "joint": 8691.0,
+     "corr_rl": 8500.0,
+     "corr_si": 8616.0,
+     "harmony_rl": 8240.0,
+     "harmony_si": 8444.0,
+     "libra_rl": 8180.0
+    }
+   }
+  }
+ },
+ {
+  "d": 5,
+  "cycles": 10,
+  "tag": "d5si",
+  "runs": 200000,
+  "matching": 10809.0,
+  "alone": {
+   "odds": 6116.0,
+   "joint": 7517.0,
+   "corr_rl": 6952.0,
+   "corr_si": 7484.0,
+   "harmony_rl": 6297.0,
+   "harmony_si": 6694.0,
+   "libra_rl": 6109.0
+  },
+  "behind": {
+   "G9 g3": {
+    "worst": 20518.0,
+    "all-knowing": 2195.0,
+    "open": 0.091615,
+    "decoders": {
+     "odds": 6209.0,
+     "joint": 7521.0,
+     "corr_rl": 6780.0,
+     "corr_si": 7334.0,
+     "harmony_rl": 6281.0,
+     "harmony_si": 6723.0,
+     "libra_rl": 6108.0
+    }
+   },
+   "G9 g1": {
+    "worst": 10650.0,
+    "all-knowing": 5116.0,
+    "open": 0.02767,
+    "decoders": {
+     "odds": 6707.0,
+     "joint": 7521.0,
+     "corr_rl": 6896.0,
+     "corr_si": 7196.0,
+     "harmony_rl": 6687.0,
+     "harmony_si": 6964.0,
+     "libra_rl": 6613.0
+    }
+   },
+   "G6 g3": {
+    "worst": 19885.0,
+    "all-knowing": 2394.0,
+    "open": 0.087455,
+    "decoders": {
+     "odds": 6262.0,
+     "joint": 7538.0,
+     "corr_rl": 6794.0,
+     "corr_si": 7317.0,
+     "harmony_rl": 6321.0,
+     "harmony_si": 6759.0,
+     "libra_rl": 6164.0
+    }
+   },
+   "G6 g1": {
+    "worst": 10583.0,
+    "all-knowing": 5195.0,
+    "open": 0.02694,
+    "decoders": {
+     "odds": 6746.0,
+     "joint": 7538.0,
+     "corr_rl": 6923.0,
+     "corr_si": 7207.0,
+     "harmony_rl": 6728.0,
+     "harmony_si": 7000.0,
+     "libra_rl": 6660.0
+    }
+   },
+   "G99 g3": {
+    "worst": 20588.0,
+    "all-knowing": 2179.0,
+    "open": 0.092045,
+    "decoders": {
+     "odds": 6202.0,
+     "joint": 7517.0,
+     "corr_rl": 6779.0,
+     "corr_si": 7336.0,
+     "harmony_rl": 6284.0,
+     "harmony_si": 6721.0,
+     "libra_rl": 6106.0
+    }
+   },
+   "G99 g1": {
+    "worst": 10655.0,
+    "all-knowing": 5110.0,
+    "open": 0.027725,
+    "decoders": {
+     "odds": 6702.0,
+     "joint": 7517.0,
+     "corr_rl": 6893.0,
+     "corr_si": 7195.0,
+     "harmony_rl": 6685.0,
+     "harmony_si": 6963.0,
+     "libra_rl": 6611.0
+    }
+   },
+   "G3 g99": {
+    "worst": 27236.0,
+    "all-knowing": 3625.0,
+    "open": 0.118055,
+    "decoders": {
+     "odds": 7038.0,
+     "joint": 8020.0,
+     "corr_rl": 7471.0,
+     "corr_si": 7852.0,
+     "harmony_rl": 7034.0,
+     "harmony_si": 7418.0,
+     "libra_rl": 6940.0
+    }
+   },
+   "G1 g99": {
+    "worst": 15089.0,
+    "all-knowing": 7619.0,
+    "open": 0.03735,
+    "decoders": {
+     "odds": 8942.0,
+     "joint": 9340.0,
+     "corr_rl": 9124.0,
+     "corr_si": 9236.0,
+     "harmony_rl": 8910.0,
+     "harmony_si": 9093.0,
+     "libra_rl": 8867.0
+    }
+   }
+  }
+ },
+ {
+  "d": 7,
+  "cycles": 10,
+  "tag": "dq",
+  "runs": 100000,
+  "matching": 2986.0,
+  "alone": {
+   "odds": 1206.0,
+   "joint": 1654.0,
+   "corr_rl": 1644.0,
+   "corr_si": 1795.0,
+   "harmony_rl": 1372.0,
+   "harmony_si": 1495.0,
+   "libra_rl": 1314.0
+  },
+  "behind": {
+   "G9 g3": {
+    "worst": 5841.0,
+    "all-knowing": 399.0,
+    "open": 0.05442,
+    "decoders": {
+     "odds": 1248.0,
+     "joint": 1654.0,
+     "corr_rl": 1612.0,
+     "corr_si": 1649.0,
+     "harmony_rl": 1388.0,
+     "harmony_si": 1472.0,
+     "libra_rl": 1338.0
+    }
+   },
+   "G9 g1": {
+    "worst": 2640.0,
+    "all-knowing": 1046.0,
+    "open": 0.01594,
+    "decoders": {
+     "odds": 1404.0,
+     "joint": 1654.0,
+     "corr_rl": 1580.0,
+     "corr_si": 1528.0,
+     "harmony_rl": 1461.0,
+     "harmony_si": 1480.0,
+     "libra_rl": 1452.0
+    }
+   },
+   "G6 g3": {
+    "worst": 5659.0,
+    "all-knowing": 430.0,
+    "open": 0.05229,
+    "decoders": {
+     "odds": 1263.0,
+     "joint": 1656.0,
+     "corr_rl": 1616.0,
+     "corr_si": 1654.0,
+     "harmony_rl": 1399.0,
+     "harmony_si": 1484.0,
+     "libra_rl": 1354.0
+    }
+   },
+   "G6 g1": {
+    "worst": 2620.0,
+    "all-knowing": 1059.0,
+    "open": 0.01561,
+    "decoders": {
+     "odds": 1412.0,
+     "joint": 1656.0,
+     "corr_rl": 1582.0,
+     "corr_si": 1536.0,
+     "harmony_rl": 1470.0,
+     "harmony_si": 1490.0,
+     "libra_rl": 1463.0
+    }
+   },
+   "G99 g3": {
+    "worst": 5852.0,
+    "all-knowing": 398.0,
+    "open": 0.05454,
+    "decoders": {
+     "odds": 1249.0,
+     "joint": 1654.0,
+     "corr_rl": 1612.0,
+     "corr_si": 1650.0,
+     "harmony_rl": 1389.0,
+     "harmony_si": 1473.0,
+     "libra_rl": 1339.0
+    }
+   },
+   "G99 g1": {
+    "worst": 2640.0,
+    "all-knowing": 1046.0,
+    "open": 0.01594,
+    "decoders": {
+     "odds": 1404.0,
+     "joint": 1654.0,
+     "corr_rl": 1580.0,
+     "corr_si": 1528.0,
+     "harmony_rl": 1461.0,
+     "harmony_si": 1480.0,
+     "libra_rl": 1452.0
+    }
+   },
+   "G3 g99": {
+    "worst": 9935.0,
+    "all-knowing": 667.0,
+    "open": 0.09268,
+    "decoders": {
+     "odds": 1449.0,
+     "joint": 1764.0,
+     "corr_rl": 1754.0,
+     "corr_si": 1845.0,
+     "harmony_rl": 1561.0,
+     "harmony_si": 1648.0,
+     "libra_rl": 1514.0
+    }
+   },
+   "G1 g99": {
+    "worst": 4592.0,
+    "all-knowing": 1912.0,
+    "open": 0.0268,
+    "decoders": {
+     "odds": 2213.0,
+     "joint": 2331.0,
+     "corr_rl": 2326.0,
+     "corr_si": 2351.0,
+     "harmony_rl": 2264.0,
+     "harmony_si": 2299.0,
+     "libra_rl": 2240.0
+    }
+   }
+  }
+ },
+ {
+  "d": 7,
+  "cycles": 13,
+  "tag": "d7",
+  "runs": 100000,
+  "matching": 4131.0,
+  "alone": {
+   "odds": 1623.0,
+   "joint": 2423.0,
+   "corr_rl": 2274.0,
+   "corr_si": 2415.0,
+   "harmony_rl": 1916.0,
+   "harmony_si": 2026.0
+  },
+  "behind": {
+   "G9 g3": {
+    "worst": 7925.0,
+    "all-knowing": 577.0,
+    "open": 0.07348,
+    "decoders": {
+     "odds": 1696.0,
+     "joint": 2423.0,
+     "corr_rl": 2223.0,
+     "corr_si": 2234.0,
+     "harmony_rl": 1944.0,
+     "harmony_si": 1999.0
+    }
+   },
+   "G9 g1": {
+    "worst": 3696.0,
+    "all-knowing": 1554.0,
+    "open": 0.02142,
+    "decoders": {
+     "odds": 1988.0,
+     "joint": 2423.0,
+     "corr_rl": 2233.0,
+     "corr_si": 2211.0,
+     "harmony_rl": 2101.0,
+     "harmony_si": 2120.0
+    }
+   },
+   "G6 g3": {
+    "worst": 7717.0,
+    "all-knowing": 623.0,
+    "open": 0.07094,
+    "decoders": {
+     "odds": 1717.0,
+     "joint": 2434.0,
+     "corr_rl": 2233.0,
+     "corr_si": 2239.0,
+     "harmony_rl": 1957.0,
+     "harmony_si": 2012.0
+    }
+   },
+   "G6 g1": {
+    "worst": 3677.0,
+    "all-knowing": 1575.0,
+    "open": 0.02102,
+    "decoders": {
+     "odds": 2002.0,
+     "joint": 2434.0,
+     "corr_rl": 2243.0,
+     "corr_si": 2222.0,
+     "harmony_rl": 2113.0,
+     "harmony_si": 2134.0
+    }
+   },
+   "G99 g3": {
+    "worst": 7934.0,
+    "all-knowing": 576.0,
+    "open": 0.07358,
+    "decoders": {
+     "odds": 1696.0,
+     "joint": 2423.0,
+     "corr_rl": 2223.0,
+     "corr_si": 2234.0,
+     "harmony_rl": 1944.0,
+     "harmony_si": 1999.0
+    }
+   },
+   "G99 g1": {
+    "worst": 3697.0,
+    "all-knowing": 1554.0,
+    "open": 0.02143,
+    "decoders": {
+     "odds": 1988.0,
+     "joint": 2423.0,
+     "corr_rl": 2233.0,
+     "corr_si": 2211.0,
+     "harmony_rl": 2101.0,
+     "harmony_si": 2120.0
+    }
+   },
+   "G3 g99": {
+    "worst": 13459.0,
+    "all-knowing": 913.0,
+    "open": 0.12546,
+    "decoders": {
+     "odds": 1952.0,
+     "joint": 2567.0,
+     "corr_rl": 2402.0,
+     "corr_si": 2526.0,
+     "harmony_rl": 2168.0,
+     "harmony_si": 2273.0
+    }
+   },
+   "G1 g99": {
+    "worst": 6335.0,
+    "all-knowing": 2619.0,
+    "open": 0.03716,
+    "decoders": {
+     "odds": 3028.0,
+     "joint": 3286.0,
+     "corr_rl": 3199.0,
+     "corr_si": 3254.0,
+     "harmony_rl": 3126.0,
+     "harmony_si": 3156.0
+    }
+   }
+  }
+ },
+ {
+  "d": 7,
+  "cycles": 30,
+  "tag": "dq",
+  "runs": 100000,
+  "matching": 11327.0,
+  "alone": {
+   "odds": 4966.0,
+   "joint": 7048.0,
+   "corr_rl": 6412.0,
+   "corr_si": 6661.0,
+   "harmony_rl": 5572.0,
+   "harmony_si": 5774.0,
+   "libra_rl": 5105.0
+  },
+  "behind": {
+   "G9 g3": {
+    "worst": 20586.0,
+    "all-knowing": 1841.0,
+    "open": 0.18745,
+    "decoders": {
+     "odds": 5153.0,
+     "joint": 7048.0,
+     "corr_rl": 6272.0,
+     "corr_si": 6293.0,
+     "harmony_rl": 5676.0,
+     "harmony_si": 5809.0,
+     "libra_rl": 5314.0
+    }
+   },
+   "G9 g1": {
+    "worst": 10428.0,
+    "all-knowing": 4592.0,
+    "open": 0.05836,
+    "decoders": {
+     "odds": 5957.0,
+     "joint": 7048.0,
+     "corr_rl": 6415.0,
+     "corr_si": 6352.0,
+     "harmony_rl": 6171.0,
+     "harmony_si": 6193.0,
+     "libra_rl": 5988.0
+    }
+   },
+   "G6 g3": {
+    "worst": 20354.0,
+    "all-knowing": 1888.0,
+    "open": 0.18466,
+    "decoders": {
+     "odds": 5165.0,
+     "joint": 7045.0,
+     "corr_rl": 6271.0,
+     "corr_si": 6294.0,
+     "harmony_rl": 5679.0,
+     "harmony_si": 5816.0,
+     "libra_rl": 5320.0
+    }
+   },
+   "G6 g1": {
+    "worst": 10401.0,
+    "all-knowing": 4601.0,
+    "open": 0.058,
+    "decoders": {
+     "odds": 5958.0,
+     "joint": 7045.0,
+     "corr_rl": 6412.0,
+     "corr_si": 6353.0,
+     "harmony_rl": 6173.0,
+     "harmony_si": 6195.0,
+     "libra_rl": 5990.0
+    }
+   },
+   "G99 g3": {
+    "worst": 20588.0,
+    "all-knowing": 1841.0,
+    "open": 0.18747,
+    "decoders": {
+     "odds": 5153.0,
+     "joint": 7048.0,
+     "corr_rl": 6272.0,
+     "corr_si": 6293.0,
+     "harmony_rl": 5676.0,
+     "harmony_si": 5809.0,
+     "libra_rl": 5314.0
+    }
+   },
+   "G99 g1": {
+    "worst": 10428.0,
+    "all-knowing": 4592.0,
+    "open": 0.05836,
+    "decoders": {
+     "odds": 5957.0,
+     "joint": 7048.0,
+     "corr_rl": 6415.0,
+     "corr_si": 6352.0,
+     "harmony_rl": 6171.0,
+     "harmony_si": 6193.0,
+     "libra_rl": 5988.0
+    }
+   },
+   "G3 g99": {
+    "worst": 35057.0,
+    "all-knowing": 2004.0,
+    "open": 0.33053,
+    "decoders": {
+     "odds": 5619.0,
+     "joint": 7338.0,
+     "corr_rl": 6743.0,
+     "corr_si": 6887.0,
+     "harmony_rl": 6128.0,
+     "harmony_si": 6294.0,
+     "libra_rl": 5737.0
+    }
+   },
+   "G1 g99": {
+    "worst": 17813.0,
+    "all-knowing": 6786.0,
+    "open": 0.11027,
+    "decoders": {
+     "odds": 8267.0,
+     "joint": 9066.0,
+     "corr_rl": 8747.0,
+     "corr_si": 8814.0,
+     "harmony_rl": 8479.0,
+     "harmony_si": 8551.0,
+     "libra_rl": 8322.0
+    }
+   }
+  }
+ }
+]

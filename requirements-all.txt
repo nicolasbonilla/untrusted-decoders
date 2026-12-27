@@ -1,0 +1,4 @@
+# everything: tables, figures, the programs that read the runs, and the best possible decoder (untrusted/limit.py)
+-r requirements.txt
+matplotlib>=3.8
+numba>=0.60

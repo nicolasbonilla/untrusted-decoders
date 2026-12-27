@@ -1,0 +1,338 @@
+[
+ {
+  "file": "A_X_d05_p01.npz",
+  "runs": 10000,
+  "W": 0.001300700447238497,
+  "W error": 0.0006663798888533005,
+  "against the longer draws, standard errors": 1.25816303259068,
+  "gaps that agree": [
+   400,
+   400
+  ],
+  "answers of correlated matching that agree": [
+   400,
+   400
+  ],
+  "bytes": 66888
+ },
+ {
+  "file": "A_X_d07_p01.npz",
+  "runs": 10000,
+  "W": 0.00019685999134851738,
+  "W error": 0.0012212625211097067,
+  "against the longer draws, standard errors": 0.6110059755274055,
+  "gaps that agree": [
+   400,
+   400
+  ],
+  "answers of correlated matching that agree": [
+   400,
+   400
+  ],
+  "bytes": 134848
+ },
+ {
+  "file": "B_Z_d09_p01.npz",
+  "runs": 10000,
+  "W": 7.484329984622399e-06,
+  "W error": 0.003124069629515013,
+  "against the longer draws, standard errors": null,
+  "gaps that agree": [
+   400,
+   400
+  ],
+  "answers of correlated matching that agree": [
+   400,
+   400
+  ],
+  "bytes": 266783
+ },
+ {
+  "file": "B_Z_d11_p01.npz",
+  "runs": 10000,
+  "W": 8.344411688626759e-07,
+  "W error": 0.0040345546568482955,
+  "against the longer draws, standard errors": null,
+  "gaps that agree": [
+   400,
+   400
+  ],
+  "answers of correlated matching that agree": [
+   400,
+   400
+  ],
+  "bytes": 419098
+ },
+ {
+  "file": "B_Z_d13_p01.npz",
+  "runs": 10000,
+  "W": 8.780960545112689e-08,
+  "W error": 0.004937865213002025,
+  "against the longer draws, standard errors": null,
+  "gaps that agree": [
+   400,
+   400
+  ],
+  "answers of correlated matching that agree": [
+   400,
+   400
+  ],
+  "bytes": 634489
+ },
+ {
+  "file": "B_Z_d17_p01.npz",
+  "runs": 10000,
+  "W": 8.502294343603409e-10,
+  "W error": 0.006997799538013548,
+  "against the longer draws, standard errors": null,
+  "gaps that agree": [
+   400,
+   400
+  ],
+  "answers of correlated matching that agree": [
+   400,
+   400
+  ],
+  "bytes": 1290449
+ },
+ {
+  "file": "B_Z_d21_p01.npz",
+  "runs": 10000,
+  "W": 7.597710953229905e-12,
+  "W error": 0.009053203578921113,
+  "against the longer draws, standard errors": null,
+  "gaps that agree": [
+   400,
+   400
+  ],
+  "answers of correlated matching that agree": [
+   400,
+   400
+  ],
+  "bytes": 2328626
+ },
+ {
+  "file": "B_Z_d25_p01.npz",
+  "runs": 10000,
+  "W": 6.226400578434493e-14,
+  "W error": 0.00972617240573431,
+  "against the longer draws, standard errors": null,
+  "gaps that agree": [
+   400,
+   400
+  ],
+  "answers of correlated matching that agree": [
+   400,
+   400
+  ],
+  "bytes": 3834943
+ },
+ {
+  "file": "B_Z_d05_p02.npz",
+  "runs": 10000,
+  "W": 0.0035736909544099244,
+  "W error": 0.0030709541456596266,
+  "against the longer draws, standard errors": null,
+  "gaps that agree": [
+   400,
+   400
+  ],
+  "answers of correlated matching that agree": [
+   400,
+   400
+  ],
+  "bytes": 99544
+ },
+ {
+  "file": "B_Z_d07_p02.npz",
+  "runs": 10000,
+  "W": 0.001023725208920909,
+  "W error": 0.0031095513520914483,
+  "against the longer draws, standard errors": null,
+  "gaps that agree": [
+   400,
+   400
+  ],
+  "answers of correlated matching that agree": [
+   400,
+   400
+  ],
+  "bytes": 195255
+ },
+ {
+  "file": "B_Z_d09_p02.npz",
+  "runs": 10000,
+  "W": 0.000259851783088149,
+  "W error": 0.004031602615290499,
+  "against the longer draws, standard errors": null,
+  "gaps that agree": [
+   400,
+   400
+  ],
+  "answers of correlated matching that agree": [
+   400,
+   400
+  ],
+  "bytes": 346089
+ },
+ {
+  "file": "B_Z_d11_p02.npz",
+  "runs": 10000,
+  "W": 6.190817831244026e-05,
+  "W error": 0.004956694186364259,
+  "against the longer draws, standard errors": null,
+  "gaps that agree": [
+   400,
+   400
+  ],
+  "answers of correlated matching that agree": [
+   400,
+   400
+  ],
+  "bytes": 574558
+ },
+ {
+  "file": "A_X_d09_p01.npz",
+  "runs": 10000,
+  "W": 2.757840514463184e-05,
+  "W error": 0.0011939755924511828,
+  "against the longer draws, standard errors": -0.8176582351853731,
+  "gaps that agree": [
+   400,
+   400
+  ],
+  "answers of correlated matching that agree": [
+   400,
+   400
+  ],
+  "bytes": 241282
+ },
+ {
+  "file": "B_Z_d13_p02.npz",
+  "runs": 10000,
+  "W": 1.38427502466225e-05,
+  "W error": 0.007017759860506697,
+  "against the longer draws, standard errors": null,
+  "gaps that agree": [
+   400,
+   400
+  ],
+  "answers of correlated matching that agree": [
+   400,
+   400
+  ],
+  "bytes": 901467
+ },
+ {
+  "file": "A_X_d11_p01.npz",
+  "runs": 10000,
+  "W": 3.5163077758608824e-06,
+  "W error": 0.001540852169729571,
+  "against the longer draws, standard errors": 1.280477458313627,
+  "gaps that agree": [
+   400,
+   400
+  ],
+  "answers of correlated matching that agree": [
+   400,
+   400
+  ],
+  "bytes": 398295
+ },
+ {
+  "file": "A_X_d13_p01.npz",
+  "runs": 10000,
+  "W": 4.302728860135101e-07,
+  "W error": 0.0013643009174855402,
+  "against the longer draws, standard errors": -0.16262451572721315,
+  "gaps that agree": [
+   400,
+   400
+  ],
+  "answers of correlated matching that agree": [
+   400,
+   400
+  ],
+  "bytes": 616058
+ },
+ {
+  "file": "A_X_d17_p01.npz",
+  "runs": 10000,
+  "W": 5.9077591890921025e-09,
+  "W error": 0.0022278014624930145,
+  "against the longer draws, standard errors": -0.6732206016295469,
+  "gaps that agree": [
+   400,
+   400
+  ],
+  "answers of correlated matching that agree": [
+   400,
+   400
+  ],
+  "bytes": 1277225
+ },
+ {
+  "file": "A_X_d21_p01.npz",
+  "runs": 10000,
+  "W": 7.465126057690817e-11,
+  "W error": 0.0032479175344979428,
+  "against the longer draws, standard errors": -0.315687383204916,
+  "gaps that agree": [
+   400,
+   400
+  ],
+  "answers of correlated matching that agree": [
+   400,
+   400
+  ],
+  "bytes": 2330449
+ },
+ {
+  "file": "A_X_d25_p01.npz",
+  "runs": 10000,
+  "W": 8.979731117897977e-13,
+  "W error": 0.005370835734032173,
+  "against the longer draws, standard errors": 0.26463466922938234,
+  "gaps that agree": [
+   400,
+   400
+  ],
+  "answers of correlated matching that agree": [
+   400,
+   400
+  ],
+  "bytes": 3870241
+ },
+ {
+  "file": "B_Z_d05_p01.npz",
+  "runs": 10000,
+  "W": 0.0003867075548633415,
+  "W error": 0.002206366122165605,
+  "against the longer draws, standard errors": null,
+  "gaps that agree": [
+   400,
+   400
+  ],
+  "answers of correlated matching that agree": [
+   400,
+   400
+  ],
+  "bytes": 92017
+ },
+ {
+  "file": "B_Z_d07_p01.npz",
+  "runs": 10000,
+  "W": 6.043461208829385e-05,
+  "W error": 0.002213841883477656,
+  "against the longer draws, standard errors": null,
+  "gaps that agree": [
+   400,
+   400
+  ],
+  "answers of correlated matching that agree": [
+   400,
+   400
+  ],
+  "bytes": 162873
+ }
+]

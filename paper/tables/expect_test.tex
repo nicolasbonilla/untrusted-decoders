@@ -1,0 +1,24 @@
+\begin{table}[tbp]
+\caption{\label{stab:expect_test}Expected and found: the test on data that had played no part. Several values stand in the order of the first column; bold: outside of what was written; $\dagger$: outside on the favorable side.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lll}
+quantity & expected & found \\
+\colrule
+\multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{Standard circuit on the smaller processor of 2024, 35 samples in time, $d=5$, 10 to 50 cycles; the data had not been opened}}} \\[1pt]
+\cell{0.52\textwidth}{$y/\sqrt x$ pooled, $g=1$; 2; 3; 4} & \cell{0.20\textwidth}{0.95--1.04; 0.95--1.04; 0.92--1.01; 0.88--0.99} & \cell{0.21\textwidth}{1.006; 0.993; 0.971; 0.940} \\[1pt]
+\cell{0.52\textwidth}{slope at $g=3$, largest over smallest of the five lengths; fall of the slope of whole runs, as a factor} & \cell{0.20\textwidth}{$\le1.10$; $\ge1.15$} & \cell{0.21\textwidth}{1.027; 1.20} \\[1pt]
+\cell{0.52\textwidth}{slope at every length} & \cell{0.20\textwidth}{0.64--0.82} & \cell{0.21\textwidth}{0.704 to 0.723} \\[1pt]
+\cell{0.52\textwidth}{worst decoder over reference, per place, $g=3$, every length} & \cell{0.20\textwidth}{2.60--3.60} & \cell{0.21\textwidth}{3.16 to 3.22} \\[1pt]
+\cell{0.52\textwidth}{10, 20, 30 cycles predict 50: worst; all-knowing decoder, relative error} & \cell{0.20\textwidth}{$\le0.05$; $\le0.12$} & \cell{0.21\textwidth}{0.003; 0.012} \\[1pt]
+\cell{0.52\textwidth}{nine published decoders behind the check over alone, largest} & \cell{0.20\textwidth}{$\le1.01$} & \cell{0.21\textwidth}{1.0003} \\[1pt]
+\cell{0.52\textwidth}{fall of the error per cycle of the worst decoder from $d=3$ to 5, at 10 and at 30 cycles; share of the samples in which it falls} & \cell{0.20\textwidth}{$\ge1.20$; $\ge0.85$} & \cell{0.21\textwidth}{1.90; 1.00} \\[1pt]
+\cell{0.52\textwidth}{(exploratory) rank correlation of the slope with the error per cycle over the samples} & \cell{0.20\textwidth}{$<0$} & \cell{0.21\textwidth}{$-0.30$} \\[1pt]
+\colrule \multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{The same runs with the weights of the noise model, which do not depend on the run; $W/P$, $B/P$ per place}}} \\[1pt]
+\cell{0.52\textwidth}{$\sqrt{WB}/P$ over that with the weights of the run, at $x=4$; 9} & \cell{0.20\textwidth}{0.97--1.03; 0.97--1.03} & \cell{0.21\textwidth}{1.005; 1.012} \\[1pt]
+\cell{0.52\textwidth}{$y/\sqrt x$ pooled, $g=1$; 2; 3; 4} & \cell{0.20\textwidth}{0.95--1.04; 0.95--1.04; 0.92--1.01; 0.88--0.99} & \cell{0.21\textwidth}{0.994; 0.984; 0.977; 0.964} \\[1pt]
+\cell{0.52\textwidth}{errors of the reference over those with the weights of the run} & \cell{0.20\textwidth}{1.05--1.30} & \cell{0.21\textwidth}{{\boldmath\textbf{1.42}}} \\[1pt]
+\cell{0.52\textwidth}{over the samples: spread of $\ln\sqrt{WB}/P$ over that of $\frac12\ln(W/B)$, $g=3$} & \cell{0.20\textwidth}{$<\frac13$} & \cell{0.21\textwidth}{{\boldmath\textbf{0.73}}} \\[1pt]
+\end{tabular}
+\end{ruledtabular}
+\end{table}

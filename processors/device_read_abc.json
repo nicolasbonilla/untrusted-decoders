@@ -1,0 +1,3613 @@
+{
+ "controls": {
+  "d7_at_q6_7:X:13: tables of the run = computed here": true,
+  "d7_at_q6_7:X:13: the fewest faults always have a proof": true,
+  "d7_at_q6_7:X:13: no proof found where none exists": true,
+  "d7_at_q6_7:X:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d7_at_q6_7:X:13: the decoding graph is the one of the training": true,
+  "d7_at_q6_7:X:13: every mechanism is at most one edge with its observable": true,
+  "d7_at_q6_7:Z:13: tables of the run = computed here": true,
+  "d7_at_q6_7:Z:13: the fewest faults always have a proof": true,
+  "d7_at_q6_7:Z:13: no proof found where none exists": true,
+  "d7_at_q6_7:Z:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d7_at_q6_7:Z:13: the decoding graph is the one of the training": true,
+  "d7_at_q6_7:Z:13: every mechanism is at most one edge with its observable": true,
+  "model_rl:d7_at_q6_7:X:13: tables of the run = computed here": true,
+  "model_rl:d7_at_q6_7:X:13: the fewest faults always have a proof": true,
+  "model_rl:d7_at_q6_7:X:13: no proof found where none exists": true,
+  "model_rl:d7_at_q6_7:X:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "model_rl:d7_at_q6_7:X:13: the decoding graph is the one of the training": true,
+  "model_rl:d7_at_q6_7:X:13: every mechanism is at most one edge with its observable": true,
+  "model_rl:d7_at_q6_7:Z:13: tables of the run = computed here": true,
+  "model_rl:d7_at_q6_7:Z:13: the fewest faults always have a proof": true,
+  "model_rl:d7_at_q6_7:Z:13: no proof found where none exists": true,
+  "model_rl:d7_at_q6_7:Z:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "model_rl:d7_at_q6_7:Z:13: the decoding graph is the one of the training": true,
+  "model_rl:d7_at_q6_7:Z:13: every mechanism is at most one edge with its observable": true,
+  "uniform:7:X:14:0.005: tables of the run = computed here": true,
+  "uniform:7:X:14:0.005: the fewest faults always have a proof": true,
+  "uniform:7:X:14:0.005: no proof found where none exists": true,
+  "uniform:7:X:14:0.005: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "uniform:7:X:14:0.005: every mechanism is at most one edge with its observable": true,
+  "uniform:7:Z:14:0.005: tables of the run = computed here": true,
+  "uniform:7:Z:14:0.005: the fewest faults always have a proof": true,
+  "uniform:7:Z:14:0.005: no proof found where none exists": true,
+  "uniform:7:Z:14:0.005: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "uniform:7:Z:14:0.005: every mechanism is at most one edge with its observable": true,
+  "uniform:7:X:14:0.003: tables of the run = computed here": true,
+  "uniform:7:X:14:0.003: the fewest faults always have a proof": true,
+  "uniform:7:X:14:0.003: no proof found where none exists": true,
+  "uniform:7:X:14:0.003: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "uniform:7:X:14:0.003: every mechanism is at most one edge with its observable": true,
+  "uniform:7:Z:14:0.003: tables of the run = computed here": true,
+  "uniform:7:Z:14:0.003: the fewest faults always have a proof": true,
+  "uniform:7:Z:14:0.003: no proof found where none exists": true,
+  "uniform:7:Z:14:0.003: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "uniform:7:Z:14:0.003: every mechanism is at most one edge with its observable": true,
+  "d3_at_q6_7:X:13: tables of the run = computed here": true,
+  "d3_at_q6_7:X:13: the fewest faults always have a proof": true,
+  "d3_at_q6_7:X:13: no proof found where none exists": true,
+  "d3_at_q6_7:X:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d3_at_q6_7:X:13: the decoding graph is the one of the training": true,
+  "d3_at_q6_7:X:13: every mechanism is at most one edge with its observable": true,
+  "d3_at_q6_7:Z:13: tables of the run = computed here": true,
+  "d3_at_q6_7:Z:13: the fewest faults always have a proof": true,
+  "d3_at_q6_7:Z:13: no proof found where none exists": true,
+  "d3_at_q6_7:Z:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d3_at_q6_7:Z:13: the decoding graph is the one of the training": true,
+  "d3_at_q6_7:Z:13: every mechanism is at most one edge with its observable": true,
+  "d3_at_q10_7:X:13: tables of the run = computed here": true,
+  "d3_at_q10_7:X:13: the fewest faults always have a proof": true,
+  "d3_at_q10_7:X:13: no proof found where none exists": true,
+  "d3_at_q10_7:X:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d3_at_q10_7:X:13: the decoding graph is the one of the training": true,
+  "d3_at_q10_7:X:13: every mechanism is at most one edge with its observable": true,
+  "d3_at_q10_7:Z:13: tables of the run = computed here": true,
+  "d3_at_q10_7:Z:13: the fewest faults always have a proof": true,
+  "d3_at_q10_7:Z:13: no proof found where none exists": true,
+  "d3_at_q10_7:Z:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d3_at_q10_7:Z:13: the decoding graph is the one of the training": true,
+  "d3_at_q10_7:Z:13: every mechanism is at most one edge with its observable": true,
+  "d3_at_q2_7:X:13: tables of the run = computed here": true,
+  "d3_at_q2_7:X:13: the fewest faults always have a proof": true,
+  "d3_at_q2_7:X:13: no proof found where none exists": true,
+  "d3_at_q2_7:X:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d3_at_q2_7:X:13: the decoding graph is the one of the training": true,
+  "d3_at_q2_7:X:13: every mechanism is at most one edge with its observable": true,
+  "d3_at_q2_7:Z:13: tables of the run = computed here": true,
+  "d3_at_q2_7:Z:13: the fewest faults always have a proof": true,
+  "d3_at_q2_7:Z:13: no proof found where none exists": true,
+  "d3_at_q2_7:Z:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d3_at_q2_7:Z:13: the decoding graph is the one of the training": true,
+  "d3_at_q2_7:Z:13: every mechanism is at most one edge with its observable": true,
+  "d3_at_q4_5:X:13: tables of the run = computed here": true,
+  "d3_at_q4_5:X:13: the fewest faults always have a proof": true,
+  "d3_at_q4_5:X:13: no proof found where none exists": true,
+  "d3_at_q4_5:X:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d3_at_q4_5:X:13: the decoding graph is the one of the training": true,
+  "d3_at_q4_5:X:13: every mechanism is at most one edge with its observable": true,
+  "d3_at_q4_5:Z:13: tables of the run = computed here": true,
+  "d3_at_q4_5:Z:13: the fewest faults always have a proof": true,
+  "d3_at_q4_5:Z:13: no proof found where none exists": true,
+  "d3_at_q4_5:Z:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d3_at_q4_5:Z:13: the decoding graph is the one of the training": true,
+  "d3_at_q4_5:Z:13: every mechanism is at most one edge with its observable": true,
+  "d3_at_q4_9:X:13: tables of the run = computed here": true,
+  "d3_at_q4_9:X:13: the fewest faults always have a proof": true,
+  "d3_at_q4_9:X:13: no proof found where none exists": true,
+  "d3_at_q4_9:X:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d3_at_q4_9:X:13: the decoding graph is the one of the training": true,
+  "d3_at_q4_9:X:13: every mechanism is at most one edge with its observable": true,
+  "d3_at_q4_9:Z:13: tables of the run = computed here": true,
+  "d3_at_q4_9:Z:13: the fewest faults always have a proof": true,
+  "d3_at_q4_9:Z:13: no proof found where none exists": true,
+  "d3_at_q4_9:Z:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d3_at_q4_9:Z:13: the decoding graph is the one of the training": true,
+  "d3_at_q4_9:Z:13: every mechanism is at most one edge with its observable": true,
+  "d3_at_q6_11:X:13: tables of the run = computed here": true,
+  "d3_at_q6_11:X:13: the fewest faults always have a proof": true,
+  "d3_at_q6_11:X:13: no proof found where none exists": true,
+  "d3_at_q6_11:X:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d3_at_q6_11:X:13: the decoding graph is the one of the training": true,
+  "d3_at_q6_11:X:13: every mechanism is at most one edge with its observable": true,
+  "d3_at_q6_11:Z:13: tables of the run = computed here": true,
+  "d3_at_q6_11:Z:13: the fewest faults always have a proof": true,
+  "d3_at_q6_11:Z:13: no proof found where none exists": true,
+  "d3_at_q6_11:Z:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d3_at_q6_11:Z:13: the decoding graph is the one of the training": true,
+  "d3_at_q6_11:Z:13: every mechanism is at most one edge with its observable": true,
+  "d3_at_q6_3:X:13: tables of the run = computed here": true,
+  "d3_at_q6_3:X:13: the fewest faults always have a proof": true,
+  "d3_at_q6_3:X:13: no proof found where none exists": true,
+  "d3_at_q6_3:X:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": false,
+  "d3_at_q6_3:X:13: the decoding graph is the one of the training": true,
+  "d3_at_q6_3:X:13: every mechanism is at most one edge with its observable": true,
+  "d3_at_q6_3:Z:13: tables of the run = computed here": true,
+  "d3_at_q6_3:Z:13: the fewest faults always have a proof": true,
+  "d3_at_q6_3:Z:13: no proof found where none exists": true,
+  "d3_at_q6_3:Z:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d3_at_q6_3:Z:13: the decoding graph is the one of the training": true,
+  "d3_at_q6_3:Z:13: every mechanism is at most one edge with its observable": true,
+  "d3_at_q8_5:X:13: tables of the run = computed here": true,
+  "d3_at_q8_5:X:13: the fewest faults always have a proof": true,
+  "d3_at_q8_5:X:13: no proof found where none exists": true,
+  "d3_at_q8_5:X:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d3_at_q8_5:X:13: the decoding graph is the one of the training": true,
+  "d3_at_q8_5:X:13: every mechanism is at most one edge with its observable": true,
+  "d3_at_q8_5:Z:13: tables of the run = computed here": true,
+  "d3_at_q8_5:Z:13: the fewest faults always have a proof": true,
+  "d3_at_q8_5:Z:13: no proof found where none exists": true,
+  "d3_at_q8_5:Z:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d3_at_q8_5:Z:13: the decoding graph is the one of the training": true,
+  "d3_at_q8_5:Z:13: every mechanism is at most one edge with its observable": true,
+  "d3_at_q8_9:X:13: tables of the run = computed here": true,
+  "d3_at_q8_9:X:13: the fewest faults always have a proof": true,
+  "d3_at_q8_9:X:13: no proof found where none exists": true,
+  "d3_at_q8_9:X:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d3_at_q8_9:X:13: the decoding graph is the one of the training": true,
+  "d3_at_q8_9:X:13: every mechanism is at most one edge with its observable": true,
+  "d3_at_q8_9:Z:13: tables of the run = computed here": true,
+  "d3_at_q8_9:Z:13: the fewest faults always have a proof": true,
+  "d3_at_q8_9:Z:13: no proof found where none exists": true,
+  "d3_at_q8_9:Z:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d3_at_q8_9:Z:13: the decoding graph is the one of the training": true,
+  "d3_at_q8_9:Z:13: every mechanism is at most one edge with its observable": true,
+  "d5_at_q4_7:X:13: tables of the run = computed here": true,
+  "d5_at_q4_7:X:13: the fewest faults always have a proof": true,
+  "d5_at_q4_7:X:13: no proof found where none exists": true,
+  "d5_at_q4_7:X:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d5_at_q4_7:X:13: the decoding graph is the one of the training": true,
+  "d5_at_q4_7:X:13: every mechanism is at most one edge with its observable": true,
+  "d5_at_q4_7:Z:13: tables of the run = computed here": true,
+  "d5_at_q4_7:Z:13: the fewest faults always have a proof": true,
+  "d5_at_q4_7:Z:13: no proof found where none exists": true,
+  "d5_at_q4_7:Z:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d5_at_q4_7:Z:13: the decoding graph is the one of the training": true,
+  "d5_at_q4_7:Z:13: every mechanism is at most one edge with its observable": true,
+  "d5_at_q6_5:X:13: tables of the run = computed here": true,
+  "d5_at_q6_5:X:13: the fewest faults always have a proof": true,
+  "d5_at_q6_5:X:13: no proof found where none exists": true,
+  "d5_at_q6_5:X:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d5_at_q6_5:X:13: the decoding graph is the one of the training": true,
+  "d5_at_q6_5:X:13: every mechanism is at most one edge with its observable": true,
+  "d5_at_q6_5:Z:13: tables of the run = computed here": true,
+  "d5_at_q6_5:Z:13: the fewest faults always have a proof": true,
+  "d5_at_q6_5:Z:13: no proof found where none exists": true,
+  "d5_at_q6_5:Z:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d5_at_q6_5:Z:13: the decoding graph is the one of the training": true,
+  "d5_at_q6_5:Z:13: every mechanism is at most one edge with its observable": true,
+  "d5_at_q6_9:X:13: tables of the run = computed here": true,
+  "d5_at_q6_9:X:13: the fewest faults always have a proof": true,
+  "d5_at_q6_9:X:13: no proof found where none exists": true,
+  "d5_at_q6_9:X:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d5_at_q6_9:X:13: the decoding graph is the one of the training": true,
+  "d5_at_q6_9:X:13: every mechanism is at most one edge with its observable": true,
+  "d5_at_q6_9:Z:13: tables of the run = computed here": true,
+  "d5_at_q6_9:Z:13: the fewest faults always have a proof": true,
+  "d5_at_q6_9:Z:13: no proof found where none exists": true,
+  "d5_at_q6_9:Z:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d5_at_q6_9:Z:13: the decoding graph is the one of the training": true,
+  "d5_at_q6_9:Z:13: every mechanism is at most one edge with its observable": true,
+  "d5_at_q8_7:X:13: tables of the run = computed here": true,
+  "d5_at_q8_7:X:13: the fewest faults always have a proof": true,
+  "d5_at_q8_7:X:13: no proof found where none exists": true,
+  "d5_at_q8_7:X:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d5_at_q8_7:X:13: the decoding graph is the one of the training": true,
+  "d5_at_q8_7:X:13: every mechanism is at most one edge with its observable": true,
+  "d5_at_q8_7:Z:13: tables of the run = computed here": true,
+  "d5_at_q8_7:Z:13: the fewest faults always have a proof": true,
+  "d5_at_q8_7:Z:13: no proof found where none exists": true,
+  "d5_at_q8_7:Z:13: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d5_at_q8_7:Z:13: the decoding graph is the one of the training": true,
+  "d5_at_q8_7:Z:13: every mechanism is at most one edge with its observable": true,
+  "d7_at_q6_7:X:10: tables of the run = computed here": true,
+  "d7_at_q6_7:X:10: the fewest faults always have a proof": true,
+  "d7_at_q6_7:X:10: no proof found where none exists": true,
+  "d7_at_q6_7:X:10: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d7_at_q6_7:X:10: the decoding graph is the one of the training": true,
+  "d7_at_q6_7:X:10: every mechanism is at most one edge with its observable": true,
+  "d7_at_q6_7:Z:10: tables of the run = computed here": true,
+  "d7_at_q6_7:Z:10: the fewest faults always have a proof": true,
+  "d7_at_q6_7:Z:10: no proof found where none exists": true,
+  "d7_at_q6_7:Z:10: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d7_at_q6_7:Z:10: the decoding graph is the one of the training": true,
+  "d7_at_q6_7:Z:10: every mechanism is at most one edge with its observable": true,
+  "d7_at_q6_7:X:30: tables of the run = computed here": true,
+  "d7_at_q6_7:X:30: the fewest faults always have a proof": true,
+  "d7_at_q6_7:X:30: no proof found where none exists": true,
+  "d7_at_q6_7:X:30: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": false,
+  "d7_at_q6_7:X:30: the decoding graph is the one of the training": true,
+  "d7_at_q6_7:X:30: every mechanism is at most one edge with its observable": true,
+  "d7_at_q6_7:Z:30: tables of the run = computed here": true,
+  "d7_at_q6_7:Z:30: the fewest faults always have a proof": true,
+  "d7_at_q6_7:Z:30: no proof found where none exists": true,
+  "d7_at_q6_7:Z:30: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d7_at_q6_7:Z:30: the decoding graph is the one of the training": true,
+  "d7_at_q6_7:Z:30: every mechanism is at most one edge with its observable": true,
+  "d7_at_q6_7:X:50: tables of the run = computed here": true,
+  "d7_at_q6_7:X:50: the fewest faults always have a proof": true,
+  "d7_at_q6_7:X:50: no proof found where none exists": true,
+  "d7_at_q6_7:X:50: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d7_at_q6_7:X:50: the decoding graph is the one of the training": true,
+  "d7_at_q6_7:X:50: every mechanism is at most one edge with its observable": true,
+  "d7_at_q6_7:Z:50: tables of the run = computed here": true,
+  "d7_at_q6_7:Z:50: the fewest faults always have a proof": true,
+  "d7_at_q6_7:Z:50: no proof found where none exists": true,
+  "d7_at_q6_7:Z:50: an answer without a witness is never the one of the fewest faults, and the guard gives the other one": true,
+  "d7_at_q6_7:Z:50: the decoding graph is the one of the training": true,
+  "d7_at_q6_7:Z:50: every mechanism is at most one edge with its observable": true
+ },
+ "experiments": [
+  {
+   "source": "d7_at_q6_7:X:13",
+   "key": [
+    "device",
+    7,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 1925,
+     "own": 46056
+    },
+    "list": {
+     "errors": 1763,
+     "own": 48504
+    },
+    "plain": {
+     "errors": 2233,
+     "own": 49920
+    },
+    "fewest": {
+     "errors": 3607,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 1288,
+     "own": 49668
+    },
+    "their_corr_si": {
+     "errors": 1305,
+     "own": 49657
+    },
+    "their_harmony_rl": {
+     "errors": 1100,
+     "own": 49642
+    },
+    "their_harmony_si": {
+     "errors": 1126,
+     "own": 49671
+    }
+   }
+  },
+  {
+   "source": "d7_at_q6_7:Z:13",
+   "key": [
+    "device",
+    7,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 1714,
+     "own": 46328
+    },
+    "list": {
+     "errors": 1526,
+     "own": 48668
+    },
+    "plain": {
+     "errors": 1898,
+     "own": 49953
+    },
+    "fewest": {
+     "errors": 3253,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 986,
+     "own": 49790
+    },
+    "their_corr_si": {
+     "errors": 1110,
+     "own": 49770
+    },
+    "their_harmony_rl": {
+     "errors": 816,
+     "own": 49779
+    },
+    "their_harmony_si": {
+     "errors": 900,
+     "own": 49780
+    }
+   }
+  },
+  {
+   "source": "model_rl:d7_at_q6_7:X:13",
+   "key": [
+    "model_rl",
+    7,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 1536,
+     "own": 46657
+    },
+    "list": {
+     "errors": 1390,
+     "own": 48719
+    },
+    "plain": {
+     "errors": 1720,
+     "own": 49929
+    },
+    "fewest": {
+     "errors": 3167,
+     "own": 50000
+    }
+   }
+  },
+  {
+   "source": "model_rl:d7_at_q6_7:Z:13",
+   "key": [
+    "model_rl",
+    7,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 1529,
+     "own": 46507
+    },
+    "list": {
+     "errors": 1383,
+     "own": 48687
+    },
+    "plain": {
+     "errors": 1742,
+     "own": 49955
+    },
+    "fewest": {
+     "errors": 3365,
+     "own": 50000
+    }
+   }
+  },
+  {
+   "source": "uniform:7:X:14:0.005",
+   "key": [
+    "uniform",
+    7,
+    14,
+    "0.005",
+    "fast"
+   ],
+   "shots": 20000,
+   "decoders": {
+    "released": {
+     "errors": 668,
+     "own": 18410
+    },
+    "list": {
+     "errors": 630,
+     "own": 19386
+    },
+    "plain": {
+     "errors": 909,
+     "own": 19945
+    },
+    "fewest": {
+     "errors": 1537,
+     "own": 20000
+    }
+   }
+  },
+  {
+   "source": "uniform:7:Z:14:0.005",
+   "key": [
+    "uniform",
+    7,
+    14,
+    "0.005",
+    "fast"
+   ],
+   "shots": 20000,
+   "decoders": {
+    "released": {
+     "errors": 672,
+     "own": 18433
+    },
+    "list": {
+     "errors": 618,
+     "own": 19365
+    },
+    "plain": {
+     "errors": 907,
+     "own": 19950
+    },
+    "fewest": {
+     "errors": 1572,
+     "own": 20000
+    }
+   }
+  },
+  {
+   "source": "uniform:7:X:14:0.003",
+   "key": [
+    "uniform",
+    7,
+    14,
+    "0.003",
+    "fast"
+   ],
+   "shots": 20000,
+   "decoders": {
+    "released": {
+     "errors": 97,
+     "own": 19676
+    },
+    "list": {
+     "errors": 94,
+     "own": 19862
+    },
+    "plain": {
+     "errors": 141,
+     "own": 19992
+    },
+    "fewest": {
+     "errors": 262,
+     "own": 20000
+    }
+   }
+  },
+  {
+   "source": "uniform:7:Z:14:0.003",
+   "key": [
+    "uniform",
+    7,
+    14,
+    "0.003",
+    "fast"
+   ],
+   "shots": 20000,
+   "decoders": {
+    "released": {
+     "errors": 107,
+     "own": 19670
+    },
+    "list": {
+     "errors": 98,
+     "own": 19858
+    },
+    "plain": {
+     "errors": 130,
+     "own": 19995
+    },
+    "fewest": {
+     "errors": 297,
+     "own": 20000
+    }
+   }
+  },
+  {
+   "source": "d3_at_q6_7:X:13",
+   "key": [
+    "device",
+    3,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 6734,
+     "own": 47438
+    },
+    "list": {
+     "errors": 6677,
+     "own": 47862
+    },
+    "plain": {
+     "errors": 7432,
+     "own": 50000
+    },
+    "fewest": {
+     "errors": 8195,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 6262,
+     "own": 48609
+    },
+    "their_corr_si": {
+     "errors": 7014,
+     "own": 48426
+    },
+    "their_harmony_rl": {
+     "errors": 6043,
+     "own": 48111
+    },
+    "their_harmony_si": {
+     "errors": 6755,
+     "own": 48317
+    }
+   }
+  },
+  {
+   "source": "d3_at_q6_7:Z:13",
+   "key": [
+    "device",
+    3,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 5094,
+     "own": 47646
+    },
+    "list": {
+     "errors": 5132,
+     "own": 47925
+    },
+    "plain": {
+     "errors": 5819,
+     "own": 50000
+    },
+    "fewest": {
+     "errors": 6186,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 4944,
+     "own": 49006
+    },
+    "their_corr_si": {
+     "errors": 5328,
+     "own": 48577
+    },
+    "their_harmony_rl": {
+     "errors": 4771,
+     "own": 48789
+    },
+    "their_harmony_si": {
+     "errors": 4915,
+     "own": 48796
+    }
+   }
+  },
+  {
+   "source": "d3_at_q10_7:X:13",
+   "key": [
+    "device",
+    3,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 3652,
+     "own": 48408
+    },
+    "list": {
+     "errors": 3634,
+     "own": 48783
+    },
+    "plain": {
+     "errors": 4151,
+     "own": 50000
+    },
+    "fewest": {
+     "errors": 4874,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 3444,
+     "own": 49254
+    },
+    "their_corr_si": {
+     "errors": 3691,
+     "own": 48988
+    },
+    "their_harmony_rl": {
+     "errors": 3367,
+     "own": 49035
+    },
+    "their_harmony_si": {
+     "errors": 3545,
+     "own": 48967
+    }
+   }
+  },
+  {
+   "source": "d3_at_q10_7:Z:13",
+   "key": [
+    "device",
+    3,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 4351,
+     "own": 48341
+    },
+    "list": {
+     "errors": 4378,
+     "own": 48650
+    },
+    "plain": {
+     "errors": 4575,
+     "own": 50000
+    },
+    "fewest": {
+     "errors": 5846,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 3502,
+     "own": 49228
+    },
+    "their_corr_si": {
+     "errors": 4137,
+     "own": 48979
+    },
+    "their_harmony_rl": {
+     "errors": 3429,
+     "own": 49092
+    },
+    "their_harmony_si": {
+     "errors": 3735,
+     "own": 49183
+    }
+   }
+  },
+  {
+   "source": "d3_at_q2_7:X:13",
+   "key": [
+    "device",
+    3,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 3962,
+     "own": 48403
+    },
+    "list": {
+     "errors": 3930,
+     "own": 48676
+    },
+    "plain": {
+     "errors": 4534,
+     "own": 50000
+    },
+    "fewest": {
+     "errors": 4894,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 3628,
+     "own": 49211
+    },
+    "their_corr_si": {
+     "errors": 4056,
+     "own": 48942
+    },
+    "their_harmony_rl": {
+     "errors": 3655,
+     "own": 49084
+    },
+    "their_harmony_si": {
+     "errors": 3842,
+     "own": 48935
+    }
+   }
+  },
+  {
+   "source": "d3_at_q2_7:Z:13",
+   "key": [
+    "device",
+    3,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 3868,
+     "own": 48479
+    },
+    "list": {
+     "errors": 3835,
+     "own": 48780
+    },
+    "plain": {
+     "errors": 4309,
+     "own": 50000
+    },
+    "fewest": {
+     "errors": 5064,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 3389,
+     "own": 49287
+    },
+    "their_corr_si": {
+     "errors": 3893,
+     "own": 49011
+    },
+    "their_harmony_rl": {
+     "errors": 3262,
+     "own": 49033
+    },
+    "their_harmony_si": {
+     "errors": 3584,
+     "own": 49142
+    }
+   }
+  },
+  {
+   "source": "d3_at_q4_5:X:13",
+   "key": [
+    "device",
+    3,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 4679,
+     "own": 48332
+    },
+    "list": {
+     "errors": 4668,
+     "own": 48826
+    },
+    "plain": {
+     "errors": 4994,
+     "own": 50000
+    },
+    "fewest": {
+     "errors": 5653,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 4195,
+     "own": 49467
+    },
+    "their_corr_si": {
+     "errors": 4690,
+     "own": 48970
+    },
+    "their_harmony_rl": {
+     "errors": 4029,
+     "own": 49277
+    },
+    "their_harmony_si": {
+     "errors": 4441,
+     "own": 49091
+    }
+   }
+  },
+  {
+   "source": "d3_at_q4_5:Z:13",
+   "key": [
+    "device",
+    3,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 3697,
+     "own": 48162
+    },
+    "list": {
+     "errors": 3720,
+     "own": 48438
+    },
+    "plain": {
+     "errors": 4339,
+     "own": 50000
+    },
+    "fewest": {
+     "errors": 4747,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 3374,
+     "own": 49241
+    },
+    "their_corr_si": {
+     "errors": 3899,
+     "own": 48862
+    },
+    "their_harmony_rl": {
+     "errors": 3322,
+     "own": 49021
+    },
+    "their_harmony_si": {
+     "errors": 3526,
+     "own": 49000
+    }
+   }
+  },
+  {
+   "source": "d3_at_q4_9:X:13",
+   "key": [
+    "device",
+    3,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 4493,
+     "own": 48190
+    },
+    "list": {
+     "errors": 4508,
+     "own": 48524
+    },
+    "plain": {
+     "errors": 5481,
+     "own": 50000
+    },
+    "fewest": {
+     "errors": 6090,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 4280,
+     "own": 49208
+    },
+    "their_corr_si": {
+     "errors": 4510,
+     "own": 48914
+    },
+    "their_harmony_rl": {
+     "errors": 4069,
+     "own": 48900
+    },
+    "their_harmony_si": {
+     "errors": 4245,
+     "own": 48914
+    }
+   }
+  },
+  {
+   "source": "d3_at_q4_9:Z:13",
+   "key": [
+    "device",
+    3,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 3913,
+     "own": 48203
+    },
+    "list": {
+     "errors": 3954,
+     "own": 48390
+    },
+    "plain": {
+     "errors": 4610,
+     "own": 50000
+    },
+    "fewest": {
+     "errors": 5292,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 3842,
+     "own": 49392
+    },
+    "their_corr_si": {
+     "errors": 4199,
+     "own": 48840
+    },
+    "their_harmony_rl": {
+     "errors": 3746,
+     "own": 49163
+    },
+    "their_harmony_si": {
+     "errors": 3849,
+     "own": 48985
+    }
+   }
+  },
+  {
+   "source": "d3_at_q6_11:X:13",
+   "key": [
+    "device",
+    3,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 4657,
+     "own": 47986
+    },
+    "list": {
+     "errors": 4636,
+     "own": 48408
+    },
+    "plain": {
+     "errors": 5487,
+     "own": 50000
+    },
+    "fewest": {
+     "errors": 6109,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 4391,
+     "own": 48979
+    },
+    "their_corr_si": {
+     "errors": 4772,
+     "own": 48768
+    },
+    "their_harmony_rl": {
+     "errors": 4235,
+     "own": 48305
+    },
+    "their_harmony_si": {
+     "errors": 4509,
+     "own": 48765
+    }
+   }
+  },
+  {
+   "source": "d3_at_q6_11:Z:13",
+   "key": [
+    "device",
+    3,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 4838,
+     "own": 48166
+    },
+    "list": {
+     "errors": 4920,
+     "own": 48460
+    },
+    "plain": {
+     "errors": 5478,
+     "own": 50000
+    },
+    "fewest": {
+     "errors": 6447,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 4305,
+     "own": 49203
+    },
+    "their_corr_si": {
+     "errors": 4788,
+     "own": 48871
+    },
+    "their_harmony_rl": {
+     "errors": 4274,
+     "own": 48998
+    },
+    "their_harmony_si": {
+     "errors": 4396,
+     "own": 49059
+    }
+   }
+  },
+  {
+   "source": "d3_at_q6_3:X:13",
+   "key": [
+    "device",
+    3,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 3928,
+     "own": 48424
+    },
+    "list": {
+     "errors": 3903,
+     "own": 48787
+    },
+    "plain": {
+     "errors": 5034,
+     "own": 49035
+    },
+    "fewest": {
+     "errors": 5624,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 3613,
+     "own": 49000
+    },
+    "their_corr_si": {
+     "errors": 3940,
+     "own": 49030
+    },
+    "their_harmony_rl": {
+     "errors": 3426,
+     "own": 48755
+    },
+    "their_harmony_si": {
+     "errors": 3726,
+     "own": 48938
+    }
+   }
+  },
+  {
+   "source": "d3_at_q6_3:Z:13",
+   "key": [
+    "device",
+    3,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 3407,
+     "own": 48381
+    },
+    "list": {
+     "errors": 3451,
+     "own": 48586
+    },
+    "plain": {
+     "errors": 4446,
+     "own": 50000
+    },
+    "fewest": {
+     "errors": 5443,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 3411,
+     "own": 48941
+    },
+    "their_corr_si": {
+     "errors": 3836,
+     "own": 48788
+    },
+    "their_harmony_rl": {
+     "errors": 3161,
+     "own": 48617
+    },
+    "their_harmony_si": {
+     "errors": 3446,
+     "own": 48930
+    }
+   }
+  },
+  {
+   "source": "d3_at_q8_5:X:13",
+   "key": [
+    "device",
+    3,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 4478,
+     "own": 48307
+    },
+    "list": {
+     "errors": 4487,
+     "own": 48568
+    },
+    "plain": {
+     "errors": 5064,
+     "own": 50000
+    },
+    "fewest": {
+     "errors": 5295,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 4026,
+     "own": 49180
+    },
+    "their_corr_si": {
+     "errors": 4427,
+     "own": 49006
+    },
+    "their_harmony_rl": {
+     "errors": 3949,
+     "own": 49082
+    },
+    "their_harmony_si": {
+     "errors": 4252,
+     "own": 48964
+    }
+   }
+  },
+  {
+   "source": "d3_at_q8_5:Z:13",
+   "key": [
+    "device",
+    3,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 3378,
+     "own": 48486
+    },
+    "list": {
+     "errors": 3398,
+     "own": 48736
+    },
+    "plain": {
+     "errors": 4185,
+     "own": 50000
+    },
+    "fewest": {
+     "errors": 4684,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 3320,
+     "own": 49339
+    },
+    "their_corr_si": {
+     "errors": 3525,
+     "own": 49001
+    },
+    "their_harmony_rl": {
+     "errors": 3212,
+     "own": 49242
+    },
+    "their_harmony_si": {
+     "errors": 3163,
+     "own": 49108
+    }
+   }
+  },
+  {
+   "source": "d3_at_q8_9:X:13",
+   "key": [
+    "device",
+    3,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 6650,
+     "own": 47260
+    },
+    "list": {
+     "errors": 6612,
+     "own": 47682
+    },
+    "plain": {
+     "errors": 7694,
+     "own": 50000
+    },
+    "fewest": {
+     "errors": 8414,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 6271,
+     "own": 48650
+    },
+    "their_corr_si": {
+     "errors": 6828,
+     "own": 48400
+    },
+    "their_harmony_rl": {
+     "errors": 6100,
+     "own": 48435
+    },
+    "their_harmony_si": {
+     "errors": 6644,
+     "own": 48464
+    }
+   }
+  },
+  {
+   "source": "d3_at_q8_9:Z:13",
+   "key": [
+    "device",
+    3,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 5759,
+     "own": 47200
+    },
+    "list": {
+     "errors": 5804,
+     "own": 47634
+    },
+    "plain": {
+     "errors": 6853,
+     "own": 50000
+    },
+    "fewest": {
+     "errors": 8241,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 5454,
+     "own": 48474
+    },
+    "their_corr_si": {
+     "errors": 6135,
+     "own": 48104
+    },
+    "their_harmony_rl": {
+     "errors": 5242,
+     "own": 48019
+    },
+    "their_harmony_si": {
+     "errors": 5627,
+     "own": 48296
+    }
+   }
+  },
+  {
+   "source": "d5_at_q4_7:X:13",
+   "key": [
+    "device",
+    5,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 2595,
+     "own": 47186
+    },
+    "list": {
+     "errors": 2535,
+     "own": 48316
+    },
+    "plain": {
+     "errors": 3339,
+     "own": 49961
+    },
+    "fewest": {
+     "errors": 4663,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 2229,
+     "own": 49393
+    },
+    "their_corr_si": {
+     "errors": 2353,
+     "own": 49318
+    },
+    "their_harmony_rl": {
+     "errors": 1992,
+     "own": 49371
+    },
+    "their_harmony_si": {
+     "errors": 2101,
+     "own": 49372
+    }
+   }
+  },
+  {
+   "source": "d5_at_q4_7:Z:13",
+   "key": [
+    "device",
+    5,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 2327,
+     "own": 47275
+    },
+    "list": {
+     "errors": 2232,
+     "own": 48571
+    },
+    "plain": {
+     "errors": 2716,
+     "own": 49982
+    },
+    "fewest": {
+     "errors": 3757,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 1774,
+     "own": 49526
+    },
+    "their_corr_si": {
+     "errors": 1939,
+     "own": 49465
+    },
+    "their_harmony_rl": {
+     "errors": 1581,
+     "own": 49496
+    },
+    "their_harmony_si": {
+     "errors": 1696,
+     "own": 49520
+    }
+   }
+  },
+  {
+   "source": "d5_at_q6_5:X:13",
+   "key": [
+    "device",
+    5,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 2716,
+     "own": 46822
+    },
+    "list": {
+     "errors": 2610,
+     "own": 48192
+    },
+    "plain": {
+     "errors": 3412,
+     "own": 49806
+    },
+    "fewest": {
+     "errors": 5078,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 2267,
+     "own": 49279
+    },
+    "their_corr_si": {
+     "errors": 2506,
+     "own": 49239
+    },
+    "their_harmony_rl": {
+     "errors": 2060,
+     "own": 49229
+    },
+    "their_harmony_si": {
+     "errors": 2237,
+     "own": 49277
+    }
+   }
+  },
+  {
+   "source": "d5_at_q6_5:Z:13",
+   "key": [
+    "device",
+    5,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 2372,
+     "own": 47225
+    },
+    "list": {
+     "errors": 2300,
+     "own": 48478
+    },
+    "plain": {
+     "errors": 2837,
+     "own": 49916
+    },
+    "fewest": {
+     "errors": 4198,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 1713,
+     "own": 49478
+    },
+    "their_corr_si": {
+     "errors": 1941,
+     "own": 49432
+    },
+    "their_harmony_rl": {
+     "errors": 1532,
+     "own": 49425
+    },
+    "their_harmony_si": {
+     "errors": 1734,
+     "own": 49474
+    }
+   }
+  },
+  {
+   "source": "d5_at_q6_9:X:13",
+   "key": [
+    "device",
+    5,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 3023,
+     "own": 46761
+    },
+    "list": {
+     "errors": 2950,
+     "own": 48024
+    },
+    "plain": {
+     "errors": 3785,
+     "own": 49925
+    },
+    "fewest": {
+     "errors": 5390,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 2626,
+     "own": 49333
+    },
+    "their_corr_si": {
+     "errors": 2717,
+     "own": 49196
+    },
+    "their_harmony_rl": {
+     "errors": 2347,
+     "own": 49306
+    },
+    "their_harmony_si": {
+     "errors": 2452,
+     "own": 49270
+    }
+   }
+  },
+  {
+   "source": "d5_at_q6_9:Z:13",
+   "key": [
+    "device",
+    5,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 3171,
+     "own": 46430
+    },
+    "list": {
+     "errors": 3024,
+     "own": 48025
+    },
+    "plain": {
+     "errors": 3586,
+     "own": 49953
+    },
+    "fewest": {
+     "errors": 5250,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 2317,
+     "own": 49404
+    },
+    "their_corr_si": {
+     "errors": 2614,
+     "own": 49327
+    },
+    "their_harmony_rl": {
+     "errors": 2100,
+     "own": 49345
+    },
+    "their_harmony_si": {
+     "errors": 2264,
+     "own": 49354
+    }
+   }
+  },
+  {
+   "source": "d5_at_q8_7:X:13",
+   "key": [
+    "device",
+    5,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 3157,
+     "own": 46493
+    },
+    "list": {
+     "errors": 2924,
+     "own": 48056
+    },
+    "plain": {
+     "errors": 3717,
+     "own": 49874
+    },
+    "fewest": {
+     "errors": 5346,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 2489,
+     "own": 49152
+    },
+    "their_corr_si": {
+     "errors": 2836,
+     "own": 49054
+    },
+    "their_harmony_rl": {
+     "errors": 2284,
+     "own": 49109
+    },
+    "their_harmony_si": {
+     "errors": 2434,
+     "own": 49139
+    }
+   }
+  },
+  {
+   "source": "d5_at_q8_7:Z:13",
+   "key": [
+    "device",
+    5,
+    13,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 2728,
+     "own": 46772
+    },
+    "list": {
+     "errors": 2647,
+     "own": 48233
+    },
+    "plain": {
+     "errors": 3415,
+     "own": 49985
+    },
+    "fewest": {
+     "errors": 4728,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 2127,
+     "own": 49419
+    },
+    "their_corr_si": {
+     "errors": 2378,
+     "own": 49358
+    },
+    "their_harmony_rl": {
+     "errors": 1914,
+     "own": 49399
+    },
+    "their_harmony_si": {
+     "errors": 2036,
+     "own": 49419
+    }
+   }
+  },
+  {
+   "source": "d7_at_q6_7:X:10",
+   "key": [
+    "device",
+    7,
+    10,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 1499,
+     "own": 47072
+    },
+    "list": {
+     "errors": 1342,
+     "own": 48915
+    },
+    "plain": {
+     "errors": 1651,
+     "own": 49946
+    },
+    "fewest": {
+     "errors": 2660,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 931,
+     "own": 49758
+    },
+    "their_corr_si": {
+     "errors": 987,
+     "own": 49745
+    },
+    "their_harmony_rl": {
+     "errors": 759,
+     "own": 49750
+    },
+    "their_harmony_si": {
+     "errors": 823,
+     "own": 49764
+    },
+    "their_libra_rl": {
+     "errors": 726,
+     "own": 49755
+    }
+   }
+  },
+  {
+   "source": "d7_at_q6_7:Z:10",
+   "key": [
+    "device",
+    7,
+    10,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 1270,
+     "own": 47390
+    },
+    "list": {
+     "errors": 1109,
+     "own": 49057
+    },
+    "plain": {
+     "errors": 1335,
+     "own": 49969
+    },
+    "fewest": {
+     "errors": 2304,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 713,
+     "own": 49826
+    },
+    "their_corr_si": {
+     "errors": 808,
+     "own": 49794
+    },
+    "their_harmony_rl": {
+     "errors": 613,
+     "own": 49820
+    },
+    "their_harmony_si": {
+     "errors": 672,
+     "own": 49828
+    },
+    "their_libra_rl": {
+     "errors": 588,
+     "own": 49828
+    }
+   }
+  },
+  {
+   "source": "d7_at_q6_7:X:30",
+   "key": [
+    "device",
+    7,
+    30,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 5108,
+     "own": 39995
+    },
+    "list": {
+     "errors": 4614,
+     "own": 45899
+    },
+    "plain": {
+     "errors": 5716,
+     "own": 49810
+    },
+    "fewest": {
+     "errors": 9417,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 3366,
+     "own": 49184
+    },
+    "their_corr_si": {
+     "errors": 3482,
+     "own": 49154
+    },
+    "their_harmony_rl": {
+     "errors": 2934,
+     "own": 49190
+    },
+    "their_harmony_si": {
+     "errors": 3054,
+     "own": 49175
+    },
+    "their_libra_rl": {
+     "errors": 2677,
+     "own": 49142
+    }
+   }
+  },
+  {
+   "source": "d7_at_q6_7:Z:30",
+   "key": [
+    "device",
+    7,
+    30,
+    "",
+    "fast"
+   ],
+   "shots": 50000,
+   "decoders": {
+    "released": {
+     "errors": 4738,
+     "own": 40334
+    },
+    "list": {
+     "errors": 4236,
+     "own": 46301
+    },
+    "plain": {
+     "errors": 5611,
+     "own": 49850
+    },
+    "fewest": {
+     "errors": 8811,
+     "own": 50000
+    },
+    "their_corr_rl": {
+     "errors": 3046,
+     "own": 49390
+    },
+    "their_corr_si": {
+     "errors": 3179,
+     "own": 49356
+    },
+    "their_harmony_rl": {
+     "errors": 2638,
+     "own": 49420
+    },
+    "their_harmony_si": {
+     "errors": 2720,
+     "own": 49417
+    },
+    "their_libra_rl": {
+     "errors": 2428,
+     "own": 49400
+    }
+   }
+  },
+  {
+   "source": "d7_at_q6_7:X:50",
+   "key": [
+    "device",
+    7,
+    50,
+    "",
+    "fast"
+   ],
+   "shots": 20000,
+   "decoders": {
+    "released": {
+     "errors": 2972,
+     "own": 14164
+    },
+    "list": {
+     "errors": 2721,
+     "own": 17521
+    },
+    "plain": {
+     "errors": 3358,
+     "own": 19908
+    },
+    "fewest": {
+     "errors": 5042,
+     "own": 20000
+    },
+    "their_corr_rl": {
+     "errors": 1960,
+     "own": 19558
+    },
+    "their_corr_si": {
+     "errors": 2064,
+     "own": 19544
+    },
+    "their_harmony_rl": {
+     "errors": 1814,
+     "own": 19566
+    },
+    "their_harmony_si": {
+     "errors": 1863,
+     "own": 19573
+    },
+    "their_libra_rl": {
+     "errors": 1627,
+     "own": 19551
+    }
+   }
+  },
+  {
+   "source": "d7_at_q6_7:Z:50",
+   "key": [
+    "device",
+    7,
+    50,
+    "",
+    "fast"
+   ],
+   "shots": 20000,
+   "decoders": {
+    "released": {
+     "errors": 2659,
+     "own": 14606
+    },
+    "list": {
+     "errors": 2397,
+     "own": 17868
+    },
+    "plain": {
+     "errors": 3050,
+     "own": 19919
+    },
+    "fewest": {
+     "errors": 4598,
+     "own": 20000
+    },
+    "their_corr_rl": {
+     "errors": 1638,
+     "own": 19671
+    },
+    "their_corr_si": {
+     "errors": 1785,
+     "own": 19635
+    },
+    "their_harmony_rl": {
+     "errors": 1481,
+     "own": 19677
+    },
+    "their_harmony_si": {
+     "errors": 1537,
+     "own": 19679
+    },
+    "their_libra_rl": {
+     "errors": 1381,
+     "own": 19665
+    }
+   }
+  }
+ ],
+ "groups": [
+  {
+   "key": [
+    "device",
+    3,
+    13,
+    "",
+    "fast"
+   ],
+   "events": 6.368673333333334,
+   "decoders": {
+    "released": {
+     "shots": 900000,
+     "errors": 81538,
+     "per_cycle": 0.007630029566284613,
+     "own": 865812,
+     "errors_own": 67174,
+     "ratio_to_plain": 0.8629729586706885,
+     "ratio_low": 0.8582747784731998,
+     "ratio_high": 0.8676968566193236,
+     "better": 36357,
+     "worse": 23410,
+     "p": 0.0,
+     "certified": 880864,
+     "errors_certified": 73602,
+     "guarded": 84801,
+     "repairs": 7936,
+     "spoils": 11199,
+     "guard_ratio": 1.040018151046138,
+     "guard_low": 1.0366327126130972,
+     "guard_high": 1.0434146456548563,
+     "found_by": {
+      "0": 184631,
+      "1": 797200,
+      "2": 865435,
+      "3": 865812,
+      "4": 865812,
+      "5": 865812,
+      "6": 865812,
+      "8": 865812,
+      "12": 865812
+     },
+     "proofs": 865812
+    },
+    "list": {
+     "shots": 900000,
+     "errors": 81647,
+     "per_cycle": 0.007641235325887674,
+     "own": 871715,
+     "errors_own": 69982,
+     "ratio_to_plain": 0.8641265809387734,
+     "ratio_low": 0.8595300986436372,
+     "ratio_high": 0.8687476436988902,
+     "better": 34981,
+     "worse": 22143,
+     "p": 0.0,
+     "certified": 882126,
+     "errors_certified": 74400,
+     "guarded": 85026,
+     "repairs": 7247,
+     "spoils": 10626,
+     "guard_ratio": 1.0413854765025048,
+     "guard_low": 1.0381156129486884,
+     "guard_high": 1.0446656394945795,
+     "found_by": {
+      "0": 184721,
+      "1": 803625,
+      "2": 871399,
+      "3": 871715,
+      "4": 871715,
+      "5": 871715,
+      "6": 871715,
+      "8": 871715,
+      "12": 871715
+     },
+     "proofs": 871715
+    },
+    "plain": {
+     "shots": 900000,
+     "errors": 94485,
+     "per_cycle": 0.008982947733120417,
+     "own": 899035,
+     "errors_own": 93866,
+     "certified": 899173,
+     "errors_certified": 93950,
+     "guarded": 94242,
+     "repairs": 535,
+     "spoils": 292,
+     "guard_ratio": 0.997428163200508,
+     "guard_low": 0.9968325708679106,
+     "guard_high": 0.9980241113904851,
+     "found_by": {
+      "0": 198847,
+      "1": 895142,
+      "2": 899035,
+      "3": 899035,
+      "4": 899035,
+      "5": 899035,
+      "6": 899035,
+      "8": 899035,
+      "12": 899035
+     },
+     "proofs": 899035
+    },
+    "fewest": {
+     "shots": 900000,
+     "errors": 107098,
+     "per_cycle": 0.010345429788520266,
+     "own": 900000,
+     "errors_own": 107098,
+     "ratio_to_plain": 1.1334920886913267,
+     "ratio_low": 1.128395293557798,
+     "ratio_high": 1.1386119052968358,
+     "better": 20444,
+     "worse": 33057,
+     "p": 0.0
+    },
+    "their_corr_rl": {
+     "shots": 900000,
+     "errors": 75651,
+     "per_cycle": 0.007029315504374523,
+     "own": 883669,
+     "errors_own": 70233,
+     "ratio_to_plain": 0.800666772503572,
+     "ratio_low": 0.7962389621390142,
+     "ratio_high": 0.8051192055072579,
+     "better": 38028,
+     "worse": 19194,
+     "p": 0.0,
+     "certified": 885146,
+     "errors_certified": 70836,
+     "guarded": 80874,
+     "repairs": 4815,
+     "spoils": 10038,
+     "guard_ratio": 1.0690407264940318,
+     "guard_low": 1.0657810486745882,
+     "guard_high": 1.072310373996742
+    },
+    "their_corr_si": {
+     "shots": 900000,
+     "errors": 83668,
+     "per_cycle": 0.007849560933757271,
+     "own": 878477,
+     "errors_own": 73185,
+     "ratio_to_plain": 0.8855162195057417,
+     "ratio_low": 0.8805208251088825,
+     "ratio_high": 0.8905399539082753,
+     "better": 38339,
+     "worse": 27522,
+     "p": 0.0,
+     "certified": 880479,
+     "errors_certified": 74245,
+     "guarded": 84342,
+     "repairs": 9423,
+     "spoils": 10097,
+     "guard_ratio": 1.0080556485155614,
+     "guard_low": 1.0047749735066844,
+     "guard_high": 1.0113470352049616
+    },
+    "their_harmony_rl": {
+     "shots": 900000,
+     "errors": 73292,
+     "per_cycle": 0.00679104562676619,
+     "own": 878958,
+     "errors_own": 65863,
+     "ratio_to_plain": 0.7756998465364873,
+     "ratio_low": 0.7711645083650895,
+     "ratio_high": 0.7802618577356317,
+     "better": 41590,
+     "worse": 20397,
+     "p": 0.0,
+     "certified": 880690,
+     "errors_certified": 66566,
+     "guarded": 79148,
+     "repairs": 6726,
+     "spoils": 12582,
+     "guard_ratio": 1.0798995797631392,
+     "guard_low": 1.0760450125994245,
+     "guard_high": 1.0837679546094747
+    },
+    "their_harmony_si": {
+     "shots": 900000,
+     "errors": 78200,
+     "per_cycle": 0.007288339250024034,
+     "own": 879854,
+     "errors_own": 69839,
+     "ratio_to_plain": 0.8276445996719056,
+     "ratio_low": 0.8228804367892412,
+     "ratio_high": 0.8324363452348208,
+     "better": 40193,
+     "worse": 23908,
+     "p": 0.0,
+     "certified": 881799,
+     "errors_certified": 70765,
+     "guarded": 81529,
+     "repairs": 7435,
+     "spoils": 10764,
+     "guard_ratio": 1.0425703324808184,
+     "guard_low": 1.0391236686964223,
+     "guard_high": 1.0460284284860375
+    }
+   }
+  },
+  {
+   "key": [
+    "device",
+    5,
+    13,
+    "",
+    "fast"
+   ],
+   "events": 22.23468,
+   "decoders": {
+    "released": {
+     "shots": 400000,
+     "errors": 22089,
+     "per_cycle": 0.004481104350194776,
+     "own": 374964,
+     "errors_own": 13058,
+     "ratio_to_plain": 0.8240011937180587,
+     "ratio_low": 0.8138887515326181,
+     "ratio_high": 0.8342392814376848,
+     "better": 14111,
+     "worse": 9393,
+     "p": 7.090856920446947e-208,
+     "certified": 395055,
+     "errors_certified": 19823,
+     "guarded": 22502,
+     "repairs": 2266,
+     "spoils": 2679,
+     "guard_ratio": 1.0186970890488478,
+     "guard_low": 1.01241887677209,
+     "guard_high": 1.0250142337776729,
+     "found_by": {
+      "0": 2926,
+      "1": 206495,
+      "2": 297819,
+      "3": 356807,
+      "4": 373702,
+      "5": 374832,
+      "6": 374950,
+      "8": 374964,
+      "12": 374964
+     },
+     "proofs": 374964
+    },
+    "list": {
+     "shots": 400000,
+     "errors": 21222,
+     "per_cycle": 0.004295768981911308,
+     "own": 385895,
+     "errors_own": 16236,
+     "ratio_to_plain": 0.7916588950647219,
+     "ratio_low": 0.7821794260283284,
+     "ratio_high": 0.8012532486534594,
+     "better": 13538,
+     "worse": 7953,
+     "p": 1.837705e-317,
+     "certified": 395767,
+     "errors_certified": 19518,
+     "guarded": 22047,
+     "repairs": 1704,
+     "spoils": 2529,
+     "guard_ratio": 1.0388747526152107,
+     "guard_low": 1.0327683139414974,
+     "guard_high": 1.0450172967665732,
+     "found_by": {
+      "0": 2927,
+      "1": 213433,
+      "2": 307690,
+      "3": 370009,
+      "4": 385346,
+      "5": 385882,
+      "6": 385895,
+      "8": 385895,
+      "12": 385895
+     },
+     "proofs": 385895
+    },
+    "plain": {
+     "shots": 400000,
+     "errors": 26807,
+     "per_cycle": 0.0055045064442487135,
+     "own": 399402,
+     "errors_own": 26580,
+     "certified": 399560,
+     "errors_certified": 26643,
+     "guarded": 26919,
+     "repairs": 164,
+     "spoils": 276,
+     "guard_ratio": 1.004178013205506,
+     "guard_low": 1.0026423383248517,
+     "guard_high": 1.0057160401685021,
+     "found_by": {
+      "0": 3943,
+      "1": 324319,
+      "2": 339029,
+      "3": 398208,
+      "4": 399401,
+      "5": 399402,
+      "6": 399402,
+      "8": 399402,
+      "12": 399402
+     },
+     "proofs": 399402
+    },
+    "fewest": {
+     "shots": 400000,
+     "errors": 38410,
+     "per_cycle": 0.00813521096577502,
+     "own": 400000,
+     "errors_own": 38410,
+     "ratio_to_plain": 1.4328347073525571,
+     "ratio_low": 1.4183944646171898,
+     "ratio_high": 1.4474219618081885,
+     "better": 7949,
+     "worse": 19552,
+     "p": 0.0
+    },
+    "their_corr_rl": {
+     "shots": 400000,
+     "errors": 17542,
+     "per_cycle": 0.003518231252851556,
+     "own": 394984,
+     "errors_own": 16142,
+     "ratio_to_plain": 0.6543813183123811,
+     "ratio_low": 0.6458633113403652,
+     "ratio_high": 0.6630116655296181,
+     "better": 15140,
+     "worse": 5875,
+     "p": 0.0,
+     "certified": 396279,
+     "errors_certified": 16532,
+     "guarded": 19243,
+     "repairs": 1010,
+     "spoils": 2711,
+     "guard_ratio": 1.0969672785315243,
+     "guard_low": 1.08985213968168,
+     "guard_high": 1.1041288688209807
+    },
+    "their_corr_si": {
+     "shots": 400000,
+     "errors": 19284,
+     "per_cycle": 0.003884471820240598,
+     "own": 394389,
+     "errors_own": 17301,
+     "ratio_to_plain": 0.7193643451337337,
+     "ratio_low": 0.7101504534289467,
+     "ratio_high": 0.7286977830557169,
+     "better": 14943,
+     "worse": 7420,
+     "p": 0.0,
+     "certified": 395831,
+     "errors_certified": 17824,
+     "guarded": 20533,
+     "repairs": 1460,
+     "spoils": 2709,
+     "guard_ratio": 1.0647687201825347,
+     "guard_low": 1.0580185566629448,
+     "guard_high": 1.0715619497780968
+    },
+    "their_harmony_rl": {
+     "shots": 400000,
+     "errors": 15810,
+     "per_cycle": 0.003157279155930004,
+     "own": 394680,
+     "errors_own": 14489,
+     "ratio_to_plain": 0.5897713283843772,
+     "ratio_low": 0.5815937749156791,
+     "ratio_high": 0.5980638631056568,
+     "better": 16253,
+     "worse": 5256,
+     "p": 0.0,
+     "certified": 396030,
+     "errors_certified": 14838,
+     "guarded": 17836,
+     "repairs": 972,
+     "spoils": 2998,
+     "guard_ratio": 1.128146742567995,
+     "guard_low": 1.119880686742012,
+     "guard_high": 1.1364738117498892
+    },
+    "their_harmony_si": {
+     "shots": 400000,
+     "errors": 16954,
+     "per_cycle": 0.003395337654664987,
+     "own": 394825,
+     "errors_own": 15586,
+     "ratio_to_plain": 0.6324467489834744,
+     "ratio_low": 0.6239839115932134,
+     "ratio_high": 0.6410243643597753,
+     "better": 15662,
+     "worse": 5809,
+     "p": 0.0,
+     "certified": 396154,
+     "errors_certified": 15956,
+     "guarded": 18804,
+     "repairs": 998,
+     "spoils": 2848,
+     "guard_ratio": 1.1091187920254808,
+     "guard_low": 1.1015940401653344,
+     "guard_high": 1.116694943846495
+    }
+   }
+  },
+  {
+   "key": [
+    "device",
+    7,
+    10,
+    "",
+    "fast"
+   ],
+   "events": 35.23655,
+   "decoders": {
+    "released": {
+     "shots": 100000,
+     "errors": 2769,
+     "per_cycle": 0.002840528148307875,
+     "own": 94462,
+     "errors_own": 1032,
+     "ratio_to_plain": 0.9273275284661755,
+     "ratio_low": 0.8915762232883067,
+     "ratio_high": 0.9645124248374111,
+     "better": 1772,
+     "worse": 1555,
+     "p": 0.00018054545592365324,
+     "certified": 99507,
+     "errors_certified": 2464,
+     "guarded": 2652,
+     "repairs": 305,
+     "spoils": 188,
+     "guard_ratio": 0.9577464788732394,
+     "guard_low": 0.9424886991427087,
+     "guard_high": 0.9732512640506439,
+     "found_by": {
+      "0": 69,
+      "1": 33588,
+      "2": 62873,
+      "3": 80591,
+      "4": 86765,
+      "5": 91879,
+      "6": 94053,
+      "8": 94439,
+      "12": 94462
+     },
+     "proofs": 94462
+    },
+    "list": {
+     "shots": 100000,
+     "errors": 2451,
+     "per_cycle": 0.0025068071920328894,
+     "own": 97972,
+     "errors_own": 1721,
+     "ratio_to_plain": 0.8208305425318151,
+     "ratio_low": 0.7897805357614133,
+     "ratio_high": 0.8531012718660017,
+     "better": 1684,
+     "worse": 1149,
+     "p": 1.0947743685555368e-23,
+     "certified": 99647,
+     "errors_certified": 2272,
+     "guarded": 2446,
+     "repairs": 179,
+     "spoils": 174,
+     "guard_ratio": 0.9979600163198694,
+     "guard_low": 0.983063421771927,
+     "guard_high": 1.0130823425187014,
+     "found_by": {
+      "0": 69,
+      "1": 35284,
+      "2": 66378,
+      "3": 85813,
+      "4": 91837,
+      "5": 96366,
+      "6": 97839,
+      "8": 97972,
+      "12": 97972
+     },
+     "proofs": 97972
+    },
+    "plain": {
+     "shots": 100000,
+     "errors": 2986,
+     "per_cycle": 0.0030694187196179112,
+     "own": 99915,
+     "errors_own": 2954,
+     "certified": 99949,
+     "errors_certified": 2966,
+     "guarded": 2997,
+     "repairs": 20,
+     "spoils": 31,
+     "guard_ratio": 1.0036838580040188,
+     "guard_low": 0.9989986785281038,
+     "guard_high": 1.0083910103886007,
+     "found_by": {
+      "0": 110,
+      "1": 70208,
+      "2": 77052,
+      "3": 96163,
+      "4": 96950,
+      "5": 99820,
+      "6": 99914,
+      "8": 99915,
+      "12": 99915
+     },
+     "proofs": 99915
+    },
+    "fewest": {
+     "shots": 100000,
+     "errors": 4964,
+     "per_cycle": 0.005200804368426515,
+     "own": 100000,
+     "errors_own": 4964,
+     "ratio_to_plain": 1.6624246483590086,
+     "ratio_low": 1.6104696180298503,
+     "ratio_high": 1.7160557892749695,
+     "better": 956,
+     "worse": 2934,
+     "p": 1.655433931702065e-220
+    },
+    "their_corr_rl": {
+     "shots": 100000,
+     "errors": 1644,
+     "per_cycle": 0.0016688435530024526,
+     "own": 99584,
+     "errors_own": 1552,
+     "ratio_to_plain": 0.550569323509712,
+     "ratio_low": 0.5264517888580066,
+     "ratio_high": 0.5757917180744931,
+     "better": 1953,
+     "worse": 611,
+     "p": 1.5152206654544916e-154,
+     "certified": 99729,
+     "errors_certified": 1583,
+     "guarded": 1793,
+     "repairs": 61,
+     "spoils": 210,
+     "guard_ratio": 1.090632603406326,
+     "guard_low": 1.0703279421214957,
+     "guard_high": 1.1113224543640285
+    },
+    "their_corr_si": {
+     "shots": 100000,
+     "errors": 1795,
+     "per_cycle": 0.0018246752035618874,
+     "own": 99539,
+     "errors_own": 1651,
+     "ratio_to_plain": 0.601138647019424,
+     "ratio_low": 0.5753288233071884,
+     "ratio_high": 0.6281063251152231,
+     "better": 1939,
+     "worse": 748,
+     "p": 1.2574457338930953e-116,
+     "certified": 99711,
+     "errors_certified": 1707,
+     "guarded": 1908,
+     "repairs": 88,
+     "spoils": 201,
+     "guard_ratio": 1.0629526462395542,
+     "guard_low": 1.0439862067828436,
+     "guard_high": 1.082263655215793
+    },
+    "their_harmony_rl": {
+     "shots": 100000,
+     "errors": 1372,
+     "per_cycle": 0.0013892418613449253,
+     "own": 99570,
+     "errors_own": 1295,
+     "ratio_to_plain": 0.4594775619557937,
+     "ratio_low": 0.4373332428214212,
+     "ratio_high": 0.4827431561772401,
+     "better": 2108,
+     "worse": 494,
+     "p": 1.8774267616671558e-219,
+     "certified": 99730,
+     "errors_certified": 1322,
+     "guarded": 1542,
+     "repairs": 50,
+     "spoils": 220,
+     "guard_ratio": 1.1239067055393586,
+     "guard_low": 1.0992949914562509,
+     "guard_high": 1.1490694423004701
+    },
+    "their_harmony_si": {
+     "shots": 100000,
+     "errors": 1495,
+     "per_cycle": 0.0015155045950029922,
+     "own": 99592,
+     "errors_own": 1413,
+     "ratio_to_plain": 0.500669792364367,
+     "ratio_low": 0.4777178721235369,
+     "ratio_high": 0.5247244359351823,
+     "better": 2025,
+     "worse": 534,
+     "p": 1.1036842034980263e-190,
+     "certified": 99742,
+     "errors_certified": 1446,
+     "guarded": 1655,
+     "repairs": 49,
+     "spoils": 209,
+     "guard_ratio": 1.1070234113712374,
+     "guard_low": 1.0850874649581,
+     "guard_high": 1.12940281120226
+    },
+    "their_libra_rl": {
+     "shots": 100000,
+     "errors": 1314,
+     "per_cycle": 0.0013298030322178578,
+     "own": 99583,
+     "errors_own": 1242,
+     "ratio_to_plain": 0.44005358338914935,
+     "ratio_low": 0.418524244479991,
+     "ratio_high": 0.4626904147314912,
+     "better": 2121,
+     "worse": 449,
+     "p": 2.8738336437902694e-238,
+     "certified": 99736,
+     "errors_certified": 1271,
+     "guarded": 1492,
+     "repairs": 43,
+     "spoils": 221,
+     "guard_ratio": 1.1354642313546424,
+     "guard_low": 1.1099306359326004,
+     "guard_high": 1.1615852188839657
+    }
+   }
+  },
+  {
+   "key": [
+    "device",
+    7,
+    13,
+    "",
+    "fast"
+   ],
+   "events": 46.62168,
+   "decoders": {
+    "released": {
+     "shots": 100000,
+     "errors": 3639,
+     "per_cycle": 0.0028978933503456816,
+     "own": 92384,
+     "errors_own": 1321,
+     "ratio_to_plain": 0.8809005083514887,
+     "ratio_low": 0.8513567152145144,
+     "ratio_high": 0.9114695306284017,
+     "better": 2523,
+     "worse": 2031,
+     "p": 3.4419287003616494e-13,
+     "certified": 99346,
+     "errors_certified": 3256,
+     "guarded": 3527,
+     "repairs": 383,
+     "spoils": 271,
+     "guard_ratio": 0.9692223138224787,
+     "guard_low": 0.9557565160225208,
+     "guard_high": 0.98287783327994,
+     "found_by": {
+      "0": 7,
+      "1": 23832,
+      "2": 53639,
+      "3": 74669,
+      "4": 82438,
+      "5": 88988,
+      "6": 91845,
+      "8": 92367,
+      "12": 92384
+     },
+     "proofs": 92384
+    },
+    "list": {
+     "shots": 100000,
+     "errors": 3289,
+     "per_cycle": 0.0026102138420481813,
+     "own": 97172,
+     "errors_own": 2280,
+     "ratio_to_plain": 0.7961752602275478,
+     "ratio_low": 0.7700144548964738,
+     "ratio_high": 0.823224864114569,
+     "better": 2395,
+     "worse": 1553,
+     "p": 7.433428263969834e-41,
+     "certified": 99532,
+     "errors_certified": 3064,
+     "guarded": 3307,
+     "repairs": 225,
+     "spoils": 243,
+     "guard_ratio": 1.0054727880814838,
+     "guard_low": 0.9926286918533787,
+     "guard_high": 1.0184830801986164,
+     "found_by": {
+      "0": 8,
+      "1": 25555,
+      "2": 57830,
+      "3": 81422,
+      "4": 88997,
+      "5": 95011,
+      "6": 97000,
+      "8": 97171,
+      "12": 97172
+     },
+     "proofs": 97172
+    },
+    "plain": {
+     "shots": 100000,
+     "errors": 4131,
+     "per_cycle": 0.0033056969551840676,
+     "own": 99873,
+     "errors_own": 4081,
+     "certified": 99923,
+     "errors_certified": 4104,
+     "guarded": 4154,
+     "repairs": 27,
+     "spoils": 50,
+     "guard_ratio": 1.0055676591624303,
+     "guard_low": 1.0014014345658548,
+     "guard_high": 1.0097512168951388,
+     "found_by": {
+      "0": 15,
+      "1": 62570,
+      "2": 70958,
+      "3": 94876,
+      "4": 95894,
+      "5": 99757,
+      "6": 99873,
+      "8": 99873,
+      "12": 99873
+     },
+     "proofs": 99873
+    },
+    "fewest": {
+     "shots": 100000,
+     "errors": 6860,
+     "per_cycle": 0.005643766337990852,
+     "own": 100000,
+     "errors_own": 6860,
+     "ratio_to_plain": 1.6606148632292423,
+     "ratio_low": 1.6160341343196454,
+     "ratio_high": 1.7064254185069239,
+     "better": 1367,
+     "worse": 4096,
+     "p": 3.3510211150727267e-298
+    },
+    "their_corr_rl": {
+     "shots": 100000,
+     "errors": 2274,
+     "per_cycle": 0.0017870558268424097,
+     "own": 99458,
+     "errors_own": 2157,
+     "ratio_to_plain": 0.5504720406681191,
+     "ratio_low": 0.5298673169566702,
+     "ratio_high": 0.5718780114571638,
+     "better": 2708,
+     "worse": 851,
+     "p": 1.709977483543741e-212,
+     "certified": 99669,
+     "errors_certified": 2204,
+     "guarded": 2465,
+     "repairs": 70,
+     "spoils": 261,
+     "guard_ratio": 1.0839929639401935,
+     "guard_low": 1.0677891040910126,
+     "guard_high": 1.100442719793563
+    },
+    "their_corr_si": {
+     "shots": 100000,
+     "errors": 2415,
+     "per_cycle": 0.001900433785347433,
+     "own": 99427,
+     "errors_own": 2263,
+     "ratio_to_plain": 0.5846042120551924,
+     "ratio_low": 0.5630588167383306,
+     "ratio_high": 0.6069740399989135,
+     "better": 2689,
+     "worse": 973,
+     "p": 1.1012109125393143e-176,
+     "certified": 99644,
+     "errors_certified": 2331,
+     "guarded": 2603,
+     "repairs": 84,
+     "spoils": 272,
+     "guard_ratio": 1.0778467908902691,
+     "guard_low": 1.0620657517410843,
+     "guard_high": 1.0938623175899844
+    },
+    "their_harmony_rl": {
+     "shots": 100000,
+     "errors": 1916,
+     "per_cycle": 0.001500571615137225,
+     "own": 99421,
+     "errors_own": 1808,
+     "ratio_to_plain": 0.46381021544420237,
+     "ratio_low": 0.44496525615404653,
+     "ratio_high": 0.4834532875886452,
+     "better": 2880,
+     "worse": 665,
+     "p": 1.1861532318734953e-302,
+     "certified": 99638,
+     "errors_certified": 1851,
+     "guarded": 2148,
+     "repairs": 65,
+     "spoils": 297,
+     "guard_ratio": 1.1210855949895615,
+     "guard_low": 1.1006662962372193,
+     "guard_high": 1.1418837077048303
+    },
+    "their_harmony_si": {
+     "shots": 100000,
+     "errors": 2026,
+     "per_cycle": 0.0015883873596020393,
+     "own": 99451,
+     "errors_own": 1928,
+     "ratio_to_plain": 0.4904381505688695,
+     "ratio_low": 0.4711455281593914,
+     "ratio_high": 0.510520773640964,
+     "better": 2807,
+     "worse": 702,
+     "p": 2.551219656422309e-276,
+     "certified": 99666,
+     "errors_certified": 1979,
+     "guarded": 2266,
+     "repairs": 47,
+     "spoils": 287,
+     "guard_ratio": 1.1184600197433365,
+     "guard_low": 1.0999175740966547,
+     "guard_high": 1.1373150545318387
+    }
+   }
+  },
+  {
+   "key": [
+    "device",
+    7,
+    30,
+    "",
+    "fast"
+   ],
+   "events": 114.71503,
+   "decoders": {
+    "released": {
+     "shots": 100000,
+     "errors": 9846,
+     "per_cycle": 0.00364168907915996,
+     "own": 80329,
+     "errors_own": 3409,
+     "ratio_to_plain": 0.8692504634943057,
+     "ratio_low": 0.8515920336711306,
+     "ratio_high": 0.8872750547322087,
+     "better": 6855,
+     "worse": 5374,
+     "p": 7.561478365733906e-41,
+     "certified": 98963,
+     "errors_certified": 9229,
+     "guarded": 9649,
+     "repairs": 617,
+     "spoils": 420,
+     "guard_ratio": 0.9799918748730448,
+     "guard_low": 0.9736665399976309,
+     "guard_high": 0.9863583017030888,
+     "found_by": {
+      "0": 0,
+      "1": 3554,
+      "2": 20767,
+      "3": 47269,
+      "4": 60341,
+      "5": 73109,
+      "6": 79057,
+      "8": 80293,
+      "12": 80328
+     },
+     "proofs": 80329
+    },
+    "list": {
+     "shots": 100000,
+     "errors": 8850,
+     "per_cycle": 0.0032361333381482615,
+     "own": 92200,
+     "errors_own": 6092,
+     "ratio_to_plain": 0.781318972366911,
+     "ratio_low": 0.7656127568538345,
+     "ratio_high": 0.7973473941174553,
+     "better": 6619,
+     "worse": 4142,
+     "p": 6.514505022752066e-126,
+     "certified": 99245,
+     "errors_certified": 8481,
+     "guarded": 8867,
+     "repairs": 369,
+     "spoils": 386,
+     "guard_ratio": 1.0019209039548023,
+     "guard_low": 0.9958482915878302,
+     "guard_high": 1.0080305466819919,
+     "found_by": {
+      "0": 0,
+      "1": 4312,
+      "2": 25399,
+      "3": 59585,
+      "4": 74150,
+      "5": 87296,
+      "6": 91772,
+      "8": 92197,
+      "12": 92200
+     },
+     "proofs": 92200
+    },
+    "plain": {
+     "shots": 100000,
+     "errors": 11327,
+     "per_cycle": 0.004263077590726083,
+     "own": 99660,
+     "errors_own": 11199,
+     "certified": 99859,
+     "errors_certified": 11272,
+     "guarded": 11358,
+     "repairs": 55,
+     "spoils": 86,
+     "guard_ratio": 1.0027368235190253,
+     "guard_low": 1.0006814500275851,
+     "guard_high": 1.0047964186937888,
+     "found_by": {
+      "0": 0,
+      "1": 31221,
+      "2": 42528,
+      "3": 87463,
+      "4": 89950,
+      "5": 99332,
+      "6": 99658,
+      "8": 99660,
+      "12": 99660
+     },
+     "proofs": 99660
+    },
+    "fewest": {
+     "shots": 100000,
+     "errors": 18228,
+     "per_cycle": 0.007500467420952839,
+     "own": 100000,
+     "errors_own": 18228,
+     "ratio_to_plain": 1.6092522291868985,
+     "ratio_low": 1.582684427118342,
+     "ratio_high": 1.6362660128388078,
+     "better": 3997,
+     "worse": 10898,
+     "p": 0.0
+    },
+    "their_corr_rl": {
+     "shots": 100000,
+     "errors": 6412,
+     "per_cycle": 0.002282128028346375,
+     "own": 98574,
+     "errors_own": 6048,
+     "ratio_to_plain": 0.566081045290015,
+     "ratio_low": 0.5531454119417023,
+     "ratio_high": 0.5793191860920814,
+     "better": 7509,
+     "worse": 2594,
+     "p": 0.0,
+     "certified": 99357,
+     "errors_certified": 6250,
+     "guarded": 6730,
+     "repairs": 162,
+     "spoils": 480,
+     "guard_ratio": 1.0495945102932003,
+     "guard_low": 1.0416896843666477,
+     "guard_high": 1.0575593217162658
+    },
+    "their_corr_si": {
+     "shots": 100000,
+     "errors": 6661,
+     "per_cycle": 0.002377165823638061,
+     "own": 98510,
+     "errors_own": 6229,
+     "ratio_to_plain": 0.5880639180718636,
+     "ratio_low": 0.5747067804387852,
+     "ratio_high": 0.601731497710886,
+     "better": 7517,
+     "worse": 2851,
+     "p": 0.0,
+     "certified": 99322,
+     "errors_certified": 6461,
+     "guarded": 6938,
+     "repairs": 200,
+     "spoils": 477,
+     "guard_ratio": 1.0415853475454135,
+     "guard_low": 1.0338009951803069,
+     "guard_high": 1.049428314810319
+    },
+    "their_harmony_rl": {
+     "shots": 100000,
+     "errors": 5572,
+     "per_cycle": 0.0019653456667821367,
+     "own": 98610,
+     "errors_own": 5289,
+     "ratio_to_plain": 0.49192195638739294,
+     "ratio_low": 0.47999184713291737,
+     "ratio_high": 0.5041485863175298,
+     "better": 7829,
+     "worse": 2074,
+     "p": 0.0,
+     "certified": 99361,
+     "errors_certified": 5446,
+     "guarded": 5958,
+     "repairs": 126,
+     "spoils": 512,
+     "guard_ratio": 1.0692749461593682,
+     "guard_low": 1.060126915899178,
+     "guard_high": 1.0785019164562526
+    },
+    "their_harmony_si": {
+     "shots": 100000,
+     "errors": 5774,
+     "per_cycle": 0.0020409922131058855,
+     "own": 98592,
+     "errors_own": 5488,
+     "ratio_to_plain": 0.5097554515758806,
+     "ratio_low": 0.4975684739072804,
+     "ratio_high": 0.5222409256977001,
+     "better": 7761,
+     "worse": 2208,
+     "p": 0.0,
+     "certified": 99361,
+     "errors_certified": 5644,
+     "guarded": 6153,
+     "repairs": 130,
+     "spoils": 509,
+     "guard_ratio": 1.0656390717007274,
+     "guard_low": 1.056817964746303,
+     "guard_high": 1.0745338071611927
+    },
+    "their_libra_rl": {
+     "shots": 100000,
+     "errors": 5105,
+     "per_cycle": 0.0017917249560194803,
+     "own": 98542,
+     "errors_own": 4825,
+     "ratio_to_plain": 0.45069303434272096,
+     "ratio_low": 0.43916404205527987,
+     "ratio_high": 0.4625246872545196,
+     "better": 8165,
+     "worse": 1943,
+     "p": 0.0,
+     "certified": 99349,
+     "errors_certified": 4984,
+     "guarded": 5513,
+     "repairs": 121,
+     "spoils": 529,
+     "guard_ratio": 1.0799216454456415,
+     "guard_low": 1.0697974293398644,
+     "guard_high": 1.0901416738509677
+    }
+   }
+  },
+  {
+   "key": [
+    "device",
+    7,
+    50,
+    "",
+    "fast"
+   ],
+   "events": 184.1659,
+   "decoders": {
+    "released": {
+     "shots": 40000,
+     "errors": 5631,
+     "per_cycle": 0.0032956821667673997,
+     "own": 28770,
+     "errors_own": 1819,
+     "ratio_to_plain": 0.8787453183520599,
+     "ratio_low": 0.8552736812806675,
+     "ratio_high": 0.9028610974786435,
+     "better": 3831,
+     "worse": 3054,
+     "p": 8.591385860415637e-21,
+     "certified": 39512,
+     "errors_certified": 5350,
+     "guarded": 5557,
+     "repairs": 281,
+     "spoils": 207,
+     "guard_ratio": 0.9868584620848873,
+     "guard_low": 0.9792495903790503,
+     "guard_high": 0.9945264555194485,
+     "found_by": {
+      "0": 0,
+      "1": 210,
+      "2": 3290,
+      "3": 12182,
+      "4": 18159,
+      "5": 24744,
+      "6": 28016,
+      "8": 28744,
+      "12": 28770
+     },
+     "proofs": 28770
+    },
+    "list": {
+     "shots": 40000,
+     "errors": 5118,
+     "per_cycle": 0.002947078891960664,
+     "own": 35389,
+     "errors_own": 3423,
+     "ratio_to_plain": 0.798689138576779,
+     "ratio_low": 0.7776774482534955,
+     "ratio_high": 0.8202685335843544,
+     "better": 3679,
+     "worse": 2389,
+     "p": 1.6712903362906965e-61,
+     "certified": 39646,
+     "errors_certified": 4947,
+     "guarded": 5130,
+     "repairs": 171,
+     "spoils": 183,
+     "guard_ratio": 1.0023446658851114,
+     "guard_low": 0.995156863104701,
+     "guard_high": 1.0095843846103598,
+     "found_by": {
+      "0": 0,
+      "1": 287,
+      "2": 4551,
+      "3": 17586,
+      "4": 25081,
+      "5": 32493,
+      "6": 35112,
+      "8": 35389,
+      "12": 35389
+     },
+     "proofs": 35389
+    },
+    "plain": {
+     "shots": 40000,
+     "errors": 6408,
+     "per_cycle": 0.003847628259275482,
+     "own": 39827,
+     "errors_own": 6322,
+     "certified": 39946,
+     "errors_certified": 6386,
+     "guarded": 6418,
+     "repairs": 22,
+     "spoils": 32,
+     "guard_ratio": 1.0015605493133584,
+     "guard_low": 0.9993137023971604,
+     "guard_high": 1.0038124480176511,
+     "found_by": {
+      "0": 0,
+      "1": 6438,
+      "2": 10644,
+      "3": 32539,
+      "4": 33972,
+      "5": 39645,
+      "6": 39827,
+      "8": 39827,
+      "12": 39827
+     },
+     "proofs": 39827
+    },
+    "fewest": {
+     "shots": 40000,
+     "errors": 9640,
+     "per_cycle": 0.00653472202363542,
+     "own": 40000,
+     "errors_own": 9640,
+     "ratio_to_plain": 1.5043695380774031,
+     "ratio_low": 1.4711170489583587,
+     "ratio_high": 1.538373651979394,
+     "better": 2401,
+     "worse": 5633,
+     "p": 1.527964515019862e-284
+    },
+    "their_corr_rl": {
+     "shots": 40000,
+     "errors": 3598,
+     "per_cycle": 0.0019793617059878366,
+     "own": 39229,
+     "errors_own": 3406,
+     "ratio_to_plain": 0.5614856429463171,
+     "ratio_low": 0.544346335885024,
+     "ratio_high": 0.579164598806869,
+     "better": 4289,
+     "worse": 1479,
+     "p": 1.9122379667814427e-299,
+     "certified": 39703,
+     "errors_certified": 3526,
+     "guarded": 3751,
+     "repairs": 72,
+     "spoils": 225,
+     "guard_ratio": 1.0425236242356866,
+     "guard_low": 1.032982202127502,
+     "guard_high": 1.0521531782939273
+    },
+    "their_corr_si": {
+     "shots": 40000,
+     "errors": 3849,
+     "per_cycle": 0.00213294064739894,
+     "own": 39179,
+     "errors_own": 3604,
+     "ratio_to_plain": 0.6006554307116105,
+     "ratio_low": 0.5828724219214821,
+     "ratio_high": 0.6189809860174711,
+     "better": 4179,
+     "worse": 1620,
+     "p": 2.264164474477853e-247,
+     "certified": 39683,
+     "errors_certified": 3761,
+     "guarded": 3990,
+     "repairs": 88,
+     "spoils": 229,
+     "guard_ratio": 1.0366328916601715,
+     "guard_low": 1.0274430057591155,
+     "guard_high": 1.0459049757974321
+    },
+    "their_harmony_rl": {
+     "shots": 40000,
+     "errors": 3295,
+     "per_cycle": 0.001797004992344975,
+     "own": 39243,
+     "errors_own": 3131,
+     "ratio_to_plain": 0.5142009987515606,
+     "ratio_low": 0.4980146385943103,
+     "ratio_high": 0.5309134443585874,
+     "better": 4368,
+     "worse": 1255,
+     "p": 0.0,
+     "certified": 39697,
+     "errors_certified": 3234,
+     "guarded": 3476,
+     "repairs": 61,
+     "spoils": 242,
+     "guard_ratio": 1.0549317147192716,
+     "guard_low": 1.0443504165888915,
+     "guard_high": 1.065620221951449
+    },
+    "their_harmony_si": {
+     "shots": 40000,
+     "errors": 3400,
+     "per_cycle": 0.001859828219477666,
+     "own": 39252,
+     "errors_own": 3241,
+     "ratio_to_plain": 0.5305867665418227,
+     "ratio_low": 0.5142487940816884,
+     "ratio_high": 0.5474438055455835,
+     "better": 4278,
+     "worse": 1270,
+     "p": 0.0,
+     "certified": 39710,
+     "errors_certified": 3347,
+     "guarded": 3584,
+     "repairs": 53,
+     "spoils": 237,
+     "guard_ratio": 1.0541176470588236,
+     "guard_low": 1.0440867879430293,
+     "guard_high": 1.0642448756869638
+    },
+    "their_libra_rl": {
+     "shots": 40000,
+     "errors": 3008,
+     "per_cycle": 0.0016272426073076218,
+     "own": 39216,
+     "errors_own": 2849,
+     "ratio_to_plain": 0.46941323345817726,
+     "ratio_low": 0.45384222687321235,
+     "ratio_high": 0.48551847029258244,
+     "better": 4555,
+     "worse": 1155,
+     "p": 0.0,
+     "certified": 39693,
+     "errors_certified": 2951,
+     "guarded": 3201,
+     "repairs": 57,
+     "spoils": 250,
+     "guard_ratio": 1.0641622340425532,
+     "guard_low": 1.0524499286427325,
+     "guard_high": 1.07600488112804
+    }
+   }
+  },
+  {
+   "key": [
+    "model_rl",
+    7,
+    13,
+    "",
+    "fast"
+   ],
+   "events": 51.16022,
+   "decoders": {
+    "released": {
+     "shots": 100000,
+     "errors": 3065,
+     "per_cycle": 0.002427141375214381,
+     "own": 93164,
+     "errors_own": 1108,
+     "ratio_to_plain": 0.8853264009243212,
+     "ratio_low": 0.8524522002428693,
+     "ratio_high": 0.9194683713060994,
+     "better": 2176,
+     "worse": 1779,
+     "p": 3.037948867978825e-10,
+     "certified": 99469,
+     "errors_certified": 2758,
+     "guarded": 2982,
+     "repairs": 307,
+     "spoils": 224,
+     "guard_ratio": 0.9729200652528548,
+     "guard_low": 0.9584934816598903,
+     "guard_high": 0.9875637878437855,
+     "found_by": {
+      "0": 3,
+      "1": 22033,
+      "2": 56520,
+      "3": 76486,
+      "4": 83938,
+      "5": 89903,
+      "6": 92641,
+      "8": 93155,
+      "12": 93164
+     },
+     "proofs": 93164
+    },
+    "list": {
+     "shots": 100000,
+     "errors": 2773,
+     "per_cycle": 0.0021897004931782926,
+     "own": 97406,
+     "errors_own": 1918,
+     "ratio_to_plain": 0.8009820912767187,
+     "ratio_low": 0.7718966987400747,
+     "ratio_high": 0.8311634336475717,
+     "better": 2054,
+     "worse": 1365,
+     "p": 5.824177055109599e-32,
+     "certified": 99608,
+     "errors_certified": 2592,
+     "guarded": 2803,
+     "repairs": 181,
+     "spoils": 211,
+     "guard_ratio": 1.01081860800577,
+     "guard_low": 0.9968465966681566,
+     "guard_high": 1.0249864539898283,
+     "found_by": {
+      "0": 3,
+      "1": 23420,
+      "2": 60366,
+      "3": 82538,
+      "4": 89904,
+      "5": 95326,
+      "6": 97198,
+      "8": 97405,
+      "12": 97406
+     },
+     "proofs": 97406
+    },
+    "plain": {
+     "shots": 100000,
+     "errors": 3462,
+     "per_cycle": 0.002752160099720069,
+     "own": 99884,
+     "errors_own": 3414,
+     "certified": 99940,
+     "errors_certified": 3436,
+     "guarded": 3470,
+     "repairs": 26,
+     "spoils": 34,
+     "guard_ratio": 1.002310803004044,
+     "guard_low": 0.9979300672506782,
+     "guard_high": 1.0067107694093067,
+     "found_by": {
+      "0": 4,
+      "1": 67704,
+      "2": 74326,
+      "3": 95622,
+      "4": 96491,
+      "5": 99768,
+      "6": 99884,
+      "8": 99884,
+      "12": 99884
+     },
+     "proofs": 99884
+    },
+    "fewest": {
+     "shots": 100000,
+     "errors": 6532,
+     "per_cycle": 0.00535564787152748,
+     "own": 100000,
+     "errors_own": 6532,
+     "ratio_to_plain": 1.8867706528018486,
+     "ratio_low": 1.8301957579781112,
+     "ratio_high": 1.9450943871747788,
+     "better": 1193,
+     "worse": 4263,
+     "p": 0.0
+    }
+   }
+  },
+  {
+   "key": [
+    "uniform",
+    7,
+    14,
+    "0.003",
+    "fast"
+   ],
+   "events": 32.5152,
+   "decoders": {
+    "released": {
+     "shots": 40000,
+     "errors": 204,
+     "per_cycle": 0.0003941667225981216,
+     "own": 39346,
+     "errors_own": 59,
+     "ratio_to_plain": 0.7527675276752768,
+     "ratio_low": 0.6507838775367971,
+     "ratio_high": 0.870732927292453,
+     "better": 186,
+     "worse": 119,
+     "p": 0.00014877801098793367,
+     "certified": 39924,
+     "errors_certified": 159,
+     "guarded": 190,
+     "repairs": 45,
+     "spoils": 31,
+     "guard_ratio": 0.9313725490196079,
+     "guard_low": 0.8539483335669367,
+     "guard_high": 1.0158165207067373,
+     "found_by": {
+      "0": 31,
+      "1": 17284,
+      "2": 31448,
+      "3": 36517,
+      "4": 38103,
+      "5": 38955,
+      "6": 39298,
+      "8": 39345,
+      "12": 39346
+     },
+     "proofs": 39346
+    },
+    "list": {
+     "shots": 40000,
+     "errors": 192,
+     "per_cycle": 0.0003708768842727306,
+     "own": 39720,
+     "errors_own": 107,
+     "ratio_to_plain": 0.7084870848708487,
+     "ratio_low": 0.6153594249917681,
+     "ratio_high": 0.8157085583527187,
+     "better": 174,
+     "worse": 95,
+     "p": 1.6794637484017157e-06,
+     "certified": 39939,
+     "errors_certified": 161,
+     "guarded": 191,
+     "repairs": 31,
+     "spoils": 30,
+     "guard_ratio": 0.9947916666666666,
+     "guard_low": 0.9183666642825705,
+     "guard_high": 1.0775766353001606,
+     "found_by": {
+      "0": 31,
+      "1": 17533,
+      "2": 31900,
+      "3": 37110,
+      "4": 38675,
+      "5": 39439,
+      "6": 39699,
+      "8": 39720,
+      "12": 39720
+     },
+     "proofs": 39720
+    },
+    "plain": {
+     "shots": 40000,
+     "errors": 271,
+     "per_cycle": 0.0005244416546752451,
+     "own": 39987,
+     "errors_own": 263,
+     "certified": 39990,
+     "errors_certified": 265,
+     "guarded": 269,
+     "repairs": 6,
+     "spoils": 4,
+     "guard_ratio": 0.992619926199262,
+     "guard_low": 0.9700933543946815,
+     "guard_high": 1.015669588317747,
+     "found_by": {
+      "0": 52,
+      "1": 33240,
+      "2": 34324,
+      "3": 39367,
+      "4": 39468,
+      "5": 39977,
+      "6": 39987,
+      "8": 39987,
+      "12": 39987
+     },
+     "proofs": 39987
+    },
+    "fewest": {
+     "shots": 40000,
+     "errors": 559,
+     "per_cycle": 0.0010891211480618113,
+     "own": 40000,
+     "errors_own": 559,
+     "ratio_to_plain": 2.062730627306273,
+     "ratio_low": 1.8511238809129322,
+     "ratio_high": 2.2985266867871266,
+     "better": 87,
+     "worse": 375,
+     "p": 1.2012339198856148e-43
+    }
+   }
+  },
+  {
+   "key": [
+    "uniform",
+    7,
+    14,
+    "0.005",
+    "fast"
+   ],
+   "events": 52.197275,
+   "decoders": {
+    "released": {
+     "shots": 40000,
+     "errors": 1340,
+     "per_cycle": 0.0026602087854178946,
+     "own": 36843,
+     "errors_own": 495,
+     "ratio_to_plain": 0.737885462555066,
+     "ratio_low": 0.699894036934825,
+     "ratio_high": 0.7779391266635495,
+     "better": 1123,
+     "worse": 647,
+     "p": 6.66211188753443e-30,
+     "certified": 39758,
+     "errors_certified": 1214,
+     "guarded": 1330,
+     "repairs": 126,
+     "spoils": 116,
+     "guard_ratio": 0.9925373134328358,
+     "guard_low": 0.9701256336768043,
+     "guard_high": 1.015466744057467,
+     "found_by": {
+      "0": 0,
+      "1": 8364,
+      "2": 21033,
+      "3": 29820,
+      "4": 32979,
+      "5": 35570,
+      "6": 36673,
+      "8": 36841,
+      "12": 36843
+     },
+     "proofs": 36843
+    },
+    "list": {
+     "shots": 40000,
+     "errors": 1248,
+     "per_cycle": 0.00247201738118491,
+     "own": 38751,
+     "errors_own": 879,
+     "ratio_to_plain": 0.6872246696035242,
+     "ratio_low": 0.652629439713944,
+     "ratio_high": 0.7236537578180331,
+     "better": 1071,
+     "worse": 503,
+     "p": 2.397696274879945e-47,
+     "certified": 39807,
+     "errors_certified": 1163,
+     "guarded": 1271,
+     "repairs": 85,
+     "spoils": 108,
+     "guard_ratio": 1.0184294871794872,
+     "guard_low": 0.996647801925543,
+     "guard_high": 1.0406872100182083,
+     "found_by": {
+      "0": 0,
+      "1": 8931,
+      "2": 22412,
+      "3": 32276,
+      "4": 35363,
+      "5": 37881,
+      "6": 38689,
+      "8": 38751,
+      "12": 38751
+     },
+     "proofs": 38751
+    },
+    "plain": {
+     "shots": 40000,
+     "errors": 1816,
+     "per_cycle": 0.003647789595032258,
+     "own": 39895,
+     "errors_own": 1763,
+     "certified": 39953,
+     "errors_certified": 1788,
+     "guarded": 1807,
+     "repairs": 28,
+     "spoils": 19,
+     "guard_ratio": 0.9950440528634361,
+     "guard_low": 0.9876905776949686,
+     "guard_high": 1.0024522755391436,
+     "found_by": {
+      "0": 0,
+      "1": 25087,
+      "2": 27139,
+      "3": 37769,
+      "4": 38068,
+      "5": 39853,
+      "6": 39895,
+      "8": 39895,
+      "12": 39895
+     },
+     "proofs": 39895
+    },
+    "fewest": {
+     "shots": 40000,
+     "errors": 3109,
+     "per_cycle": 0.006456085039070303,
+     "own": 40000,
+     "errors_own": 3109,
+     "ratio_to_plain": 1.7120044052863437,
+     "ratio_low": 1.6413188610276677,
+     "ratio_high": 1.785734114993784,
+     "better": 660,
+     "worse": 1953,
+     "p": 6.002021876359398e-141
+    }
+   }
+  }
+ ],
+ "guesses": {
+  "G1 (forced) fewest faults always proven, graphs identical": false,
+  "G2 errors released / plain": true,
+  "G3 certified 98.5 to 99.8 %, own correction 92 to 95 %": true,
+  "G4 guarded / released errors": true,
+  "G5 errors of plain matching that are proven": true,
+  "G6 ratio released / plain, device against its own error model": true,
+  "G7 certified under the noise of the training": true,
+  "G8 proofs of plain matching found with r at most 5": true,
+  "G9a not certified at 250 cycles 5 to 10 %": null,
+  "G9b the guard costs their best decoders 3 to 12 % more errors (13 cycles)": false
+ }
+}

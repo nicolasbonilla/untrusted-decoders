@@ -1,0 +1,12 @@
+{
+ "all": 544,
+ "held": 404,
+ "good_side": 11,
+ "open": 15,
+ "failed": 125,
+ "elsewhere.all": 71,
+ "elsewhere.held": 21,
+ "elsewhere.good_side": 6,
+ "elsewhere.open": 34,
+ "elsewhere.failed": 16
+}

@@ -1,0 +1,67 @@
+{
+ "codes": 9,
+ "cases": 24,
+ "largest relative difference": 1.1730291877285827e-15,
+ "borders": {
+  "A X": {
+   "kappa": 104.33998045566995,
+   "drift in rows, steps per fault": -0.1541114769287086,
+   "drift in layers per fault": -0.07705578235615836,
+   "largest gain": 5.969999236632447,
+   "smallest loss one step away": 46.199993972151354,
+   "step": [
+    1,
+    0
+   ],
+   "z": 0.21525043702153016,
+   "largest sum over the next fault / inside": 0.9989510675667881,
+   "rows": 12,
+   "places": 660
+  },
+  "A Z": {
+   "kappa": 104.33998045566995,
+   "drift in rows, steps per fault": -0.15411147708831516,
+   "drift in layers per fault": 0.07705578219655179,
+   "largest gain": 5.9699991533657055,
+   "smallest loss one step away": 46.1999939888047,
+   "step": [
+    1,
+    1
+   ],
+   "z": 0.21525043702153016,
+   "largest sum over the next fault / inside": 0.9989061607002024,
+   "rows": 12,
+   "places": 660
+  },
+  "B X": {
+   "kappa": 83.99998885633141,
+   "drift in rows, steps per fault": 0.19047612732280692,
+   "drift in layers per fault": 0.09523809800893283,
+   "largest gain": 1.9999989997465661,
+   "smallest loss one step away": 83.99998885633141,
+   "step": [
+    1,
+    -1
+   ],
+   "z": 0.21525043702153016,
+   "largest sum over the next fault / inside": 0.9982913371636332,
+   "rows": 12,
+   "places": 660
+  },
+  "B Z": {
+   "kappa": 83.99998885633141,
+   "drift in rows, steps per fault": 0.19047612732280692,
+   "drift in layers per fault": 0.09523809800893283,
+   "largest gain": 1.9999989997465661,
+   "smallest loss one step away": 83.99998885633141,
+   "step": [
+    1,
+    -1
+   ],
+   "z": 0.21525043702153016,
+   "largest sum over the next fault / inside": 0.9982913371352129,
+   "rows": 12,
+   "places": 660
+  }
+ }
+}

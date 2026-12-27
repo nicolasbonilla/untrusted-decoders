@@ -1,0 +1,1016 @@
+{
+ "program_sha256": "140b60c2dd9aa3eede246f4783392e9e1b551b3dbaf56acac674160e2ff60d53",
+ "model": "fast",
+ "experiments": [
+  {
+   "experiment": "d7_at_q6_7:X:13",
+   "d": 7,
+   "cycles": 13,
+   "basis": "X",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 4773,
+    "plain_c1": 5430,
+    "released_c": 13913,
+    "plain_c": 13923
+   },
+   "per_cycle": {
+    "released_c1": 0.008082327956568491,
+    "plain_c1": 0.009330234651864777,
+    "released_c": 0.03031523985638801,
+    "plain_c": 0.030347840781752844
+   },
+   "events_dropped_per_shot": 3.20874,
+   "discordant_c1": [
+    2271,
+    2928
+   ],
+   "published_errors": 13924,
+   "same_outcome_c": 49953,
+   "same_outcome_c1": 38047
+  },
+  {
+   "experiment": "d7_at_q6_7:Z:13",
+   "d": 7,
+   "cycles": 13,
+   "basis": "Z",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 4378,
+    "plain_c1": 5277,
+    "released_c": 12987,
+    "plain_c": 13340
+   },
+   "per_cycle": {
+    "released_c1": 0.007349956581398531,
+    "plain_c1": 0.009036209510155158,
+    "released_c": 0.027408102854827532,
+    "plain_c": 0.028491102762304488
+   },
+   "events_dropped_per_shot": 3.2197,
+   "discordant_c1": [
+    2101,
+    3000
+   ],
+   "published_errors": 12967,
+   "same_outcome_c": 49942,
+   "same_outcome_c1": 39085
+  },
+  {
+   "experiment": "d5_at_q4_7:X:13",
+   "d": 5,
+   "cycles": 13,
+   "basis": "X",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 4938,
+    "plain_c1": 6167,
+    "released_c": 10849,
+    "plain_c": 11578
+   },
+   "per_cycle": {
+    "released_c1": 0.00839217127999975,
+    "plain_c1": 0.010776974873926315,
+    "released_c": 0.021415923625018096,
+    "plain_c": 0.02335907422446637
+   },
+   "events_dropped_per_shot": 1.48664,
+   "discordant_c1": [
+    1685,
+    2914
+   ],
+   "published_errors": 10851,
+   "same_outcome_c": 49990,
+   "same_outcome_c1": 41813
+  },
+  {
+   "experiment": "d5_at_q4_7:Z:13",
+   "d": 5,
+   "cycles": 13,
+   "basis": "Z",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 4965,
+    "plain_c1": 5840,
+    "released_c": 9256,
+    "plain_c": 10046
+   },
+   "per_cycle": {
+    "released_c1": 0.008443096731457045,
+    "plain_c1": 0.010128734626746905,
+    "released_c": 0.01747265168902723,
+    "plain_c": 0.019379700718023418
+   },
+   "events_dropped_per_shot": 1.50366,
+   "discordant_c1": [
+    1912,
+    2787
+   ],
+   "published_errors": 9253,
+   "same_outcome_c": 49977,
+   "same_outcome_c1": 43900
+  },
+  {
+   "experiment": "d5_at_q6_5:X:13",
+   "d": 5,
+   "cycles": 13,
+   "basis": "X",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 4965,
+    "plain_c1": 6237,
+    "released_c": 11087,
+    "plain_c": 11835
+   },
+   "per_cycle": {
+    "released_c1": 0.008443096731457045,
+    "plain_c1": 0.010917091036145743,
+    "released_c": 0.02203994489783262,
+    "plain_c": 0.02406739893107801
+   },
+   "events_dropped_per_shot": 1.50286,
+   "discordant_c1": [
+    1754,
+    3026
+   ],
+   "published_errors": 11084,
+   "same_outcome_c": 49981,
+   "same_outcome_c1": 41763
+  },
+  {
+   "experiment": "d5_at_q6_5:Z:13",
+   "d": 5,
+   "cycles": 13,
+   "basis": "Z",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 5110,
+    "plain_c1": 5997,
+    "released_c": 9913,
+    "plain_c": 10614
+   },
+   "per_cycle": {
+    "released_c1": 0.008717673700125439,
+    "plain_c1": 0.010438684009143662,
+    "released_c": 0.019052226767591718,
+    "plain_c": 0.020809202112754888
+   },
+   "events_dropped_per_shot": 1.45788,
+   "discordant_c1": [
+    2040,
+    2927
+   ],
+   "published_errors": 9915,
+   "same_outcome_c": 49974,
+   "same_outcome_c1": 43385
+  },
+  {
+   "experiment": "d5_at_q6_9:X:13",
+   "d": 5,
+   "cycles": 13,
+   "basis": "X",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 5631,
+    "plain_c1": 7016,
+    "released_c": 10051,
+    "plain_c": 10908
+   },
+   "per_cycle": {
+    "released_c1": 0.009719744664679453,
+    "plain_c1": 0.012509819177153436,
+    "released_c": 0.01939206413208855,
+    "plain_c": 0.02156970966672106
+   },
+   "events_dropped_per_shot": 1.5995,
+   "discordant_c1": [
+    1961,
+    3346
+   ],
+   "published_errors": 10050,
+   "same_outcome_c": 49983,
+   "same_outcome_c1": 43423
+  },
+  {
+   "experiment": "d5_at_q6_9:Z:13",
+   "d": 5,
+   "cycles": 13,
+   "basis": "Z",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 5817,
+    "plain_c1": 7032,
+    "released_c": 11134,
+    "plain_c": 11941
+   },
+   "per_cycle": {
+    "released_c1": 0.01008352504940091,
+    "plain_c1": 0.012543195201582757,
+    "released_c": 0.022164340030901897,
+    "plain_c": 0.02436327263134752
+   },
+   "events_dropped_per_shot": 1.59058,
+   "discordant_c1": [
+    2249,
+    3464
+   ],
+   "published_errors": 11132,
+   "same_outcome_c": 49986,
+   "same_outcome_c1": 42433
+  },
+  {
+   "experiment": "d5_at_q8_7:X:13",
+   "d": 5,
+   "cycles": 13,
+   "basis": "X",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 5429,
+    "plain_c1": 6843,
+    "released_c": 11794,
+    "plain_c": 12584
+   },
+   "per_cycle": {
+    "released_c1": 0.009328306039806333,
+    "plain_c1": 0.012150680898999233,
+    "released_c": 0.023953546673519455,
+    "plain_c": 0.026207047699248198
+   },
+   "events_dropped_per_shot": 1.65238,
+   "discordant_c1": [
+    1914,
+    3328
+   ],
+   "published_errors": 11797,
+   "same_outcome_c": 49985,
+   "same_outcome_c1": 41300
+  },
+  {
+   "experiment": "d5_at_q8_7:Z:13",
+   "d": 5,
+   "cycles": 13,
+   "basis": "Z",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 5297,
+    "plain_c1": 6628,
+    "released_c": 10801,
+    "plain_c": 11721
+   },
+   "per_cycle": {
+    "released_c1": 0.009074524302420839,
+    "plain_c1": 0.0117087293285007,
+    "released_c": 0.02129124556362355,
+    "plain_c": 0.02375163936336877
+   },
+   "events_dropped_per_shot": 1.58018,
+   "discordant_c1": [
+    1961,
+    3292
+   ],
+   "published_errors": 10800,
+   "same_outcome_c": 49985,
+   "same_outcome_c1": 42409
+  },
+  {
+   "experiment": "d3_at_q6_7:X:13",
+   "d": 3,
+   "cycles": 13,
+   "basis": "X",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 8537,
+    "plain_c1": 9603,
+    "released_c": 10660,
+    "plain_c": 11462
+   },
+   "per_cycle": {
+    "released_c1": 0.015812279352406033,
+    "plain_c1": 0.01829916767363793,
+    "released_c": 0.020927240879772102,
+    "plain_c": 0.023043455686697856
+   },
+   "events_dropped_per_shot": 0.50204,
+   "discordant_c1": [
+    1954,
+    3020
+   ],
+   "published_errors": 10655,
+   "same_outcome_c": 49989,
+   "same_outcome_c1": 45852
+  },
+  {
+   "experiment": "d3_at_q6_7:Z:13",
+   "d": 3,
+   "cycles": 13,
+   "basis": "Z",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 6692,
+    "plain_c1": 9470,
+    "released_c": 8771,
+    "plain_c": 11154
+   },
+   "per_cycle": {
+    "released_c1": 0.011839785779460488,
+    "plain_c1": 0.017980363323294446,
+    "released_c": 0.016345176133331862,
+    "plain_c": 0.022217392217829257
+   },
+   "events_dropped_per_shot": 0.48342,
+   "discordant_c1": [
+    1593,
+    4371
+   ],
+   "published_errors": 8766,
+   "same_outcome_c": 49963,
+   "same_outcome_c1": 46462
+  },
+  {
+   "experiment": "d3_at_q10_7:X:13",
+   "d": 3,
+   "cycles": 13,
+   "basis": "X",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 5301,
+    "plain_c1": 6909,
+    "released_c": 7192,
+    "plain_c": 8513
+   },
+   "per_cycle": {
+    "released_c1": 0.009082191568725029,
+    "plain_c1": 0.012287319021713705,
+    "released_c": 0.01287847275465065,
+    "plain_c": 0.015758019245204924
+   },
+   "events_dropped_per_shot": 0.47098,
+   "discordant_c1": [
+    1117,
+    2725
+   ],
+   "published_errors": 7193,
+   "same_outcome_c": 49993,
+   "same_outcome_c1": 46908
+  },
+  {
+   "experiment": "d3_at_q10_7:Z:13",
+   "d": 3,
+   "cycles": 13,
+   "basis": "Z",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 5384,
+    "plain_c1": 7260,
+    "released_c": 7357,
+    "plain_c": 8931
+   },
+   "per_cycle": {
+    "released_c1": 0.00924161250728972,
+    "plain_c1": 0.01302180844203027,
+    "released_c": 0.013227152785973029,
+    "plain_c": 0.016713648213546872
+   },
+   "events_dropped_per_shot": 0.42544,
+   "discordant_c1": [
+    1234,
+    3110
+   ],
+   "published_errors": 7363,
+   "same_outcome_c": 49944,
+   "same_outcome_c1": 46951
+  },
+  {
+   "experiment": "d3_at_q2_7:X:13",
+   "d": 3,
+   "cycles": 13,
+   "basis": "X",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 5714,
+    "plain_c1": 7082,
+    "released_c": 9068,
+    "plain_c": 10090
+   },
+   "per_cycle": {
+    "released_c1": 0.009881676559955532,
+    "plain_c1": 0.012647672387829989,
+    "released_c": 0.01703185382293132,
+    "plain_c": 0.0194886299764786
+   },
+   "events_dropped_per_shot": 0.42434,
+   "discordant_c1": [
+    1132,
+    2500
+   ],
+   "published_errors": 9069,
+   "same_outcome_c": 49993,
+   "same_outcome_c1": 45079
+  },
+  {
+   "experiment": "d3_at_q2_7:Z:13",
+   "d": 3,
+   "cycles": 13,
+   "basis": "Z",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 4879,
+    "plain_c1": 7085,
+    "released_c": 6292,
+    "plain_c": 8139
+   },
+   "per_cycle": {
+    "released_c1": 0.008281109545366094,
+    "plain_c1": 0.012653949573537437,
+    "released_c": 0.011027521224678094,
+    "plain_c": 0.0149217544131095
+   },
+   "events_dropped_per_shot": 0.44878,
+   "discordant_c1": [
+    1100,
+    3306
+   ],
+   "published_errors": 6295,
+   "same_outcome_c": 49971,
+   "same_outcome_c1": 47386
+  },
+  {
+   "experiment": "d3_at_q4_5:X:13",
+   "d": 3,
+   "cycles": 13,
+   "basis": "X",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 6646,
+    "plain_c1": 7989,
+    "released_c": 9332,
+    "plain_c": 10380
+   },
+   "per_cycle": {
+    "released_c1": 0.011745546306700383,
+    "plain_c1": 0.014591156848285047,
+    "released_c": 0.017652226989649744,
+    "plain_c": 0.020214085478589938
+   },
+   "events_dropped_per_shot": 0.45526,
+   "discordant_c1": [
+    1367,
+    2710
+   ],
+   "published_errors": 9333,
+   "same_outcome_c": 49999,
+   "same_outcome_c1": 45585
+  },
+  {
+   "experiment": "d3_at_q4_5:Z:13",
+   "d": 3,
+   "cycles": 13,
+   "basis": "Z",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 5109,
+    "plain_c1": 6852,
+    "released_c": 6502,
+    "plain_c": 8027
+   },
+   "per_cycle": {
+    "released_c1": 0.00871577374681809,
+    "plain_c1": 0.012169286347440522,
+    "released_c": 0.011451938875307988,
+    "plain_c": 0.014674652960731782
+   },
+   "events_dropped_per_shot": 0.43672,
+   "discordant_c1": [
+    1175,
+    2918
+   ],
+   "published_errors": 6490,
+   "same_outcome_c": 49962,
+   "same_outcome_c1": 47705
+  },
+  {
+   "experiment": "d3_at_q4_9:X:13",
+   "d": 3,
+   "cycles": 13,
+   "basis": "X",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 6406,
+    "plain_c1": 8179,
+    "released_c": 7998,
+    "plain_c": 9514
+   },
+   "per_cycle": {
+    "released_c1": 0.011257370453852833,
+    "plain_c1": 0.015010372239265601,
+    "released_c": 0.014610916672110341,
+    "plain_c": 0.01808555252585564
+   },
+   "events_dropped_per_shot": 0.3947,
+   "discordant_c1": [
+    1204,
+    2977
+   ],
+   "published_errors": 8001,
+   "same_outcome_c": 49997,
+   "same_outcome_c1": 46929
+  },
+  {
+   "experiment": "d3_at_q4_9:Z:13",
+   "d": 3,
+   "cycles": 13,
+   "basis": "Z",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 5138,
+    "plain_c1": 8225,
+    "released_c": 7478,
+    "plain_c": 10003
+   },
+   "per_cycle": {
+    "released_c1": 0.008770908223843243,
+    "plain_c1": 0.015112523535916023,
+    "released_c": 0.013484769777104999,
+    "plain_c": 0.019273532594187626
+   },
+   "events_dropped_per_shot": 0.39464,
+   "discordant_c1": [
+    1287,
+    4374
+   ],
+   "published_errors": 7479,
+   "same_outcome_c": 49963,
+   "same_outcome_c1": 46633
+  },
+  {
+   "experiment": "d3_at_q6_11:X:13",
+   "d": 3,
+   "cycles": 13,
+   "basis": "X",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 6304,
+    "plain_c1": 7911,
+    "released_c": 7521,
+    "plain_c": 8875
+   },
+   "per_cycle": {
+    "released_c1": 0.011051654904923491,
+    "plain_c1": 0.014420308129494297,
+    "released_c": 0.013576715231560121,
+    "plain_c": 0.016584299292305427
+   },
+   "events_dropped_per_shot": 0.45178,
+   "discordant_c1": [
+    1431,
+    3038
+   ],
+   "published_errors": 7520,
+   "same_outcome_c": 49987,
+   "same_outcome_c1": 47432
+  },
+  {
+   "experiment": "d3_at_q6_11:Z:13",
+   "d": 3,
+   "cycles": 13,
+   "basis": "Z",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 5653,
+    "plain_c1": 7942,
+    "released_c": 7834,
+    "plain_c": 9699
+   },
+   "per_cycle": {
+    "released_c1": 0.00976260388932887,
+    "plain_c1": 0.014488123179922707,
+    "released_c": 0.014252354365948794,
+    "plain_c": 0.018530865595443258
+   },
+   "events_dropped_per_shot": 0.4316,
+   "discordant_c1": [
+    1394,
+    3683
+   ],
+   "published_errors": 7843,
+   "same_outcome_c": 49959,
+   "same_outcome_c1": 46630
+  },
+  {
+   "experiment": "d3_at_q6_3:X:13",
+   "d": 3,
+   "cycles": 13,
+   "basis": "X",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 5232,
+    "plain_c1": 6595,
+    "released_c": 7113,
+    "plain_c": 8218
+   },
+   "per_cycle": {
+    "released_c1": 0.008950132188473348,
+    "plain_c1": 0.011641317929990513,
+    "released_c": 0.012712583475823935,
+    "plain_c": 0.01509696210611372
+   },
+   "events_dropped_per_shot": 0.39112,
+   "discordant_c1": [
+    1138,
+    2501
+   ],
+   "published_errors": 7114,
+   "same_outcome_c": 49997,
+   "same_outcome_c1": 46986
+  },
+  {
+   "experiment": "d3_at_q6_3:Z:13",
+   "d": 3,
+   "cycles": 13,
+   "basis": "Z",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 4331,
+    "plain_c1": 6198,
+    "released_c": 6387,
+    "plain_c": 7923
+   },
+   "per_cycle": {
+    "released_c1": 0.007263677434919125,
+    "plain_c1": 0.01083896690798547,
+    "released_c": 0.011218972073281652,
+    "plain_c": 0.014446545635587116
+   },
+   "events_dropped_per_shot": 0.39024,
+   "discordant_c1": [
+    1040,
+    2907
+   ],
+   "published_errors": 6388,
+   "same_outcome_c": 49963,
+   "same_outcome_c1": 47133
+  },
+  {
+   "experiment": "d3_at_q8_5:X:13",
+   "d": 3,
+   "cycles": 13,
+   "basis": "X",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 6281,
+    "plain_c1": 7874,
+    "released_c": 7542,
+    "plain_c": 8951
+   },
+   "per_cycle": {
+    "released_c1": 0.011005411234048412,
+    "plain_c1": 0.014339516078258396,
+    "released_c": 0.013621694734966161,
+    "plain_c": 0.01675994511539719
+   },
+   "events_dropped_per_shot": 0.38014,
+   "discordant_c1": [
+    1276,
+    2869
+   ],
+   "published_errors": 7543,
+   "same_outcome_c": 49991,
+   "same_outcome_c1": 47452
+  },
+  {
+   "experiment": "d3_at_q8_5:Z:13",
+   "d": 3,
+   "cycles": 13,
+   "basis": "Z",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 4598,
+    "plain_c1": 6646,
+    "released_c": 6606,
+    "plain_c": 8329
+   },
+   "per_cycle": {
+    "released_c1": 0.007756245396244366,
+    "plain_c1": 0.011745546306700383,
+    "released_c": 0.011663775990692349,
+    "plain_c": 0.015344430765967976
+   },
+   "events_dropped_per_shot": 0.38786,
+   "discordant_c1": [
+    1063,
+    3111
+   ],
+   "published_errors": 6610,
+   "same_outcome_c": 49958,
+   "same_outcome_c1": 47074
+  },
+  {
+   "experiment": "d3_at_q8_9:X:13",
+   "d": 3,
+   "cycles": 13,
+   "basis": "X",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 9177,
+    "plain_c1": 11472,
+    "released_c": 10375,
+    "plain_c": 12329
+   },
+   "per_cycle": {
+    "released_c1": 0.017286834077944013,
+    "plain_c1": 0.023070565657816955,
+    "released_c": 0.020201465511227923,
+    "plain_c": 0.025465530418820326
+   },
+   "events_dropped_per_shot": 0.52794,
+   "discordant_c1": [
+    2152,
+    4447
+   ],
+   "published_errors": 10374,
+   "same_outcome_c": 49989,
+   "same_outcome_c1": 47037
+  },
+  {
+   "experiment": "d3_at_q8_9:Z:13",
+   "d": 3,
+   "cycles": 13,
+   "basis": "Z",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 7924,
+    "plain_c1": 10469,
+    "released_c": 10270,
+    "plain_c": 12317
+   },
+   "per_cycle": {
+    "released_c1": 0.014448732862571978,
+    "plain_c1": 0.02043939007137502,
+    "released_c": 0.01993736202894225,
+    "plain_c": 0.02543097588708282
+   },
+   "events_dropped_per_shot": 0.53006,
+   "discordant_c1": [
+    2015,
+    4560
+   ],
+   "published_errors": 10276,
+   "same_outcome_c": 49938,
+   "same_outcome_c1": 45758
+  },
+  {
+   "experiment": "d7_at_q6_7:X:10",
+   "d": 7,
+   "cycles": 10,
+   "basis": "X",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 3587,
+    "plain_c1": 4036,
+    "released_c": 12695,
+    "plain_c": 12422
+   },
+   "per_cycle": {
+    "released_c1": 0.0076842212399005905,
+    "plain_c1": 0.008726409193034523,
+    "released_c": 0.03421642993444879,
+    "plain_c": 0.03319321214878301
+   },
+   "events_dropped_per_shot": 3.1723,
+   "discordant_c1": [
+    1808,
+    2257
+   ],
+   "published_errors": 12696,
+   "same_outcome_c": 49975,
+   "same_outcome_c1": 38697
+  },
+  {
+   "experiment": "d7_at_q6_7:Z:10",
+   "d": 7,
+   "cycles": 10,
+   "basis": "Z",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 3354,
+    "plain_c1": 3896,
+    "released_c": 12297,
+    "plain_c": 12357
+   },
+   "per_cycle": {
+    "released_c1": 0.007151125761154897,
+    "plain_c1": 0.008399312820890126,
+    "released_c": 0.032731361865041164,
+    "plain_c": 0.03295253707900481
+   },
+   "events_dropped_per_shot": 3.13912,
+   "discordant_c1": [
+    1624,
+    2166
+   ],
+   "published_errors": 12292,
+   "same_outcome_c": 49955,
+   "same_outcome_c1": 39102
+  },
+  {
+   "experiment": "d7_at_q6_7:X:30",
+   "d": 7,
+   "cycles": 30,
+   "basis": "X",
+   "shots": 50000,
+   "errors": {
+    "released_c1": 10642,
+    "plain_c1": 12438,
+    "released_c": 17092,
+    "plain_c": 17815
+   },
+   "per_cycle": {
+    "released_c1": 0.009157903573683956,
+    "plain_c1": 0.011339430251248062,
+    "released_c": 0.018820009322126408,
+    "plain_c": 0.020355395881701266
+   },
+   "events_dropped_per_shot": 3.39672,
+   "discordant_c1": [
+    5068,
+    6864
+   ],
+   "published_errors": 17094,
+   "same_outcome_c": 49944,
+   "same_outcome_c1": 37902
+  },
+  {
+   "experiment": "d7_at_q6_7:Z:30",
+   "d": 7,
+   "cycles": 30,
+   "basis": "Z",
+   "shots": 21125,
+   "errors": {
+    "released_c1": 4300,
+    "plain_c1": 5022,
+    "released_c": 7034,
+    "plain_c": 7305
+   },
+   "per_cycle": {
+    "released_c1": 0.008636712371011546,
+    "plain_c1": 0.01063893545574296,
+    "released_c": 0.01794404635442326,
+    "plain_c": 0.01922641934038566
+   },
+   "events_dropped_per_shot": 3.3013491124260357,
+   "discordant_c1": [
+    2075,
+    2797
+   ],
+   "published_errors": 7028,
+   "same_outcome_c": 21095,
+   "same_outcome_c1": 16361
+  }
+ ],
+ "pooled": {
+  "d3_c13": {
+   "experiments": 18,
+   "shots": 900000,
+   "errors": {
+    "released_c1": 109306,
+    "plain_c1": 143761,
+    "released_c": 144298,
+    "plain_c": 172854
+   },
+   "per_cycle_mean": {
+    "released_c1": 0.010675197001826169,
+    "plain_c1": 0.014708741869694151,
+    "released_c": 0.01476789962933074,
+    "plain_c": 0.018447237673830545
+   },
+   "discordant_c1": [
+    24672,
+    59127
+   ],
+   "published_errors": 144312,
+   "same_outcome_c": 0.9995066666666667,
+   "same_outcome_c_least": 0.99876
+  },
+  "d5_c13": {
+   "experiments": 8,
+   "shots": 400000,
+   "errors": {
+    "released_c1": 42152,
+    "plain_c1": 51760,
+    "released_c": 84885,
+    "plain_c": 91227
+   },
+   "per_cycle_mean": {
+    "released_c1": 0.009025267312418352,
+    "plain_c1": 0.011396738644024844,
+    "released_c": 0.02084774292245039,
+    "plain_c": 0.02293838066837603
+   },
+   "discordant_c1": [
+    15476,
+    25084
+   ],
+   "published_errors": 84882,
+   "same_outcome_c": 0.9996525,
+   "same_outcome_c_least": 0.99948
+  },
+  "d7_c10": {
+   "experiments": 2,
+   "shots": 100000,
+   "errors": {
+    "released_c1": 6941,
+    "plain_c1": 7932,
+    "released_c": 24992,
+    "plain_c": 24779
+   },
+   "per_cycle_mean": {
+    "released_c1": 0.007417673500527744,
+    "plain_c1": 0.008562861006962325,
+    "released_c": 0.033473895899744976,
+    "plain_c": 0.03307287461389391
+   },
+   "discordant_c1": [
+    3432,
+    4423
+   ],
+   "published_errors": 24988,
+   "same_outcome_c": 0.9993,
+   "same_outcome_c_least": 0.9991
+  },
+  "d7_c13": {
+   "experiments": 2,
+   "shots": 100000,
+   "errors": {
+    "released_c1": 9151,
+    "plain_c1": 10707,
+    "released_c": 26900,
+    "plain_c": 27263
+   },
+   "per_cycle_mean": {
+    "released_c1": 0.007716142268983511,
+    "plain_c1": 0.009183222081009967,
+    "released_c": 0.02886167135560777,
+    "plain_c": 0.029419471772028666
+   },
+   "discordant_c1": [
+    4372,
+    5928
+   ],
+   "published_errors": 26891,
+   "same_outcome_c": 0.99895,
+   "same_outcome_c_least": 0.99884
+  },
+  "d7_c30": {
+   "experiments": 2,
+   "shots": 71125,
+   "errors": {
+    "released_c1": 14942,
+    "plain_c1": 17460,
+    "released_c": 24126,
+    "plain_c": 25120
+   },
+   "per_cycle_mean": {
+    "released_c1": 0.008897307972347751,
+    "plain_c1": 0.01098918285349551,
+    "released_c": 0.018382027838274834,
+    "plain_c": 0.019790907611043462
+   },
+   "discordant_c1": [
+    7143,
+    9661
+   ],
+   "published_errors": 24122,
+   "same_outcome_c": 0.9987908611599297,
+   "same_outcome_c_least": 0.9985798816568048
+  }
+ },
+ "guesses": {
+  "F1 same outcome as published on at least 99.9 % in each experiment": {
+   "3": false,
+   "5": true,
+   "7": false
+  },
+  "F2 plain without the last layer within 10 % (d = 7), 35 % (d = 3, 5) of the network": {
+   "3": true,
+   "5": true,
+   "7": true
+  },
+  "F3 with the last layer at most 0.20 (d = 7) and 0.6 (d = 5) of the published errors": {
+   "7": false,
+   "5": true
+  },
+  "F4 falls 3 -> 5 -> 7 with the last layer; without it does not fall 5 -> 7": [
+   true,
+   true
+  ],
+  "F5 with the last layer 0.60 to 0.95 of plain matching": {
+   "3": true,
+   "5": true,
+   "7": true
+  },
+  "AGAINST: F1 below 95 % anywhere, or worse than plain at d = 7 with the last layer": [
+   false,
+   false
+  ]
+ }
+}

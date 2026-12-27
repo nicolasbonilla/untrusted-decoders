@@ -1,0 +1,36 @@
+\begin{table}[tbp]
+\caption{\label{stab:expect_best}Expected and found: the best possible decoder. Several values stand in the order of the first column; bold: outside of what was written; $\dagger$: outside on the favorable side.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lll}
+quantity & expected & found \\
+\colrule
+\multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{The joint gap $J$ in circuit A; before, $d=5$ at 0.4\,\% and $d=9$ at 0.1\,\% had been looked at}}} \\[1pt]
+\cell{0.52\textwidth}{logarithm of the odds per unit of $J$ at $J=1$, 2, 3, $d\ge7$: 0.05 and 0.1\,\%; 0.2\,\%} & \cell{0.20\textwidth}{0.95--1.05; 0.90--1.02} & \cell{0.21\textwidth}{{\boldmath\textbf{0.33 to 1.32}}; {\boldmath\textbf{0.94 to 1.04}}} \\[1pt]
+\cell{0.52\textwidth}{$\sqrt{WB}/P$ with $J$ at $g=1$ to 3, $d\ge9$, 0.05 to 0.2\,\%} & \cell{0.20\textwidth}{0.96--1.01} & \cell{0.21\textwidth}{{\boldmath\textbf{0.730 to 1.045}}} \\[1pt]
+\cell{0.52\textwidth}{0.1\,\%: errors of the sign of $J$ over those of matching fall, per step of two from $d=7$ on, by} & \cell{0.20\textwidth}{1.60--2.40} & \cell{0.21\textwidth}{{\boldmath\textbf{1.48 to 1.88}}} \\[1pt]
+\cell{0.52\textwidth}{the sign of $J$ makes fewer errors than correlated matching, in \%, $d\ge7$} & \cell{0.20\textwidth}{10--35} & \cell{0.21\textwidth}{{\boldmath\textbf{-7 to 37}}} \\[1pt]
+\cell{0.52\textwidth}{worst decoder behind two checks ($g=3$ for $J$) over matching, $d\ge9$, 0.1\,\%} & \cell{0.20\textwidth}{$<1.00$} & \cell{0.21\textwidth}{0.73} \\[1pt]
+\cell{0.52\textwidth}{$W/P$ with $J$ at $g=3$, over $e^{3/2}$, $d\ge9$, 0.05 and 0.1\,\%} & \cell{0.20\textwidth}{0.94--1.06} & \cell{0.21\textwidth}{{\boldmath\textbf{0.77 to 1.02}}} \\[1pt]
+\colrule \multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{The best possible decoder; known: circuit A, $d\le9$ at 0.1\,\%, $d=5$ at 0.2\,\% (to 7\,\%), and Ref.~\cite{agia2026cluster}}}} \\[1pt]
+\cell{0.52\textwidth}{0.2\,\%, circuit B, $d=5$ to 15: distance from the published rates in standard errors, largest; $\chi^2$ per point} & \cell{0.20\textwidth}{$<3.0$; $<1.80$} & \cell{0.21\textwidth}{1.5; 0.52} \\[1pt]
+\cell{0.52\textwidth}{matching over the best possible decoder grows, per step of two, by: circuit A, 0.1\,\%; both circuits, 0.2\,\%} & \cell{0.20\textwidth}{1.70--2.20; 1.60--2.00} & \cell{0.21\textwidth}{2.00 to 2.07; 1.71 to 1.93} \\[1pt]
+\cell{0.52\textwidth}{the loss of correlated matching grows with $d$ at every noise; at $d=13$, circuit A, 0.1\,\%} & \cell{0.20\textwidth}{yes; 2.40--3.60} & \cell{0.21\textwidth}{yes; 2.97} \\[1pt]
+\cell{0.52\textwidth}{there: the loss of the sign of $J$; the lowest error rate in units of $10^{-9}$} & \cell{0.20\textwidth}{1.60--2.60; 2.00--3.30} & \cell{0.21\textwidth}{2.47; 2.22} \\[1pt]
+\cell{0.52\textwidth}{the lowest error rate at $d=11$ there, in units of $10^{-8}$} & \cell{0.20\textwidth}{3.30--4.60} & \cell{0.21\textwidth}{3.60} \\[1pt]
+\cell{0.52\textwidth}{$\sqrt{WB}/P$ with $L$, $d\ge7$: within 3\,\% of one at $g=1$, 2 and 5\,\% at $g=3$, or three standard errors} & \cell{0.20\textwidth}{all} & \cell{0.21\textwidth}{81 of 81} \\[1pt]
+\cell{0.52\textwidth}{worst decoder behind the check with $L$ at $g=1$ over correlated matching alone, $d\ge7$, every noise} & \cell{0.20\textwidth}{$<1.00$} & \cell{0.21\textwidth}{0.97} \\[1pt]
+\cell{0.52\textwidth}{are they the odds? $\chi^2$ per bin of $|L|$, all points} & \cell{0.20\textwidth}{$<1.50$} & \cell{0.21\textwidth}{1.04} \\[1pt]
+\colrule \multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{Two numbers of a decoder: its worth in noise and its share of the possible gain}}} \\[1pt]
+\cell{0.52\textwidth}{best possible decoder, circuit A, 0.1\,\%: worth in noise at $d=11$; at $d=13$} & \cell{0.20\textwidth}{0.59--0.63; 0.575--0.625} & \cell{0.21\textwidth}{0.605; 0.593} \\[1pt]
+\cell{0.52\textwidth}{it changes from $d=9$ to the largest distance, at every noise, by, in \%} & \cell{0.20\textwidth}{$<8.0$} & \cell{0.21\textwidth}{{\boldmath\textbf{8.5}}} \\[1pt]
+\cell{0.52\textwidth}{share of correlated matching, $d\ge9$, both circuits, all noise; change from $d=11$ to 13} & \cell{0.20\textwidth}{0.60--0.72; $<0.04$} & \cell{0.21\textwidth}{{\boldmath\textbf{0.53 to 0.73}}; 0.030} \\[1pt]
+\cell{0.52\textwidth}{share of the sign of $J$, $d\ge7$} & \cell{0.20\textwidth}{0.70--0.82} & \cell{0.21\textwidth}{0.72 to 0.79} \\[1pt]
+\colrule \multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{A share $\varphi$ of faults without a trace, Eq.~(\ref{eq:trace})}}} \\[1pt]
+\cell{0.52\textwidth}{constant from $d=7$ on within 0.02 or three standard errors, for every circuit and noise} & \cell{0.20\textwidth}{all} & \cell{0.21\textwidth}{6 of 6} \\[1pt]
+\cell{0.52\textwidth}{it rises with the noise; at 0.05\,\%, $d\ge7$: circuit A; circuit B} & \cell{0.20\textwidth}{yes; 0.36--0.43; 0.40--0.46} & \cell{0.21\textwidth}{yes; 0.40 to 0.41; 0.42 to 0.43} \\[1pt]
+\cell{0.52\textwidth}{circuit B: loss of matching grows, per step of two, by: 0.05\,\%; 0.1\,\%} & \cell{0.20\textwidth}{1.85--1.95; 1.80--1.92} & \cell{0.21\textwidth}{{\boldmath\textbf{2.00 to 2.06}}; {\boldmath\textbf{1.91 to 1.96}}} \\[1pt]
+\cell{0.52\textwidth}{even distances, circuit B, 0.2\,\%: loss of matching at $d=4$ and 6; larger than the published ones at $d=5$ and 7} & \cell{0.20\textwidth}{3.00--4.60; 5.00--9.80; yes; yes} & \cell{0.21\textwidth}{{\boldmath\textbf{1.76}}; {\boldmath\textbf{2.96}}; {\boldmath\textbf{no}}; {\boldmath\textbf{no}}} \\[1pt]
+\end{tabular}
+\end{ruledtabular}
+\end{table}

@@ -1,0 +1,21 @@
+\begin{table}[tbp]
+\caption{\label{stab:scan}Errors against the margin, larger processor of 2024, $d=7$, 13 cycles, \val{open.d7.c13.shots}{100\,000} runs. The reference makes \val{open.d7.c13.ref}{2235} errors.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lrrrrrrrrrrr}
+ & & \multicolumn{10}{c}{behind the check with margin $g=$} \\
+ & alone & 0.5 & 1 & 1.5 & 2 & 2.5 & 3 & 3.5 & 4 & 5 & 6 \\
+\colrule
+worst decoder & 100\,000 & 2761 & 3348 & 3992 & 4811 & 5849 & 6965 & 8253 & 9689 & 13\,299 & 17\,689 \\
+all-knowing decoder & 0 & 1814 & 1442 & 1158 & 897 & 668 & 513 & 419 & 319 & 194 & 108 \\
+\colrule
+harmony & 1916 & 2108 & 2019 & 1981 & 1949 & 1930 & 1922 & 1920 & 1917 & 1915 & 1914 \\
+harmony$'$ & 2026 & 2105 & 2003 & 1990 & 1970 & 1982 & 1985 & 1986 & 1991 & 2016 & 2019 \\
+correlated & 2274 & 2221 & 2204 & 2208 & 2209 & 2216 & 2224 & 2228 & 2234 & 2251 & 2267 \\
+correlated$'$ & 2415 & 2173 & 2133 & 2152 & 2184 & 2224 & 2252 & 2290 & 2306 & 2358 & 2382 \\
+released network & 3639 & 2154 & 2105 & 2119 & 2164 & 2243 & 2362 & 2486 & 2610 & 2845 & 3064 \\
+incomplete input, large & 26\,317 & 2224 & 2282 & 2380 & 2557 & 2870 & 3229 & 3641 & 4077 & 5236 & 6593 \\
+incomplete input, small & 26\,891 & 2232 & 2293 & 2409 & 2593 & 2911 & 3279 & 3714 & 4162 & 5356 & 6773 \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}

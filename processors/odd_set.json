@@ -1,0 +1,16 @@
+{
+ "what": "the set of runs at d = 15 with too many errors of matching (odd_set.py)",
+ "errors": 140,
+ "again": 140,
+ "again all": 142,
+ "in the other sets": 0,
+ "others": 8356,
+ "same kind": {
+  "D": 0.8003425134328429,
+  "J": 0.069692478573787,
+  "events": 0.9763652559181581
+ },
+ "new runs": 1200000,
+ "new wrong": 197,
+ "new published": 200.12689515296333
+}

@@ -1,0 +1,279 @@
+{
+ "structure": [
+  {
+   "d": 29,
+   "m": 3,
+   "T": 3,
+   "p": 0.003,
+   "detectors": [
+    168,
+    30
+   ],
+   "mechanisms": 1487,
+   "largest number of detectors": 4,
+   "columns reached": 3,
+   "odd ones only at the ends": true,
+   "the answer flips exactly for odd ones at the left": true,
+   "same from column": 2,
+   "n0": 1,
+   "every set at the left end": true,
+   "every set at the right end": true
+  },
+  {
+   "d": 29,
+   "m": 3,
+   "T": 4,
+   "p": 0.003,
+   "detectors": [
+    224,
+    60
+   ],
+   "mechanisms": 2925,
+   "largest number of detectors": 4,
+   "columns reached": 3,
+   "odd ones only at the ends": true,
+   "the answer flips exactly for odd ones at the left": true,
+   "same from column": 2,
+   "n0": 1,
+   "every set at the left end": true,
+   "every set at the right end": true
+  }
+ ],
+ "growth": [
+  {
+   "m": 3,
+   "T": 3,
+   "p": 0.0005,
+   "period in columns": 4,
+   "growth per period": {
+    "kind 1 alone": 12.01494287575268,
+    "nothing on kind 2": 12.550013642601812,
+    "with a trace": 12.889451180746661
+   },
+   "difference": -0.3394375381448498,
+   "lengths": {
+    "25": {
+     "periods": 3,
+     "kind 1 alone": 115.5939826664207,
+     "nothing on kind 2": 119.8322245294652,
+     "with a trace": 121.09330984672374,
+     "open detectors": 12,
+     "rates of the two mechanisms": [
+      0.00020001333629705896,
+      6.668000414962756e-05
+     ]
+    },
+    "33": {
+     "periods": 5,
+     "kind 1 alone": 139.62386841792605,
+     "nothing on kind 2": 144.9322518146688,
+     "with a trace": 146.87221220821706,
+     "open detectors": 12,
+     "rates of the two mechanisms": [
+      0.00020001333629705896,
+      6.668000414962756e-05
+     ]
+    },
+    "41": {
+     "periods": 7,
+     "kind 1 alone": 163.6537541694314,
+     "nothing on kind 2": 170.03227909987243,
+     "with a trace": 172.6511145697104,
+     "open detectors": 12,
+     "rates of the two mechanisms": [
+      0.00020001333629705896,
+      6.668000414962756e-05
+     ]
+    }
+   }
+  },
+  {
+   "m": 3,
+   "T": 3,
+   "p": 0.001,
+   "period in columns": 4,
+   "growth per period": {
+    "kind 1 alone": 10.63341571827523,
+    "nothing on kind 2": 11.164569007231066,
+    "with a trace": 11.485978257232702
+   },
+   "difference": -0.32140925000163634,
+   "lengths": {
+    "25": {
+     "periods": 3,
+     "kind 1 alone": 102.4029862373131,
+     "nothing on kind 2": 106.63657437251317,
+     "with a trace": 107.83702020937423,
+     "open detectors": 12,
+     "rates of the two mechanisms": [
+      0.00040005335705113,
+      0.00013338669987616076
+     ]
+    },
+    "33": {
+     "periods": 5,
+     "kind 1 alone": 123.66981767386358,
+     "nothing on kind 2": 128.9657123869753,
+     "with a trace": 130.8089767238396,
+     "open detectors": 12,
+     "rates of the two mechanisms": [
+      0.00040005335705113,
+      0.00013338669987616076
+     ]
+    },
+    "41": {
+     "periods": 7,
+     "kind 1 alone": 144.93664911041404,
+     "nothing on kind 2": 151.29485040143743,
+     "with a trace": 153.780933238305,
+     "open detectors": 12,
+     "rates of the two mechanisms": [
+      0.00040005335705113,
+      0.00013338669987616076
+     ]
+    }
+   }
+  },
+  {
+   "m": 3,
+   "T": 3,
+   "p": 0.002,
+   "period in columns": 4,
+   "growth per period": {
+    "kind 1 alone": 9.256024941098524,
+    "nothing on kind 2": 9.779591461538011,
+    "with a trace": 10.066475102720624
+   },
+   "difference": -0.28688364118261234,
+   "lengths": {
+    "25": {
+     "periods": 3,
+     "kind 1 alone": 89.18854838803686,
+     "nothing on kind 2": 93.41310470400626,
+     "with a trace": 94.49751536673796,
+     "open detectors": 12,
+     "rates of the two mechanisms": [
+      0.0008002135231907214,
+      0.00026688026587144063
+     ]
+    },
+    "33": {
+     "periods": 5,
+     "kind 1 alone": 107.70059827023391,
+     "nothing on kind 2": 112.97228762708231,
+     "with a trace": 114.6304655721792,
+     "open detectors": 12,
+     "rates of the two mechanisms": [
+      0.0008002135231907214,
+      0.00026688026587144063
+     ]
+    },
+    "41": {
+     "periods": 7,
+     "kind 1 alone": 126.21264815243096,
+     "nothing on kind 2": 132.53147055015833,
+     "with a trace": 134.76341577762045,
+     "open detectors": 12,
+     "rates of the two mechanisms": [
+      0.0008002135231907214,
+      0.00026688026587144063
+     ]
+    }
+   }
+  },
+  {
+   "m": 3,
+   "T": 3,
+   "p": 0.005,
+   "period in columns": 4,
+   "growth per period": {
+    "kind 1 alone": 7.445473652846552,
+    "nothing on kind 2": 7.948081364096552,
+    "with a trace": 8.142659393505497
+   },
+   "difference": -0.19457802940894453,
+   "lengths": {
+    "25": {
+     "periods": 3,
+     "kind 1 alone": 71.62834861513149,
+     "nothing on kind 2": 75.82724890886287,
+     "with a trace": 76.60181259159195,
+     "open detectors": 12,
+     "rates of the two mechanisms": [
+      0.0020013363052162132,
+      0.0006680041634191543
+     ]
+    },
+    "33": {
+     "periods": 5,
+     "kind 1 alone": 86.51929592082479,
+     "nothing on kind 2": 91.72341163705596,
+     "with a trace": 92.88713137860292,
+     "open detectors": 12,
+     "rates of the two mechanisms": [
+      0.0020013363052162132,
+      0.0006680041634191543
+     ]
+    },
+    "41": {
+     "periods": 7,
+     "kind 1 alone": 101.41024322651789,
+     "nothing on kind 2": 107.61957436524906,
+     "with a trace": 109.17245016561391,
+     "open detectors": 12,
+     "rates of the two mechanisms": [
+      0.0020013363052162132,
+      0.0006680041634191543
+     ]
+    }
+   }
+  },
+  {
+   "m": 3,
+   "T": 3,
+   "p": 0.01,
+   "period in columns": 4,
+   "growth per period": {
+    "kind 1 alone": 6.0822653323048925,
+    "nothing on kind 2": 6.5549364338550475,
+    "with a trace": 6.62750318225217
+   },
+   "difference": -0.07256674839712218,
+   "lengths": {
+    "25": {
+     "periods": 3,
+     "kind 1 alone": 58.158044067604806,
+     "nothing on kind 2": 62.31461531979072,
+     "with a trace": 62.67934077757536,
+     "open detectors": 12,
+     "rates of the two mechanisms": [
+      0.004005357180252828,
+      0.001338700097173321
+     ]
+    },
+    "33": {
+     "periods": 5,
+     "kind 1 alone": 70.32257473221945,
+     "nothing on kind 2": 75.42448818750097,
+     "with a trace": 75.93434714207912,
+     "open detectors": 12,
+     "rates of the two mechanisms": [
+      0.004005357180252828,
+      0.001338700097173321
+     ]
+    },
+    "41": {
+     "periods": 7,
+     "kind 1 alone": 82.48710539682924,
+     "nothing on kind 2": 88.53436105521106,
+     "with a trace": 89.18935350658346,
+     "open detectors": 12,
+     "rates of the two mechanisms": [
+      0.004005357180252828,
+      0.001338700097173321
+     ]
+    }
+   }
+  }
+ ]
+}

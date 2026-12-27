@@ -1,0 +1,34 @@
+\begin{table}[tbp]
+\caption{\label{stab:savings}What any decoder can save at most, in per cent of the qubits of a patch, against another decoder at distance $D$ with $D$ rounds. In brackets: the distance $d^*$ at which the best possible decoder errs as often in $d^*$ rounds.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lrlrrrrrrr}
+ & noise & & \multicolumn{7}{c}{$D=$} \\
+circuit & (\%) & against & 7 & 9 & 11 & 13 & 15 & 17 & 19 \\
+\colrule
+A & 0.05 & matching & 28 (5.9) & 30 (7.6) & 31 (9.2) & 31 (10.8) & 32 (12.4) & 32 (14.0) & -- \\
+ &  & correlated matching & 14 (6.5) & 12 (8.5) & 11 (10.4) & 10 (12.3) & 10 (14.2) & -- & -- \\
+ &  & sign of $J$ & 7 (6.7) & 7 (8.7) & 7 (10.6) & 7 (12.5) & 7 (14.5) & -- & -- \\
+\colrule
+A & 0.1 & matching & 35 (5.7) & 36 (7.2) & 37 (8.7) & 38 (10.3) & 38 (11.8) & 38 (13.4) & 39 (14.9) \\
+ &  & correlated matching & 14 (6.5) & 13 (8.4) & 12 (10.3) & 12 (12.2) & 11 (14.1) & -- & -- \\
+ &  & sign of $J$ & 9 (6.7) & 10 (8.6) & 10 (10.5) & 10 (12.3) & 10 (14.2) & -- & -- \\
+\colrule
+A & 0.2 & matching & 44 (5.3) & 46 (6.7) & 46 (8.1) & 46 (9.5) & -- & -- & -- \\
+ &  & correlated matching & 18 (6.4) & 17 (8.2) & 16 (10.1) & -- & -- & -- & -- \\
+ &  & sign of $J$ & 13 (6.5) & 13 (8.4) & 14 (10.2) & -- & -- & -- & -- \\
+\colrule
+B & 0.05 & matching & 25 (6.1) & 26 (7.7) & 27 (9.4) & 28 (11.0) & 29 (12.7) & -- & -- \\
+ &  & correlated matching & 15 (6.4) & 13 (8.4) & 11 (10.4) & 11 (12.3) & 10 (14.2) & -- & -- \\
+ &  & sign of $J$ & 7 (6.8) & 7 (8.7) & 7 (10.6) & 7 (12.6) & 7 (14.5) & -- & -- \\
+\colrule
+B & 0.1 & matching & 29 (5.9) & 31 (7.5) & 33 (9.0) & 33 (10.6) & -- & -- & -- \\
+ &  & correlated matching & 15 (6.5) & 14 (8.4) & 13 (10.3) & 12 (12.2) & -- & -- & -- \\
+ &  & sign of $J$ & 8 (6.7) & 8 (8.6) & 8 (10.5) & 8 (12.4) & -- & -- & -- \\
+\colrule
+B & 0.2 & matching & 37 (5.6) & 39 (7.0) & 40 (8.5) & 41 (10.0) & 42 (11.4) & -- & -- \\
+ &  & correlated matching & 18 (6.3) & 17 (8.2) & 16 (10.1) & 15 (12.0) & 14 (13.9) & -- & -- \\
+ &  & sign of $J$ & 11 (6.6) & 11 (8.5) & 12 (10.3) & 12 (12.2) & 12 (14.1) & -- & -- \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}

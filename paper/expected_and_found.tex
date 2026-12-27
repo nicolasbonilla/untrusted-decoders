@@ -1,0 +1,75 @@
+\documentclass[aps,pra,onecolumn,superscriptaddress,amsmath,amssymb,nofootinbib,floatfix,notitlepage]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx,booktabs,xcolor}
+\usepackage{xr-hyper}
+\usepackage[colorlinks=true,allcolors=blue!55!black]{hyperref}
+\hypersetup{pdftitle={Expected and found: Guaranteed logical error rates for untrusted decoders in quantum error correction}, pdfauthor={Nicol\'as Bonilla Vargas}, pdfkeywords={quantum error correction, logical error rate, fault-tolerant quantum computation, neural network decoder, surface code, untrusted decoder, rare events}}
+\externaldocument[M-]{main}
+\externaldocument{supplement}
+\newcommand{\val}[2]{#2}
+\newcommand{\cell}[2]{\parbox[t]{#1}{\raggedright #2\strut}}
+\renewcommand{\thetable}{E\arabic{table}}
+\newcommand{\E}{\mathbb E}
+
+\begin{document}
+\title{Expected and found}
+\author{Nicol\'as Bonilla Vargas}
+\maketitle
+\noindent Every statement below was written down, with its limits, before the run or the reading that it speaks of. A program compares limits and results; \emph{open} means that there was no result when this list was made. References to equations, tables and sections with an S are to the Supplemental Material of ``Guaranteed logical error rates for untrusted decoders in quantum error correction'', those without it to the paper. The last three lists belong to questions that the paper does not treat: noise and readings learned from recorded runs, networks taught with critical runs, and the released networks in front of matching.
+
+\input{tables/expect_law}
+
+\input{tables/expect_test}
+
+\input{tables/expect_strips}
+
+\input{tables/expect_draws}
+
+\input{tables/expect_seven}
+
+\input{tables/expect_alike}
+
+\input{tables/expect_shape}
+
+\input{tables/expect_squares}
+
+\input{tables/expect_window}
+
+\input{tables/expect_drawn}
+
+\input{tables/expect_best}
+
+\input{tables/expect_zero}
+
+\input{tables/expect_noise}
+
+\input{tables/expect_recorded}
+
+\input{tables/expect_ties}
+
+\input{tables/expect_loss}
+
+\input{tables/expect_published}
+
+\input{tables/expect_search}
+
+\input{tables/expect_newest}
+
+\input{tables/expect_joint}
+
+\input{tables/expect_present}
+
+\input{tables/expect_yardstick}
+
+\input{tables/expect_check}
+
+\input{tables/expect_running}
+
+\input{tables/expect_learned}
+
+\input{tables/expect_taught}
+
+\input{tables/expect_front}
+\bibliography{refs}
+\end{document}

@@ -1,0 +1,105 @@
+{
+ "weights": "of the certificates for p = 0.0010",
+ "tests": [
+  {
+   "d": 7,
+   "J": 7,
+   "grid": [
+    2,
+    2
+   ],
+   "rounds": 20,
+   "computations": 6,
+   "parities": [
+    12,
+    4
+   ],
+   "windows": 2448,
+   "wider": [
+    2244,
+    148
+   ],
+   "longer": [
+    2304,
+    40
+   ],
+   "ways": 7128943,
+   "crossing": 670568
+  },
+  {
+   "d": 7,
+   "J": 7,
+   "grid": [
+    3,
+    2
+   ],
+   "rounds": 24,
+   "computations": 4,
+   "parities": [
+    8,
+    8
+   ],
+   "windows": 2688,
+   "wider": [
+    2520,
+    170
+   ],
+   "longer": [
+    2560,
+    64
+   ],
+   "ways": 4757419,
+   "crossing": 466913
+  },
+  {
+   "d": 5,
+   "J": 7,
+   "grid": [
+    3,
+    2
+   ],
+   "rounds": 26,
+   "computations": 8,
+   "parities": [
+    26,
+    18
+   ],
+   "windows": 4784,
+   "wider": [
+    4416,
+    384
+   ],
+   "longer": [
+    4576,
+    90
+   ],
+   "ways": 0,
+   "crossing": 0
+  },
+  {
+   "d": 5,
+   "J": 5,
+   "grid": [
+    3,
+    3
+   ],
+   "rounds": 22,
+   "computations": 6,
+   "parities": [
+    38,
+    10
+   ],
+   "windows": 4032,
+   "wider": [
+    3780,
+    366
+   ],
+   "longer": [
+    3840,
+    120
+   ],
+   "ways": 0,
+   "crossing": 0
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+This repository is dual-licensed.
+
+================================================================================
+CODE  -  MIT License
+  untrusted/, examples/, tests/, certificates/*.py, theory/*.py, processors/*.py,
+  runs/, results/*.py, lean/, .github/, and the programs in paper/
+================================================================================
+
+Copyright (c) 2026 Nicolás Bonilla Vargas
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+PAPER, DATA AND DOCUMENTATION  -  CC BY 4.0
+  paper/ (text, figures, tables), certificates/*.json, critical_runs/ (all
+  files), theory/ and processors/ (every stored result), results/values.json,
+  docs/, README.md
+================================================================================
+
+This work is licensed under the Creative Commons Attribution 4.0 International
+License. To view a copy of this license, visit
+https://creativecommons.org/licenses/by/4.0/
+
+The histograms in processors/doubts.jsonl.gz were computed from public records
+of other groups, all under CC BY 4.0: 10.5281/zenodo.13273331, 14238907,
+14238944 and 6804040 (Google Quantum AI), 10.5281/zenodo.23335425 (M. Lange et
+al.), and from outcomes published with arXiv:2609.04557 under CC0.

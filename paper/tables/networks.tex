@@ -1,0 +1,43 @@
+\begin{table}[tbp]
+\caption{\label{stab:networks}Networks trained on data of the processors~\cite{lange2026modular}, alone and behind the check with margin 3. Basis Z. On the processors: runs that had been kept away from the training. ``Answers'': runs times networks; where two networks answer the same runs, the intervals count them as one draw. Ratios of errors with the half widths of 95\,\% intervals in brackets, in units of the last digit. $u$: share of wrong answers among the open runs, of the network and of the reference. ``Worst'' and ``best'': the two extreme decoders in the same runs. We ran the public programs and weights ourselves (Sec.~\ref{ssec:data}).}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lrrrrrrrlllrr}
+ & net- & & \multicolumn{5}{c}{errors} & \multicolumn{2}{c}{over the reference} & check/ & \multicolumn{2}{c}{$u$ (\%)} \\
+ & works & answers & reference & network & behind & worst & best & alone & behind & alone & netw. & ref. \\
+\colrule
+\multicolumn{13}{l}{larger processor of 2024, networks trained for this patch} \\
+\quad $d=3$ & 9 & 135\,047 & 14\,772 & 13\,150 & 13\,150 & 44\,835 & 2552 & 0.890(12) & 0.890(12) & 1.000(2) & 25 & 29 \\
+\quad $d=5$ & 4 & 80\,011 & 6608 & 5955 & 5830 & 19\,898 & 1192 & 0.901(21) & 0.882(20) & 0.979(7) & 25 & 29 \\
+\quad $d=7$ & 2 & 50\,000 & 2814 & 2859 & 2482 & 8640 & 566 & 1.016(48) & 0.882(43) & 0.868(21) & 24 & 28 \\
+\quad\quad 10 cycles & 2 & 10\,000 & 154 & 146 & 125 & 496 & 32 & 0.95(22) & 0.81(20) & 0.856(79) & 20 & 26 \\
+\quad\quad 13 cycles & 2 & 10\,000 & 192 & 223 & 172 & 646 & 32 & 1.16(19) & 0.90(16) & 0.771(86) & 23 & 26 \\
+\quad\quad 30 cycles & 2 & 10\,000 & 554 & 526 & 453 & 1804 & 146 & 0.95(11) & 0.82(10) & 0.861(54) & 19 & 25 \\
+\quad\quad 50 cycles & 2 & 10\,000 & 816 & 827 & 734 & 2470 & 168 & 1.013(88) & 0.900(79) & 0.888(39) & 25 & 28 \\
+\quad\quad 70 cycles & 2 & 10\,000 & 1098 & 1137 & 998 & 3224 & 188 & 1.036(78) & 0.909(70) & 0.878(33) & 27 & 30 \\
+\colrule
+\multicolumn{13}{l}{trained for another patch of the same processor} \\
+\quad $d=3$ & 8 & 320\,000 & 24\,674 & 25\,325 & 25\,096 & 80\,406 & 5184 & 1.026(13) & 1.017(13) & 0.991(2) & 26 & 26 \\
+\quad $d=5$ & 4 & 240\,000 & 9618 & 10\,228 & 9303 & 31\,290 & 2058 & 1.063(29) & 0.967(27) & 0.910(10) & 25 & 26 \\
+\colrule
+\multicolumn{13}{l}{trained for circuits that were only simulated, used on this processor} \\
+\quad $d=3$ & 1 & 180\,000 & 14\,278 & 74\,759 & 23\,575 & 45\,738 & 2972 & 5.236(37) & 1.651(20) & 0.315(6) & 48 & 26 \\
+\quad $d=5$ & 1 & 80\,000 & 3206 & 38\,902 & 5519 & 10\,430 & 686 & 12.13(12) & 1.721(43) & 0.142(9) & 50 & 26 \\
+\quad $d=7$ & 1 & 20\,000 & 403 & 9800 & 657 & 1280 & 90 & 24.32(48) & 1.63(12) & 0.067(19) & 48 & 26 \\
+\colrule
+\multicolumn{13}{l}{processor of the other maker, trained for this patch, and for another one} \\
+\quad $d=3$ & 2 & 100\,011 & 25\,863 & 21\,681 & 21\,827 & 61\,451 & 2190 & 0.838(11) & 0.844(11) & 1.007(3) & 33 & 40 \\
+\quad $d=5$ & 1 & 50\,000 & 16\,033 & 15\,017 & 14\,953 & 35\,502 & 684 & 0.937(15) & 0.933(14) & 0.996(2) & 41 & 44 \\
+\quad $d=3$, another & 2 & 400\,000 & 85\,094 & 77\,905 & 76\,875 & 209\,983 & 9241 & 0.916(6) & 0.903(6) & 0.987(2) & 34 & 38 \\
+\colrule
+\multicolumn{13}{l}{in simulated noise of the kind for which they were trained, 50 rounds} \\
+\quad $d=5$, 0.3\,\% & 1 & 100\,000 & 1826 & 1987 & 1797 & 7009 & 397 & 1.088(42) & 0.984(39) & 0.904(16) & 21 & 22 \\
+\quad $d=7$, 0.3\,\% & 1 & 100\,000 & 396 & 548 & 409 & 1564 & 91 & 1.38(11) & 1.033(89) & 0.746(50) & 22 & 21 \\
+\quad $d=9$, 0.3\,\% & 1 & 100\,000 & 89 & 185 & 97 & 372 & 18 & 2.08(31) & 1.09(21) & 0.52(11) & 22 & 20 \\
+\quad $d=9$, 0.4\,\% & 1 & 50\,000 & 211 & 521 & 255 & 811 & 47 & 2.47(21) & 1.21(14) & 0.489(65) & 27 & 21 \\
+\quad $d=5$, 0.5\,\% & 1 & 20\,000 & 1683 & 1913 & 1772 & 5591 & 297 & 1.137(45) & 1.053(41) & 0.926(15) & 28 & 26 \\
+\quad $d=7$, 0.5\,\% & 1 & 20\,000 & 676 & 1052 & 729 & 2377 & 122 & 1.556(93) & 1.078(74) & 0.693(36) & 27 & 25 \\
+\quad $d=9$, 0.5\,\% & 1 & 20\,000 & 296 & 694 & 347 & 1030 & 71 & 2.34(17) & 1.17(11) & 0.500(56) & 29 & 23 \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}

@@ -1,0 +1,299 @@
+[
+ {
+  "code": "ours",
+  "p": 0.0005,
+  "d": 5,
+  "margin": 1.2526096738450962,
+  "worst over correlated": 0.9789384746004615,
+  "at the margin of rule_any.json": 0.990824000279182,
+  "over rule_any.json": 1.0028592563858694
+ },
+ {
+  "code": "ours",
+  "p": 0.0005,
+  "d": 7,
+  "margin": 1.4945569306039954,
+  "worst over correlated": 0.94971645729155,
+  "at the margin of rule_any.json": 0.9480410673841125,
+  "over rule_any.json": 1.004467481002128
+ },
+ {
+  "code": "ours",
+  "p": 0.0005,
+  "d": 9,
+  "margin": 1.4958144515000176,
+  "worst over correlated": 0.8866582191395482,
+  "at the margin of rule_any.json": 0.9104402649394644,
+  "over rule_any.json": 1.0159974232982096
+ },
+ {
+  "code": "ours",
+  "p": 0.0005,
+  "d": 11,
+  "margin": 1.4708200335902468,
+  "worst over correlated": 0.7970018091803492,
+  "at the margin of rule_any.json": 0.8107545678132455,
+  "over rule_any.json": 1.0135156388079554
+ },
+ {
+  "code": "ours",
+  "p": 0.0005,
+  "d": 13,
+  "margin": 1.1004944661848766,
+  "worst over correlated": 0.6857338711148481,
+  "at the margin of rule_any.json": 0.6977043746074255,
+  "over rule_any.json": 1.021574238404203
+ },
+ {
+  "code": "ours",
+  "p": 0.0005,
+  "d": 15,
+  "margin": 0.3237214212893927,
+  "worst over correlated": 0.6286028061696997,
+  "at the margin of rule_any.json": 0.6448008373466065,
+  "over rule_any.json": 1.0414342295499444
+ },
+ {
+  "code": "ours",
+  "p": 0.001,
+  "d": 5,
+  "margin": 0.8990934259190255,
+  "worst over correlated": 0.9925495027200116,
+  "at the margin of rule_any.json": 0.9990325035246603,
+  "over rule_any.json": 1.0075041644905316
+ },
+ {
+  "code": "ours",
+  "p": 0.001,
+  "d": 7,
+  "margin": 1.1817145529495174,
+  "worst over correlated": 0.9537656017943216,
+  "at the margin of rule_any.json": 0.96328106923897,
+  "over rule_any.json": 0.9995639163395418
+ },
+ {
+  "code": "ours",
+  "p": 0.001,
+  "d": 9,
+  "margin": 1.303238483984049,
+  "worst over correlated": 0.9068820933398025,
+  "at the margin of rule_any.json": 0.9153569724512619,
+  "over rule_any.json": 0.9995673706513352
+ },
+ {
+  "code": "ours",
+  "p": 0.001,
+  "d": 11,
+  "margin": 1.329176699857695,
+  "worst over correlated": 0.8280788212127019,
+  "at the margin of rule_any.json": 0.84577440990322,
+  "over rule_any.json": 1.016968047584047
+ },
+ {
+  "code": "ours",
+  "p": 0.001,
+  "d": 13,
+  "margin": 1.1239494148849416,
+  "worst over correlated": 0.7215046397155518,
+  "at the margin of rule_any.json": 0.7399731835707927,
+  "over rule_any.json": 1.0252227681943558
+ },
+ {
+  "code": "ours",
+  "p": 0.001,
+  "d": 15,
+  "margin": 0.35653814555728197,
+  "worst over correlated": 0.6314522518747063,
+  "at the margin of rule_any.json": 0.6465886717392807,
+  "over rule_any.json": 1.0258027523426745
+ },
+ {
+  "code": "ours",
+  "p": 0.002,
+  "d": 5,
+  "margin": 0.7229184158441788,
+  "worst over correlated": 0.99115594760533,
+  "at the margin of rule_any.json": 0.98998475668944,
+  "over rule_any.json": 0.9988166907707613
+ },
+ {
+  "code": "ours",
+  "p": 0.002,
+  "d": 7,
+  "margin": 1.0241530121791955,
+  "worst over correlated": 0.9883955231974703,
+  "at the margin of rule_any.json": 0.9917582641914157,
+  "over rule_any.json": 1.0061678354797032
+ },
+ {
+  "code": "ours",
+  "p": 0.002,
+  "d": 9,
+  "margin": 1.158829942837323,
+  "worst over correlated": 0.9205197827411241,
+  "at the margin of rule_any.json": 0.9742792098110222,
+  "over rule_any.json": 1.0295842854446295
+ },
+ {
+  "code": "ours",
+  "p": 0.002,
+  "d": 11,
+  "margin": 1.326350312078962,
+  "worst over correlated": 0.886335382078938,
+  "at the margin of rule_any.json": 0.9068499545103924,
+  "over rule_any.json": 1.0273545917366198
+ },
+ {
+  "code": "stim",
+  "p": 0.0005,
+  "d": 5,
+  "margin": 1.6490588886588438,
+  "worst over correlated": 0.9633148429302617,
+  "at the margin of rule_any.json": 0.9645287633869181,
+  "over rule_any.json": 0.9990091594653114
+ },
+ {
+  "code": "stim",
+  "p": 0.0005,
+  "d": 7,
+  "margin": 1.8389532585911352,
+  "worst over correlated": 0.9599615727222708,
+  "at the margin of rule_any.json": 0.9467116155447165,
+  "over rule_any.json": 1.0050195030490692
+ },
+ {
+  "code": "stim",
+  "p": 0.0005,
+  "d": 9,
+  "margin": 1.8972824698233486,
+  "worst over correlated": 0.9113370870135075,
+  "at the margin of rule_any.json": 0.9131486347637187,
+  "over rule_any.json": 1.0066701491227186
+ },
+ {
+  "code": "stim",
+  "p": 0.0005,
+  "d": 11,
+  "margin": 1.7802684215293345,
+  "worst over correlated": 0.8099047054260609,
+  "at the margin of rule_any.json": 0.8308720894863759,
+  "over rule_any.json": 1.0205332218907988
+ },
+ {
+  "code": "stim",
+  "p": 0.0005,
+  "d": 13,
+  "margin": 1.6456508095679465,
+  "worst over correlated": 0.69686315503299,
+  "at the margin of rule_any.json": 0.7160547324751761,
+  "over rule_any.json": 1.0149161337681023
+ },
+ {
+  "code": "stim",
+  "p": 0.0005,
+  "d": 15,
+  "margin": 1.0351215901009985,
+  "worst over correlated": 0.6115731427824663,
+  "at the margin of rule_any.json": 0.6124056856618184,
+  "over rule_any.json": 1.0015407794478821
+ },
+ {
+  "code": "stim",
+  "p": 0.001,
+  "d": 5,
+  "margin": 1.126412482635087,
+  "worst over correlated": 0.9776708016077351,
+  "at the margin of rule_any.json": 0.9867200709233971,
+  "over rule_any.json": 1.003379490574044
+ },
+ {
+  "code": "stim",
+  "p": 0.001,
+  "d": 7,
+  "margin": 1.383728946251314,
+  "worst over correlated": 0.9657201092054576,
+  "at the margin of rule_any.json": 0.9707442370697659,
+  "over rule_any.json": 1.003952211697702
+ },
+ {
+  "code": "stim",
+  "p": 0.001,
+  "d": 9,
+  "margin": 1.5891721689858043,
+  "worst over correlated": 0.9300345254601142,
+  "at the margin of rule_any.json": 0.9331221086977172,
+  "over rule_any.json": 1.0062216575457008
+ },
+ {
+  "code": "stim",
+  "p": 0.001,
+  "d": 11,
+  "margin": 1.5735059116614927,
+  "worst over correlated": 0.8405411695620408,
+  "at the margin of rule_any.json": 0.8664698142377034,
+  "over rule_any.json": 1.024202380515092
+ },
+ {
+  "code": "stim",
+  "p": 0.001,
+  "d": 13,
+  "margin": 1.4858557408154764,
+  "worst over correlated": 0.757999056673834,
+  "at the margin of rule_any.json": 0.7691390901560984,
+  "over rule_any.json": 1.0239530382073097
+ },
+ {
+  "code": "stim",
+  "p": 0.002,
+  "d": 5,
+  "margin": 0.8169508298615779,
+  "worst over correlated": 0.9840225083631051,
+  "at the margin of rule_any.json": 0.9860853395938775,
+  "over rule_any.json": 1.0036187316314527
+ },
+ {
+  "code": "stim",
+  "p": 0.002,
+  "d": 7,
+  "margin": 1.172000451563029,
+  "worst over correlated": 0.9965642409673829,
+  "at the margin of rule_any.json": 0.9985859814492807,
+  "over rule_any.json": 1.0120845173670514
+ },
+ {
+  "code": "stim",
+  "p": 0.002,
+  "d": 9,
+  "margin": 1.3618736752875282,
+  "worst over correlated": 0.9334041698762884,
+  "at the margin of rule_any.json": 0.9632424653970151,
+  "over rule_any.json": 1.0139827803437873
+ },
+ {
+  "code": "stim",
+  "p": 0.002,
+  "d": 11,
+  "margin": 1.4738470087727034,
+  "worst over correlated": 0.8844556119742544,
+  "at the margin of rule_any.json": 0.9090749488019919,
+  "over rule_any.json": 1.023767906112635
+ },
+ {
+  "code": "stim",
+  "p": 0.002,
+  "d": 13,
+  "margin": 1.4858834028787489,
+  "worst over correlated": 0.8402474446532384,
+  "at the margin of rule_any.json": 0.8749441845069467,
+  "over rule_any.json": 1.0559453277516804
+ },
+ {
+  "code": "stim",
+  "p": 0.002,
+  "d": 15,
+  "margin": 1.3310932772500608,
+  "worst over correlated": 0.8407955216064426,
+  "at the margin of rule_any.json": 0.8729407337194727,
+  "over rule_any.json": 1.1090711242647529
+ }
+]

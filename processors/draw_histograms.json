@@ -1,0 +1,85 @@
+{
+ "what": "drawn gaps at distance 3 against the list of all sets of up to six faults, four times with other random numbers; bins of 1/4, joined to their neighbours until each expects 20 draws",
+ "results": [
+  {
+   "code": "ours",
+   "seed": 11,
+   "runs": 1507215,
+   "deviation": -0.6121531637828618,
+   "chi2 big": 19.182438138258018,
+   "dof big": 27,
+   "chi2 joined": 22.030536546108333,
+   "dof joined": 29
+  },
+  {
+   "code": "ours",
+   "seed": 101,
+   "runs": 1506748,
+   "deviation": -1.0229939481092172,
+   "chi2 big": 27.775315530751076,
+   "dof big": 27,
+   "chi2 joined": 28.805992058329135,
+   "dof joined": 29
+  },
+  {
+   "code": "ours",
+   "seed": 102,
+   "runs": 1510249,
+   "deviation": 2.0544096597759864,
+   "chi2 big": 19.715202228984882,
+   "dof big": 27,
+   "chi2 joined": 21.99865170530483,
+   "dof joined": 29
+  },
+  {
+   "code": "ours",
+   "seed": 103,
+   "runs": 1508540,
+   "deviation": 0.5529307359944312,
+   "chi2 big": 15.978981444752458,
+   "dof big": 27,
+   "chi2 joined": 16.04222513729446,
+   "dof joined": 29
+  },
+  {
+   "code": "stim",
+   "seed": 11,
+   "runs": 1514842,
+   "deviation": -0.8850930021425945,
+   "chi2 big": 21.091032769157113,
+   "dof big": 45,
+   "chi2 joined": 21.061847778272348,
+   "dof joined": 46
+  },
+  {
+   "code": "stim",
+   "seed": 101,
+   "runs": 1517444,
+   "deviation": 1.4402282487991436,
+   "chi2 big": 43.239497907905886,
+   "dof big": 45,
+   "chi2 joined": 48.17448886469152,
+   "dof joined": 46
+  },
+  {
+   "code": "stim",
+   "seed": 102,
+   "runs": 1514542,
+   "deviation": -1.1533956638587677,
+   "chi2 big": 53.07086630211746,
+   "dof big": 45,
+   "chi2 joined": 52.348508750976244,
+   "dof joined": 46
+  },
+  {
+   "code": "stim",
+   "seed": 103,
+   "runs": 1516029,
+   "deviation": 0.17608012348633287,
+   "chi2 big": 44.936847160185444,
+   "dof big": 45,
+   "chi2 joined": 46.87772382190632,
+   "dof joined": 46
+  }
+ ]
+}

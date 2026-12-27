@@ -1,0 +1,18 @@
+\begin{table}[tbp]
+\caption{\label{stab:known}Known failures of the two released networks behind the check. Sets of fewer than $d/2$ faults after which the network with matching behind it gives the wrong logical answer, while matching alone gives the right one; they were published as test cases~\cite{bonilla2026certifiedtests}. Every one met the check with the wrong answer. ``Equal'': weight 1 for every edge, margin $\frac12$; the other columns: weights of the noise of circuit A at the strength $p$, margin 3.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lrlrrrrr}
+ & & & & \multicolumn{4}{c}{corrected by the check, weights} \\ network & $d$ & faults & sets & equal & $p=0.1\,\%$ & 0.3\,\% & 0.6\,\% \\
+\colrule
+smaller & 9 & 3--4 & 490 & 490 & 464 & 388 & 313 \\
+smaller & 11 & 4 & 11 & 11 & 11 & 11 & 11 \\
+smaller & 13 & 4 & 184 & 184 & 184 & 184 & 184 \\
+smaller & 17 & 6--8 & 256 & 256 & 256 & 251 & 242 \\
+smaller & 21 & 7--8 & 66 & 66 & 66 & 66 & 66 \\
+larger & 13 & 4--5 & 584 & 584 & 584 & 584 & 584 \\
+\colrule
+all &  &  & 1591 & 1591 & 1565 & 1484 & 1400 \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}

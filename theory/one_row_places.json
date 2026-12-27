@@ -1,0 +1,85 @@
+{
+ "margin": 3.0,
+ "rows": [
+  {
+   "d": 5,
+   "rounds": 50,
+   "p": 0.005,
+   "runs": 100000,
+   "errors": {
+    "reference": [
+     14819,
+     14819
+    ],
+    "another run": [
+     43567,
+     15429
+    ],
+    "wrong table": [
+     46815,
+     16277
+    ]
+   }
+  },
+  {
+   "d": 7,
+   "rounds": 50,
+   "p": 0.005,
+   "runs": 40000,
+   "errors": {
+    "reference": [
+     3654,
+     3654
+    ],
+    "another run": [
+     17769,
+     3740
+    ],
+    "wrong table": [
+     18946,
+     3801
+    ]
+   }
+  },
+  {
+   "d": 9,
+   "rounds": 50,
+   "p": 0.005,
+   "runs": 20000,
+   "errors": {
+    "reference": [
+     1122,
+     1122
+    ],
+    "another run": [
+     8993,
+     1130
+    ],
+    "wrong table": [
+     9890,
+     1124
+    ]
+   }
+  },
+  {
+   "d": 7,
+   "rounds": 250,
+   "p": 0.005,
+   "runs": 8000,
+   "errors": {
+    "reference": [
+     2531,
+     2531
+    ],
+    "another run": [
+     3992,
+     2600
+    ],
+    "wrong table": [
+     4059,
+     2556
+    ]
+   }
+  }
+ ]
+}

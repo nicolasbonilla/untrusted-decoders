@@ -1,0 +1,26 @@
+\begin{table}[tbp]
+\caption{\label{stab:seven}One and the same run, checked with seven tables of fault probabilities. Every line takes the weights of the check from another table: the one that was optimized on data of the machine~\cite{sivak2024optimization}, the one of another sample in time, two that come with the data, and three that we spoiled on purpose. Errors of the reference, and their number relative to the first line; $\sqrt{WB}/P$ and $y/\sqrt x$ at the margins where the counted odds at the edge are $x=4$ and 9; $P_+$ over the half circle, for pieces of $d$ cycles, and at $p=0.1$ over Eq.~(\ref{M-eq:probit}) with the error rate that belongs to the same table. With one weight for every edge $D$ is a whole number, and the margins do not reach given odds. Standard errors of the last digits in brackets.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lrrlllllllll}
+ & & & \multicolumn{2}{c}{$\sqrt{WB}/P$, $x=$} & \multicolumn{2}{c}{$y/\sqrt x$, $x=$} & \multicolumn{4}{c}{$P_+$ over $2\sqrt{p(1-p)}\,P$, $p=$} & over \\
+table of the check & errors & & 4 & 9 & 4 & 9 & 0.3 & 0.2 & 0.1 & 0.05 & (\ref{M-eq:probit}) \\
+\colrule
+\multicolumn{12}{l}{smaller processor of 2024, $d=5$: 175 groups, 17\,500\,000 runs} \\
+optimized on data of the machine & 2\,989\,814 & 1.00 & 0.955(1) & 0.896(1) & 0.985(1) & 0.976(1) & 0.972(1) & 0.936(1) & 0.862(1) & 0.772(1) & 0.986 \\
+optimized on another sample & 3\,459\,130 & 1.16 & 0.950(1) & 0.888(1) & 0.988(1) & 0.972(2) & 0.967(1) & 0.925(1) & 0.842(1) & 0.742(1) & 0.974 \\
+from correlations of the events & 3\,217\,590 & 1.08 & 0.973(1) & 0.925(1) & 1.000(2) & 0.991(1) & 0.977(1) & 0.941(1) & 0.866(1) & 0.772(1) & 0.996 \\
+not informed about the machine & 3\,326\,786 & 1.11 & 0.954(1) & 0.901(1) & 0.985(2) & 0.983(3) & 0.968(1) & 0.933(1) & 0.854(1) & 0.758(1) & 0.985 \\
+every odds wrong, up to 4 times & 3\,580\,175 & 1.20 & 0.963(1) & 0.896(1) & 1.006(1) & 1.000(1) & 0.975(1) & 0.938(1) & 0.853(1) & 0.750(1) & 0.989 \\
+every odds wrong, up to 16 times & 5\,408\,836 & 1.81 & 0.946(1) & 0.862(2) & 1.005(2) & 0.984(3) & 0.958(1) & 0.899(1) & 0.779(1) & 0.650(1) & 0.955 \\
+the same weight for every edge & 4\,215\,336 & 1.41 &  &  &  &  & 0.822(1) & 0.787(1) & 0.844(1) & 0.820(1) &  \\
+\colrule
+\multicolumn{12}{l}{larger processor of 2024, $d=7$: 5 groups, 500\,000 runs} \\
+optimized on data of the machine & 56\,126 & 1.00 & 0.963(3) & 0.907(6) & 1.003(9) & 0.992(6) & 0.982(3) & 0.952(2) & 0.886(4) & 0.801(5) & 0.998 \\
+not informed about the machine & 57\,626 & 1.03 & 0.960(2) & 0.900(3) & 1.008(10) & 0.978(5) & 0.981(2) & 0.949(2) & 0.878(3) & 0.799(4) & 0.991 \\
+every odds wrong, up to 4 times & 73\,627 & 1.31 & 0.966(3) & 0.903(5) & 1.006(9) & 1.009(11) & 0.981(3) & 0.947(2) & 0.870(3) & 0.771(3) & 0.995 \\
+every odds wrong, up to 16 times & 135\,234 & 2.41 & 0.939(5) & 0.849(9) & 0.993(17) & 0.983(14) & 0.953(3) & 0.893(3) & 0.767(3) & 0.625(8) & 0.944 \\
+the same weight for every edge & 87\,816 & 1.56 &  &  &  &  & 0.796(1) & 0.743(1) & 0.765(2) & 0.817(6) &  \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}

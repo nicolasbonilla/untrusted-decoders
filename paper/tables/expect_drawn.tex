@@ -1,0 +1,42 @@
+\begin{table}[tbp]
+\caption{\label{stab:expect_drawn}Expected and found: critical runs drawn from the list, and decoders tested on them. Several values stand in the order of the first column; bold: outside of what was written; $\dagger$: outside on the favorable side.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lll}
+quantity & expected & found \\
+\colrule
+\multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{Exact draws (Theorem~\ref{M-thm:draws}); chains of runs had been used at 38 of the points before}}} \\[1pt]
+\cell{0.52\textwidth}{$\ln P$ of the two methods: largest difference in standard errors; $\chi^2$ per point} & \cell{0.20\textwidth}{$<3.5$; $<1.60$} & \cell{0.21\textwidth}{2.2; 1.07} \\[1pt]
+\cell{0.52\textwidth}{$W/P$ at $g=3$ over that of the chains, $d\ge13$} & \cell{0.20\textwidth}{0.975--1.025} & \cell{0.21\textwidth}{0.977 to 1.022} \\[1pt]
+\cell{0.52\textwidth}{$\sqrt{WB}/P$ at $g=1$, 2, 3 for $d\ge13$: circuit A; circuit B} & \cell{0.20\textwidth}{0.975--1.005; 0.965--1.005} & \cell{0.21\textwidth}{{\boldmath\textbf{0.965 to 1.020}}; {\boldmath\textbf{0.965 to 1.016}}} \\[1pt]
+\cell{0.52\textwidth}{circuit A, 0.1\,\%: $P$ in units of $10^{-13}$ at $d=25$ and of $10^{-16}$ at $d=31$} & \cell{0.20\textwidth}{1.90--2.50; 2.40--3.60} & \cell{0.21\textwidth}{2.08; {\boldmath\textbf{2.39}}} \\[1pt]
+\cell{0.52\textwidth}{there: $W/P$ at $g=3$} & \cell{0.20\textwidth}{3.75--3.95; 3.75--3.95} & \cell{0.21\textwidth}{3.87; {\boldmath\textbf{4.00}}} \\[1pt]
+\cell{0.52\textwidth}{the bound of Theorem~\ref{M-thm:explicit} over $W$ at $g=3$, $d=25$ and 31} & \cell{0.20\textwidth}{22--30; 50--90} & \cell{0.21\textwidth}{\emph{open}; \emph{open}} \\[1pt]
+\colrule \multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{Decoders on them, circuit A, 0.1\,\%, $g=3$; correlated matching at $d=9$, 13 known for lines 2--6, 10, 11}}} \\[1pt]
+\cell{0.52\textwidth}{correlated matching over the reference, $d=9$ to 21; it falls with $d$} & \cell{0.20\textwidth}{0.35--0.75; yes} & \cell{0.21\textwidth}{{\boldmath\textbf{0.23 to 0.33}}$^\dagger$; yes} \\[1pt]
+\cell{0.52\textwidth}{its errors over those of the all-knowing decoder behind the check, $d=17$ and 21} & \cell{0.20\textwidth}{$\le1.10$; $\le1.10$} & \cell{0.21\textwidth}{1.04; 1.01} \\[1pt]
+\cell{0.52\textwidth}{its share of wrong answers in open runs, in \%, $d=17$ and 21} & \cell{0.20\textwidth}{$<2.0$; $<2.0$} & \cell{0.21\textwidth}{0.2; 0.1} \\[1pt]
+\cell{0.52\textwidth}{without a check: share of its errors in runs with $D>12$, in \%, $d\ge9$} & \cell{0.20\textwidth}{$<5.0$} & \cell{0.21\textwidth}{0.0} \\[1pt]
+\cell{0.52\textwidth}{its errors without a check over those of the reference fall, per step of two, by} & \cell{0.20\textwidth}{1.50--2.20} & \cell{0.21\textwidth}{1.73 to 1.82} \\[1pt]
+\cell{0.52\textwidth}{behind the check, over $B$ plus its errors without a check, $d\ge9$, $g=1$ to 8} & \cell{0.20\textwidth}{$\le1.35$} & \cell{0.21\textwidth}{0.99} \\[1pt]
+\cell{0.52\textwidth}{released network Fast over the reference, $d=9$ to 21; largest over smallest} & \cell{0.20\textwidth}{1.00--1.60; $\le1.30$} & \cell{0.21\textwidth}{{\boldmath\textbf{0.34 to 0.65}}$^\dagger$; {\boldmath\textbf{1.89}}} \\[1pt]
+\cell{0.52\textwidth}{Fast without a check, runs with $D\le8$, over the reference: $d=13$; grows from 9 to 13 to 17 to 21} & \cell{0.20\textwidth}{$\ge1.50$; yes} & \cell{0.21\textwidth}{{\boldmath\textbf{0.86}}; {\boldmath\textbf{1.0, 0.9, 0.6, 0.5}}} \\[1pt]
+\cell{0.52\textwidth}{share of wrong answers among the open runs, $d=9$ against 21: largest factor of a decoder} & \cell{0.20\textwidth}{$\le1.50$} & \cell{0.21\textwidth}{{\boldmath\textbf{37.83}}} \\[1pt]
+\cell{0.52\textwidth}{$d=7$ to 21: Accurate makes fewer errors than Fast; neither makes fewer than correlated matching} & \cell{0.20\textwidth}{all; all} & \cell{0.21\textwidth}{6 of 6; 6 of 6} \\[1pt]
+\cell{0.52\textwidth}{without a check, $D\le8$: growth of the errors over the reference from $d=9$ to 21, Fast; Accurate} & \cell{0.20\textwidth}{$>3.0$; $>3.0$} & \cell{0.21\textwidth}{{\boldmath\textbf{0.5}}; {\boldmath\textbf{0.7}}} \\[1pt]
+\colrule \multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{Networks, written down when the lines above were known; without a check: runs with $D\le20$}}} \\[1pt]
+\cell{0.52\textwidth}{0.1\,\%, without a check, over the reference, $d=9$ to 21: Fast; Accurate} & \cell{0.20\textwidth}{1.10--3.50; 0.60--1.60} & \cell{0.21\textwidth}{{\boldmath\textbf{1.75 to 5.11}}; {\boldmath\textbf{0.67 to 3.49}}} \\[1pt]
+\cell{0.52\textwidth}{part of these errors of Fast in runs with $D>8$, $d=17$ and 21} & \cell{0.20\textwidth}{$>0.50$; $>0.50$} & \cell{0.21\textwidth}{0.85; 0.89} \\[1pt]
+\cell{0.52\textwidth}{errors of Fast per unit of $D$ between 18 and 20 over their highest value, largest of the five distances} & \cell{0.20\textwidth}{$<0.50$} & \cell{0.21\textwidth}{{\boldmath\textbf{0.67}}} \\[1pt]
+\cell{0.52\textwidth}{0.05\,\%, behind the check, both networks, $d=9$ to 25; they fall with $d$; error rate at $d=25$ in units of $10^{-17}$} & \cell{0.20\textwidth}{0.20--0.75; yes; $<1.00$} & \cell{0.21\textwidth}{0.26 to 0.68; yes; 0.45} \\[1pt]
+\cell{0.52\textwidth}{0.1\,\%, $d=25$, behind the check: Fast; Accurate} & \cell{0.20\textwidth}{0.25--0.36; 0.22--0.30} & \cell{0.21\textwidth}{0.32; 0.27} \\[1pt]
+\cell{0.52\textwidth}{0.2\,\%, Fast behind the check over its value at 0.1\,\%, $d=9$ and 13} & \cell{0.20\textwidth}{$\le1.30$; $\le1.30$} & \cell{0.21\textwidth}{0.96; 1.08} \\[1pt]
+\cell{0.52\textwidth}{0.1\,\%, behind both checks (margins 9 and 3), $d=9$, 11, 13, largest: Fast; Accurate; correlated matching} & \cell{0.20\textwidth}{$\le0.45$; $\le0.35$; $\le0.35$} & \cell{0.21\textwidth}{0.26; 0.20; 0.20} \\[1pt]
+\colrule \multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{All errors of Fast without a check, counted on ordinary runs, over those of the reference; written down when the lines above were known}}} \\[1pt]
+\cell{0.52\textwidth}{0.1\,\%: $d=9$; 11; 13; 17} & \cell{0.20\textwidth}{1.5--2.3; 3.5--7.0; 5.0--12.0; 10--55} & \cell{0.21\textwidth}{1.8; {\boldmath\textbf{2.8}}; {\boldmath\textbf{4.7}}; 14} \\[1pt]
+\cell{0.52\textwidth}{0.05\,\%: $d=9$; 13} & \cell{0.20\textwidth}{20--100; 80--800} & \cell{0.21\textwidth}{{\boldmath\textbf{3}}; {\boldmath\textbf{42}}} \\[1pt]
+\cell{0.52\textwidth}{0.2\,\%: $d=9$; 13} & \cell{0.20\textwidth}{1.0--1.5; 1.5--6.0} & \cell{0.21\textwidth}{1.1; 1.9} \\[1pt]
+\cell{0.52\textwidth}{0.1\,\%: its error rate falls from $d=11$ to 13 by a factor of (matching: 8.0)} & \cell{0.20\textwidth}{$<6.0$} & \cell{0.21\textwidth}{4.7} \\[1pt]
+\end{tabular}
+\end{ruledtabular}
+\end{table}

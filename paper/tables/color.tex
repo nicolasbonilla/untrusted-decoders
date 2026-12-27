@@ -1,0 +1,27 @@
+\begin{table}[tbp]
+\caption{\label{stab:color}Published decoders of the color code behind the check with margin 3, smaller processor of 2024, all lengths together. Reference: lightest explanation, exact, with weights that depend on the run. Prime: with a uniform noise model. Ratio: with the half width of the 95\,\% interval in the last figure. Last column: share of the advantage over the reference that is kept.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lrlrrrll}
+$d$ & runs & decoder & reference & alone & behind & ratio & kept (\%) \\
+\colrule
+5 & 5\,800\,000 & neural network & 1\,047\,712 & 969\,567 & 963\,473 & 0.9937(5) & 107.8 \\
+ &  & integer program & 1\,047\,712 & 973\,081 & 967\,942 & 0.9947(5) & 106.9 \\
+ &  & integer program$'$ & 1\,047\,712 & 1\,154\,239 & 1\,088\,955 & 0.9434(6) & -- \\
+ &  & Chromobius & 1\,047\,712 & 1\,459\,568 & 1\,196\,578 & 0.8198(8) & -- \\
+ &  & Chromobius$'$ & 1\,047\,712 & 1\,581\,087 & 1\,234\,690 & 0.7809(8) & -- \\
+ &  & worst decoder & 1\,047\,712 & -- & 2\,685\,819 & -- & -- \\
+ &  & all-knowing & 1\,047\,712 & -- & 166\,173 & -- & -- \\
+ & 1\,450\,000 & neural network, smaller & 254\,080 & 225\,208 & 225\,817 & 1.0027(10) & 97.9 \\
+\colrule
+3 & 17\,800\,000 & neural network & 4\,008\,690 & 3\,759\,068 & 3\,771\,971 & 1.0034(1) & 94.8 \\
+ &  & integer program & 4\,008\,690 & 3\,885\,796 & 3\,883\,075 & 0.9993(1) & 102.2 \\
+ &  & integer program$'$ & 4\,008\,690 & 4\,139\,812 & 4\,086\,648 & 0.9872(2) & -- \\
+ &  & Chromobius & 4\,008\,690 & 4\,170\,448 & 4\,088\,823 & 0.9804(2) & -- \\
+ &  & Chromobius$'$ & 4\,008\,690 & 4\,288\,003 & 4\,165\,477 & 0.9714(2) & -- \\
+ &  & worst decoder & 4\,008\,690 & -- & 9\,758\,835 & -- & -- \\
+ &  & all-knowing & 4\,008\,690 & -- & 625\,855 & -- & -- \\
+ & 4\,450\,000 & neural network, smaller & 979\,833 & 908\,178 & 912\,062 & 1.0043(3) & 94.6 \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}

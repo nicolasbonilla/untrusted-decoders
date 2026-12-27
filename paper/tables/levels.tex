@@ -1,0 +1,35 @@
+\begin{table}[tbp]
+\caption{\label{stab:levels}What a decoder says and what its mistakes cost, simulation (stim's circuit, basis X, noise in \%), margin 3, step 1. Errors over those of the reference, matching with the weights of the noise: alone, behind the check of the final answer (one more edge), behind that of the running answer (one more row), and with the correction checked at every place. A wrong table: one edge in ten has the weight 0.3. Correlated matching uses both kinds of events and is better than the reference. Time: of the single matching that is the check, over that of ordinary matching of all events of the run.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{rrrrrlllllll}
+ & & & & & & & \multicolumn{3}{c}{behind the check of} & \multicolumn{2}{c}{time} \\
+$d$ & rounds & noise & runs & reference & decoder & alone & final & running & places & final & running \\
+\colrule
+5 & 50 & 0.5 & 100\,000 & 14\,819 & answers for another run & 2.94 & 1.61 & 1.29 & 1.04 & 1.04 & 0.75 \\
+ &  &  &  &  & a wrong table & 3.16 & 1.69 & 1.38 & 1.10 & 1.05 & 0.78 \\
+ &  &  &  &  & correlated matching & 0.69 & 0.70 & 0.71 & -- & 0.82 & 0.62 \\
+ &  &  &  &  & worst decoder & -- & 3.23 & 3.23 & -- & 1.77 & 0.76 \\
+\colrule
+7 & 50 & 0.5 & 40\,000 & 3654 & answers for another run & 4.86 & 1.68 & 1.31 & 1.02 & 0.94 & 0.71 \\
+ &  &  &  &  & a wrong table & 5.19 & 1.69 & 1.40 & 1.04 & 1.00 & 0.70 \\
+ &  &  &  &  & correlated matching & 0.52 & 0.56 & 0.58 & -- & 0.77 & 0.52 \\
+ &  &  &  &  & worst decoder & -- & 3.26 & 3.26 & -- & 1.29 & 0.64 \\
+\colrule
+9 & 50 & 0.5 & 20\,000 & 1122 & answers for another run & 8.02 & 1.76 & 1.34 & 1.01 & 0.89 & 0.63 \\
+ &  &  &  &  & a wrong table & 8.81 & 1.83 & 1.41 & 1.00 & 0.94 & 0.64 \\
+ &  &  &  &  & correlated matching & 0.37 & 0.44 & 0.48 & -- & 0.67 & 0.53 \\
+ &  &  &  &  & worst decoder & -- & 3.40 & 3.40 & -- & 1.15 & 0.59 \\
+\colrule
+7 & 250 & 0.5 & 8000 & 2531 & answers for another run & 1.58 & 1.36 & 1.23 & 1.03 & 1.16 & 0.46 \\
+ &  &  &  &  & a wrong table & 1.60 & 1.36 & 1.26 & 1.01 & 1.18 & 0.49 \\
+ &  &  &  &  & correlated matching & 0.59 & 0.60 & 0.66 & -- & 1.17 & 0.46 \\
+ &  &  &  &  & worst decoder & -- & 2.65 & 2.65 & -- & 1.34 & 0.52 \\
+\colrule
+7 & 1000 & 0.3 & 1500 & 283 & answers for another run & 2.49 & 1.63 & 1.35 & -- & 5.03 & 0.51 \\
+ &  &  &  &  & a wrong table & 2.71 & 1.74 & 1.52 & -- & 5.60 & 0.55 \\
+ &  &  &  &  & correlated matching & 0.45 & 0.48 & 0.54 & -- & 4.34 & 0.50 \\
+ &  &  &  &  & worst decoder & -- & 3.24 & 3.24 & -- & 5.82 & 0.49 \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}

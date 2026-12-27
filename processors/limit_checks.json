@@ -1,0 +1,313 @@
+{
+ "line": [
+  {
+   "d": 3,
+   "p": 1e-06,
+   "matching": 1.3333327407407409e-12,
+   "best": 9.999998518518517e-13,
+   "matching, closed": 1.333333333333333e-12,
+   "best, closed": 9.999999999999998e-13,
+   "ratio": 1.3333329382715466,
+   "ratio, closed": 1.3333333333333333
+  },
+  {
+   "d": 5,
+   "p": 1e-06,
+   "matching": 2.962960000000782e-18,
+   "best": 1.4814815432092632e-18,
+   "matching, closed": 2.962962962962962e-18,
+   "best, closed": 1.481481481481481e-18,
+   "ratio": 1.9999979166681094,
+   "ratio, closed": 2.0
+  },
+  {
+   "d": 7,
+   "p": 1e-06,
+   "matching": 6.91356918519134e-24,
+   "best": 2.1604952098727498e-24,
+   "matching, closed": 6.913580246913577e-24,
+   "best, closed": 2.160493827160493e-24,
+   "ratio": 3.199992832013055,
+   "ratio, closed": 3.2
+  },
+  {
+   "d": 9,
+   "p": 1e-06,
+   "matching": 1.6592555720196265e-29,
+   "best": 3.1111162962830643e-30,
+   "matching, closed": 1.6592592592592585e-29,
+   "best, closed": 3.1111111111111097e-30,
+   "ratio": 5.333312592660019,
+   "ratio, closed": 5.333333333333333
+  }
+ ],
+ "pairs": [
+  {
+   "code": "stim",
+   "basis": "Z",
+   "d": 3,
+   "T": 4,
+   "faults": 219,
+   "edges": 55,
+   "matching": 783.4576699682104,
+   "best, one kind": 762.044339719399,
+   "best": 614.9332299437652,
+   "ratio": 1.274053233454072
+  },
+  {
+   "code": "stim",
+   "basis": "Z",
+   "d": 4,
+   "T": 5,
+   "faults": 720,
+   "edges": 136,
+   "matching": 744.8177126874167,
+   "best, one kind": 744.8177126874167,
+   "best": 372.45326916904406,
+   "ratio": 1.9997615119586154
+  },
+  {
+   "code": "stim",
+   "basis": "X",
+   "d": 3,
+   "T": 4,
+   "faults": 221,
+   "edges": 55,
+   "matching": 870.7998691764076,
+   "best, one kind": 838.8087696745106,
+   "best": 627.764334946387,
+   "ratio": 1.387144539281252
+  },
+  {
+   "code": "stim",
+   "basis": "X",
+   "d": 4,
+   "T": 5,
+   "faults": 732,
+   "edges": 154,
+   "matching": 713.3244021629464,
+   "best, one kind": 711.902178562905,
+   "best": 407.8177323940713,
+   "ratio": 1.749125517361433
+  },
+  {
+   "code": "ours",
+   "basis": "X",
+   "d": 3,
+   "T": 3,
+   "faults": 178,
+   "edges": 39,
+   "matching": 1018.8547215838543,
+   "best, one kind": 1018.6098523105261,
+   "best": 789.9756294845693,
+   "ratio": 1.289729307533981
+  }
+ ],
+ "shortest": [
+  {
+   "name": "stim Z",
+   "d": 3,
+   "length": 3,
+   "loss": 1.943378896106839,
+   "per step": null,
+   "share without a trace, by probability": 0.7086328095347786,
+   "mean over the edges": 0.6640045385062484
+  },
+  {
+   "name": "stim Z",
+   "d": 5,
+   "length": 5,
+   "loss": 5.059434129712943,
+   "per step": 2.6034213605223777,
+   "share without a trace, by probability": 0.6236450149517062,
+   "mean over the edges": 0.5577345676580633
+  },
+  {
+   "name": "stim Z",
+   "d": 7,
+   "length": 7,
+   "loss": 13.377696729634312,
+   "per step": 2.6441092791523944,
+   "share without a trace, by probability": 0.5866652478350943,
+   "mean over the edges": 0.5144637314918413
+  },
+  {
+   "name": "stim Z",
+   "d": 9,
+   "length": 9,
+   "loss": 34.99153485446546,
+   "per step": 2.6156621398773465,
+   "share without a trace, by probability": 0.5659771166024514,
+   "mean over the edges": 0.49095613148070666
+  },
+  {
+   "name": "stim Z",
+   "d": 11,
+   "length": 11,
+   "loss": 90.19433669823206,
+   "per step": 2.577604471291772,
+   "share without a trace, by probability": 0.5527583163443094,
+   "mean over the edges": 0.47617843141257415
+  },
+  {
+   "name": "stim Z",
+   "d": 13,
+   "length": 13,
+   "loss": 228.97358053899993,
+   "per step": 2.538669155083305,
+   "share without a trace, by probability": 0.5435823340888778,
+   "mean over the edges": 0.4660255172141498
+  },
+  {
+   "name": "stim Z",
+   "d": 15,
+   "length": 15,
+   "loss": 572.5437548498784,
+   "per step": 2.5004795466014906,
+   "share without a trace, by probability": 0.5368405060591953,
+   "mean over the edges": 0.4586186657761788
+  },
+  {
+   "name": "stim X",
+   "d": 3,
+   "length": 3,
+   "loss": 1.971590906229891,
+   "per step": null,
+   "share without a trace, by probability": 0.745282630510214,
+   "mean over the edges": 0.6657468948970007
+  },
+  {
+   "name": "stim X",
+   "d": 5,
+   "length": 5,
+   "loss": 5.098631913018651,
+   "per step": 2.586049619577694,
+   "share without a trace, by probability": 0.6721025377644755,
+   "mean over the edges": 0.5658277947217519
+  },
+  {
+   "name": "stim X",
+   "d": 7,
+   "length": 7,
+   "loss": 13.44105711173989,
+   "per step": 2.6362085635991903,
+   "share without a trace, by probability": 0.6399412824193883,
+   "mean over the edges": 0.5239000701413972
+  },
+  {
+   "name": "stim X",
+   "d": 9,
+   "length": 9,
+   "loss": 35.104070344005926,
+   "per step": 2.611704574437438,
+   "share without a trace, by probability": 0.6218357098109463,
+   "mean over the edges": 0.5009136483478641
+  },
+  {
+   "name": "stim X",
+   "d": 11,
+   "length": 11,
+   "loss": 90.40500523969602,
+   "per step": 2.575342527341215,
+   "share without a trace, by probability": 0.6102195592883541,
+   "mean over the edges": 0.48640215381399093
+  },
+  {
+   "name": "ours X",
+   "d": 3,
+   "length": 3,
+   "loss": 2.3809663200535676,
+   "per step": null,
+   "share without a trace, by probability": 0.6396552090298492,
+   "mean over the edges": 0.6317771690836789
+  },
+  {
+   "name": "ours X",
+   "d": 5,
+   "length": 5,
+   "loss": 6.976215743966892,
+   "per step": 2.929993459046468,
+   "share without a trace, by probability": 0.5647947613408022,
+   "mean over the edges": 0.5312087052172411
+  },
+  {
+   "name": "ours X",
+   "d": 7,
+   "length": 7,
+   "loss": 19.89342842384806,
+   "per step": 2.851607397757461,
+   "share without a trace, by probability": 0.5347893090564081,
+   "mean over the edges": 0.4926506380616376
+  },
+  {
+   "name": "ours X",
+   "d": 9,
+   "length": 9,
+   "loss": 55.6423135615801,
+   "per step": 2.7970198186088733,
+   "share without a trace, by probability": 0.518256213365472,
+   "mean over the edges": 0.4723758970293582
+  },
+  {
+   "name": "ours X",
+   "d": 11,
+   "length": 11,
+   "loss": 153.71787564689296,
+   "per step": 2.7626075518368105,
+   "share without a trace, by probability": 0.5077214103903915,
+   "mean over the edges": 0.4598786868921258
+  },
+  {
+   "name": "ours X",
+   "d": 13,
+   "length": 13,
+   "loss": 421.1911004712089,
+   "per step": 2.7400268101462166,
+   "share without a trace, by probability": 0.5004048654372094,
+   "mean over the edges": 0.45140439597534854
+  }
+ ],
+ "records": [
+  {
+   "point": {
+    "code": "ours",
+    "d": 3,
+    "T": 3,
+    "basis": "X",
+    "p": 0.004,
+    "unit": 0.5
+   },
+   "faults": 178,
+   "detectors": 24,
+   "records": 16777216,
+   "sum": 0.9999999999999994,
+   "best": 0.011446823846196118,
+   "widths": [
+    {
+     "width": 8.0,
+     "records": 400,
+     "mean": 0.0011843019424684312,
+     "rms": 0.024528012674013985,
+     "largest": 0.3358559408733992,
+     "states, median": 80.0
+    },
+    {
+     "width": 12.0,
+     "records": 400,
+     "mean": 7.552003548193783e-05,
+     "rms": 0.0012062272297646039,
+     "largest": 0.013163056212002644,
+     "states, median": 317.5
+    },
+    {
+     "width": 16.0,
+     "records": 400,
+     "mean": 3.3265534055164367e-06,
+     "rms": 5.9390372503135866e-05,
+     "largest": 0.0007257532050335413,
+     "states, median": 994.5
+    }
+   ]
+  }
+ ]
+}

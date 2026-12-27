@@ -1,0 +1,152 @@
+{
+ "what": "a decoder that uses the odds from all explanations, counted on the test of the published decoders (count_read.py)",
+ "rows": [
+  {
+   "d": 11,
+   "cycles": 120,
+   "files": 7,
+   "runs": 5604000,
+   "matching wrong": 11980.0,
+   "decoder wrong": 1088.0,
+   "far": 8.0,
+   "middle": 118.0,
+   "inside": 962.0,
+   "with odds": 34531,
+   "with J": 1623342.0,
+   "prefers": 33570,
+   "expected": 33595.709956078674,
+   "expected.se": 26.738569345271177,
+   "shift": [
+    0.0860857743830909,
+    0.03776838841778731
+   ],
+   "decoder": [
+    1.6182035535994288e-06,
+    4.9068449628422334e-08
+   ],
+   "matching": [
+    1.785252981478802e-05,
+    1.6345354499781377e-07
+   ],
+   "over PyMatching": [
+    0.09050355445186961,
+    0.0028118699674162147
+   ],
+   "scale": [
+    0.9984636361738266,
+    0.011368874706367686
+   ],
+   "over PyMatching with correlations": [
+    0.49867597953757437,
+    0.017094672121217954
+   ],
+   "over Libra": [
+    0.9597885845785461,
+    0.036055274388241014
+   ],
+   "over AlphaQubit 2": [
+    0.9541294537732481,
+    0.035842684326989276
+   ],
+   "over the best": [
+    1.0830142324543515,
+    0.041200906252498164
+   ],
+   "two checks": {
+    "G13": {
+     "sign of J over matching": [
+      0.18973288814691153,
+      0.004428388343354537
+     ],
+     "outer check alone leaves": [
+      0.000667779632721202,
+      0.0002381401671050466
+     ],
+     "g1 worst over matching": [
+      0.3055091819699499,
+      0.005834783737088285
+     ],
+     "g1 worst over the law": [
+      0.9719683659781868,
+      0.012421658817021421
+     ],
+     "g1 all-knowing over matching": [
+      0.1157762938230384,
+      0.003268952165217289
+     ],
+     "g1 all-knowing over the law": [
+      0.9930867763655226,
+      0.016257566897856093
+     ],
+     "g2 worst over matching": [
+      0.4880634390651085,
+      0.007760029451691748
+     ],
+     "g2 worst over the law": [
+      0.9435719451332006,
+      0.015867171983782256
+     ],
+     "g2 all-knowing over matching": [
+      0.07387312186978297,
+      0.0025133188964162768
+     ],
+     "g2 all-knowing over the law": [
+      1.0360557087952045,
+      0.02696968166066873
+     ],
+     "g3 worst over matching": [
+      0.769449081803005,
+      0.010512840436548654
+     ],
+     "g3 worst over the law": [
+      0.9032924005963284,
+      0.01617493589632443
+     ],
+     "g3 all-knowing over matching": [
+      0.045575959933222034,
+      0.0020302005505652794
+     ],
+     "g3 all-knowing over the law": [
+      1.0396315633875313,
+      0.03962617343338608
+     ]
+    }
+   },
+   "two checks with the odds": {
+    "G13": {
+     "errors of the yardstick, expected": 2181.355148545228,
+     "judge": 1145.0,
+     "margin of break-even": [
+      1.272501022398306,
+      0.05736330174183882
+     ],
+     "open to both": 1008,
+     "runs with odds": 14325,
+     "yardstick in these runs": 2141.0,
+     "g1": {
+      "worst": 1809.0,
+      "over the yardstick": [
+       0.82930099722938,
+       0.02331534081675142
+      ],
+      "over matching": [
+       0.1510016694490818,
+       0.0037655142066093986
+      ]
+     },
+     "break-even": {
+      "worst": 2032.0,
+      "over the yardstick": [
+       0.9315310261857933,
+       0.022636209229385446
+      ],
+      "over matching": [
+       0.1696160267111853,
+       0.0036162332788455902
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

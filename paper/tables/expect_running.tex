@@ -1,0 +1,21 @@
+\begin{table}[tbp]
+\caption{\label{stab:expect_running}Expected and found: the running answer. Several values stand in the order of the first column; bold: outside of what was written; $\dagger$: outside on the favorable side.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lll}
+quantity & expected & found \\
+\colrule
+\multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{The check of the running answer in simulation, 50 to 1000 rounds, $g=3$, $h=1$; written after a trial with other runs}}} \\[1pt]
+\cell{0.52\textwidth}{errors of the worst decoder, running answer over final answer, every point} & \cell{0.20\textwidth}{0.999--1.001} & \cell{0.21\textwidth}{1.000 to 1.000} \\[1pt]
+\cell{0.52\textwidth}{correlated matching: share of its advantage that it keeps at 50 rounds} & \cell{0.20\textwidth}{$\ge0.90$} & \cell{0.21\textwidth}{{\boldmath\textbf{0.83}}} \\[1pt]
+\cell{0.52\textwidth}{two broken decoders: running over final answer, largest; over the reference, largest} & \cell{0.20\textwidth}{$<1.00$; $\le1.50$} & \cell{0.21\textwidth}{0.93; {\boldmath\textbf{1.519}}} \\[1pt]
+\cell{0.52\textwidth}{the reference, reported one round late, over the reference} & \cell{0.20\textwidth}{0.97--1.03} & \cell{0.21\textwidth}{1.000 to 1.000} \\[1pt]
+\cell{0.52\textwidth}{time over ordinary matching, every decoder and point, largest; that of the final answer at 1000 rounds, smallest} & \cell{0.20\textwidth}{$\le0.90$; $>2$} & \cell{0.21\textwidth}{0.78; 4.1} \\[1pt]
+\cell{0.52\textwidth}{places: both decoders over running answer, largest; the one with corrections of another run over the reference} & \cell{0.20\textwidth}{$\le1.00$; $\le1.10$} & \cell{0.21\textwidth}{0.84; 1.041} \\[1pt]
+\colrule \multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{The same on the larger processor of 2024, $d=7$, 10 to 250 cycles, errors over those of the reference}}} \\[1pt]
+\cell{0.52\textwidth}{corrections of another run: running answer, every length; over final answer, largest} & \cell{0.20\textwidth}{1.05--1.35; $<1.00$} & \cell{0.21\textwidth}{1.23 to 1.32; 0.94} \\[1pt]
+\cell{0.52\textwidth}{corrections one cycle late, all lengths together} & \cell{0.20\textwidth}{$\le1.05$} & \cell{0.21\textwidth}{{\boldmath\textbf{1.102}}} \\[1pt]
+\cell{0.52\textwidth}{corrections in time, all lengths together} & \cell{0.20\textwidth}{0.96--1.05} & \cell{0.21\textwidth}{1.021} \\[1pt]
+\end{tabular}
+\end{ruledtabular}
+\end{table}

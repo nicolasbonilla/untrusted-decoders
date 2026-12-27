@@ -1,0 +1,36 @@
+\begin{table}[tbp]
+\caption{\label{stab:expect_published}Expected and found: the most accurate published decoders. Several values stand in the order of the first column; bold: outside of what was written; $\dagger$: outside on the favorable side.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lll}
+quantity & expected & found \\
+\colrule
+\multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{The test of the most accurate published decoders (SI1000, 0.15\,\%, 120 cycles); errors over those of the best possible decoder}}} \\[1pt]
+\cell{0.52\textwidth}{AlphaQubit 2, $d=3$, 5, 7} & \cell{0.20\textwidth}{0.97--1.06; 0.97--1.06; 0.97--1.06} & \cell{0.21\textwidth}{1.00; 1.02; 1.03} \\[1pt]
+\cell{0.52\textwidth}{Libra, $d=3$, 5, 7} & \cell{0.20\textwidth}{0.97--1.06; 0.97--1.06; 0.97--1.06} & \cell{0.21\textwidth}{1.01; 1.03; 1.04} \\[1pt]
+\cell{0.52\textwidth}{$d=11$: matching; AlphaQubit 2; Libra} & \cell{0.20\textwidth}{10.5--14.0; 1.00--1.30; 1.00--1.30} & \cell{0.21\textwidth}{12.0; 1.14; 1.13} \\[1pt]
+\cell{0.52\textwidth}{$d=15$: matching; AlphaQubit 2; Libra} & \cell{0.20\textwidth}{23--40; 1.10--1.80; 1.00--1.60} & \cell{0.21\textwidth}{24; 1.12; {\boldmath\textbf{0.99}}} \\[1pt]
+\cell{0.52\textwidth}{matching, $d=19$; 23; AlphaQubit 2, $d=23$} & \cell{0.20\textwidth}{55--110; 130--300; 1.10--2.50} & \cell{0.21\textwidth}{\emph{open}; \emph{open}; \emph{open}} \\[1pt]
+\cell{0.52\textwidth}{the law of the counts over the counted limit, $d=5$ to 15} & \cell{0.20\textwidth}{0.65--0.85} & \cell{0.21\textwidth}{0.70 to 0.78} \\[1pt]
+\cell{0.52\textwidth}{counting on ordinary runs against the critical runs, $d=11$ and 15: difference in standard errors} & \cell{0.20\textwidth}{$\le2$; $\le2$} & \cell{0.21\textwidth}{\emph{open}; \emph{open}} \\[1pt]
+\cell{0.52\textwidth}{errors of the best possible decoder over those of matching, sums by chance, $d=5$, 7, 9, 11} & \cell{0.20\textwidth}{0.396--0.412; 0.23--0.243; 0.134--0.148; 0.079--0.093} & \cell{0.21\textwidth}{0.410; 0.238; 0.142; 0.079} \\[1pt]
+\cell{0.52\textwidth}{the same, $d=15$, 19, 23} & \cell{0.20\textwidth}{0.026--0.037; 0.008--0.014; 0.0024--0.0056} & \cell{0.21\textwidth}{{\boldmath\textbf{0.042}}; \emph{open}; \emph{open}} \\[1pt]
+\cell{0.52\textwidth}{the estimate that errs to the high side less the value, over the value, $d=5$, 7; 9, 11, 15} & \cell{0.20\textwidth}{$<0.06$; $<0.06$; $<0.20$; $<0.20$; $<0.20$} & \cell{0.21\textwidth}{0.01; 0.04; 0.05; 0.06; {\boldmath\textbf{806 (one run)}}} \\[1pt]
+\cell{0.52\textwidth}{what the longer calculation changes, over the value, $d=5$, 7, 9, 11} & \cell{0.20\textwidth}{$<0.05$; $<0.05$; $<0.05$; $<0.05$} & \cell{0.21\textwidth}{0.015; 0.001; 0.014; 0.029} \\[1pt]
+\cell{0.52\textwidth}{errors of matching from the ladders over the published ones, $d=19$, 23} & \cell{0.20\textwidth}{0.90--1.10; 0.90--1.10} & \cell{0.21\textwidth}{\emph{open}; \emph{open}} \\[1pt]
+\cell{0.52\textwidth}{runs chosen by their record alone, $d=7$; 11: how often the bit is right that the odds prefer, against its expectation, in standard errors} & \cell{0.20\textwidth}{$\le2.0$; $\le2.0$} & \cell{0.21\textwidth}{1.0; 1.3} \\[1pt]
+\cell{0.52\textwidth}{in the same runs, the shift of $L$ toward matching that fits the outcomes best, in standard errors} & \cell{0.20\textwidth}{$\le2.0$; $\le2.0$} & \cell{0.21\textwidth}{0.9; 0.7} \\[1pt]
+\cell{0.52\textwidth}{$d=11$ with two versions of the sweep, difference in standard errors} & \cell{0.20\textwidth}{$\le2.0$} & \cell{0.21\textwidth}{0.2} \\[1pt]
+\cell{0.52\textwidth}{an exponential through $d=5$, 7, 9 and 11 against $d=15$, 19 and 23, in standard errors} & \cell{0.20\textwidth}{$\le2.0$; $\le2.0$; $\le2.0$} & \cell{0.21\textwidth}{{\boldmath\textbf{3.8}}; \emph{open}; \emph{open}} \\[1pt]
+\cell{0.52\textwidth}{from this exponential, $d=15$: Libra; AlphaQubit 2; $d=19$ and 23, within two standard errors: Libra; AlphaQubit 2} & \cell{0.20\textwidth}{1.20--1.70; 1.35--1.90; $>1.25$; $>1.50$} & \cell{0.21\textwidth}{{\boldmath\textbf{0.99}}; {\boldmath\textbf{1.12}}; \emph{open}; \emph{open}} \\[1pt]
+\cell{0.52\textwidth}{a decoder that uses the odds in the doubtful runs and answers every run, $d=11$, its counted errors for one round: over those of AlphaQubit 2; of Libra; of the best possible decoder} & \cell{0.20\textwidth}{0.80--0.95; 0.80--0.95; 1.00--1.12} & \cell{0.21\textwidth}{0.93; 0.93; 1.11} \\[1pt]
+\cell{0.52\textwidth}{in the same runs: how often $L$ prefers the right answer against its expectation, in standard errors; the shift of $L$ toward matching that fits best; errors of matching over the published ones} & \cell{0.20\textwidth}{$\le2.0$; $<0.12$; 0.97--1.03} & \cell{0.21\textwidth}{0.0; {\boldmath\textbf{0.15}}; 0.99} \\[1pt]
+\cell{0.52\textwidth}{in the same runs, two checks with $G=13$ and $g=1$, 2, 3: errors of the worst decoder over what the law of the two prices says} & \cell{0.20\textwidth}{0.85--1.10; 0.85--1.10; 0.85--1.10} & \cell{0.21\textwidth}{0.99; 0.98; 0.94} \\[1pt]
+\cell{0.52\textwidth}{in the same runs, two checks with $G=13$ and $g=1$, 2, 3: errors of the all-knowing decoder over what the law of the two prices says} & \cell{0.20\textwidth}{0.85--1.20; 0.85--1.20; 0.85--1.20} & \cell{0.21\textwidth}{0.99; 0.99; 0.97} \\[1pt]
+\cell{0.52\textwidth}{in the same runs, the worst decoder behind the margins 13 and 3 over matching} & \cell{0.20\textwidth}{0.60--0.85} & \cell{0.21\textwidth}{0.78} \\[1pt]
+\cell{0.52\textwidth}{more runs of this kind, all together: errors of the decoder with the odds over those of AlphaQubit 2; of Libra; both below one by so many standard errors} & \cell{0.20\textwidth}{0.83--0.93; 0.83--0.93; $\ge3.0$} & \cell{0.21\textwidth}{{\boldmath\textbf{0.95}}; {\boldmath\textbf{0.96}}; {\boldmath\textbf{1.1}}} \\[1pt]
+\cell{0.52\textwidth}{there: matching against its published rate, every new file, largest deviation in standard errors; all together} & \cell{0.20\textwidth}{$\le2.5$; 0.98--1.02} & \cell{0.21\textwidth}{0.5; 1.00} \\[1pt]
+\cell{0.52\textwidth}{there: how often $L$ prefers the right answer, in standard errors; the worst decoder behind the margins 13 and 3 over matching} & \cell{0.20\textwidth}{$\le2.5$; 0.74--0.82} & \cell{0.21\textwidth}{1.0; 0.77} \\[1pt]
+\end{tabular}
+\end{ruledtabular}
+\end{table}

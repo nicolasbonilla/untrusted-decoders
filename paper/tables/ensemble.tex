@@ -1,0 +1,19 @@
+\begin{table}[tbp]
+\caption{\label{stab:ensemble}Another judge: the mean over an ensemble of matchings, each with weights that are varied at random, in the place of the difference of two weights. Larger processor of 2024. Last column: errors of an all-knowing decoder behind the ensemble over those behind single matching, at equal errors of the worst one.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{rrrlrllllll}
+ & & & & & \multicolumn{4}{c}{$y/\sqrt x$ at margin $g=$} & &  \\
+$d$ & cycles & runs & judge & errors & 1 & 2 & 3 & 4 & slope $a$ & best \\
+\colrule
+5 & 13 & 400\,000 & matching & 17\,384 & 0.97(1) & 0.99(1) & 0.97(1) & 0.95(1) & 0.743(6) &  \\
+ &  &  & ensemble of 65 & 16\,085 & 1.00(1) & 0.99(1) & 0.96(2) & 0.95(2) & 0.854(4) & 0.83 \\
+7 & 10 & 100\,000 & matching & 1607 & 0.97(4) & 0.99(4) & 0.95(4) & 0.93(7) & 0.710(15) &  \\
+ &  &  & ensemble of 33 & 1427 & 1.00(5) & 1.02(4) & 0.92(5) & 0.90(6) & 0.803(19) & 0.70 \\
+7 & 13 & 100\,000 & matching & 2235 & 1.03(3) & 0.99(4) & 0.89(4) & 0.93(4) & 0.697(13) &  \\
+ &  &  & ensemble of 65 & 1921 & 1.05(3) & 0.99(3) & 0.97(4) & 0.90(5) & 0.845(17) & 0.76 \\
+7 & 30 & 100\,000 & matching & 6196 & 0.99(3) & 1.02(2) & 0.97(2) & 0.96(4) & 0.705(11) &  \\
+ &  &  & ensemble of 17 & 5619 & 1.00(3) & 0.95(2) & 0.92(3) & 0.95(4) & 0.848(12) & 0.78 \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}

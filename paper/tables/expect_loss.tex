@@ -1,0 +1,17 @@
+\begin{table}[tbp]
+\caption{\label{stab:expect_loss}Expected and found: the loss as an exponential of the distance. Several values stand in the order of the first column; bold: outside of what was written; $\dagger$: outside on the favorable side.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lll}
+quantity & expected & found \\
+\colrule
+\multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{What decoders lose against the best possible one is a pure exponential of the distance, $\exp[\kappa(d-d_0)]$: guesses for points that came later}}} \\[1pt]
+\cell{0.52\textwidth}{circuit A, 0.1\,\%, $d=15$: matching; sign of $J$; correlated matching; part of the way to the best that the sign of $J$ covers} & \cell{0.20\textwidth}{86--96; 2.80--3.12; 3.25--3.72; 0.745--0.772} & \cell{0.21\textwidth}{87; 2.95; 3.33; 0.758} \\[1pt]
+\cell{0.52\textwidth}{circuit B, 0.2\,\%, $d=15$: the same} & \cell{0.20\textwidth}{39.5--45.0; 2.60--2.93; 3.23--3.72; 0.715--0.744} & \cell{0.21\textwidth}{{\boldmath\textbf{38.1}}; 2.61; {\boldmath\textbf{3.15}}; 0.736} \\[1pt]
+\cell{0.52\textwidth}{circuit B, 0.05\,\%, $d=5$ to 15, matching: $\chi^2$ of the line, 4 degrees of freedom; $d_0$; $\kappa$; part of the way for the sign of $J$ from $d=11$ on} & \cell{0.20\textwidth}{$<9.5$; 2.25--2.65; 0.335--0.365; 0.775--0.805} & \cell{0.21\textwidth}{3.3; 2.55; 0.353; {\boldmath\textbf{0.770}}} \\[1pt]
+\cell{0.52\textwidth}{three numbers from the circuit, no run decoded: eight losses that were not known (circuit B at 0.05\,\%, $d=5$ to 15; circuit A at 0.1\,\% and B at 0.2\,\%, $d=15$): largest deviation in per cent, if above two standard errors; root mean square} & \cell{0.20\textwidth}{$\le10$; $\le6.0$} & \cell{0.21\textwidth}{8; 5.3} \\[1pt]
+\cell{0.52\textwidth}{sign of $J$ over matching, circuit A, 0.1\,\%, $d=15$, 17, 21, 25: deviation from the two lines in standard errors} & \cell{0.20\textwidth}{$\le2.0$; $\le2.0$; $\le2.0$; $\le2.0$} & \cell{0.21\textwidth}{1.4; 0.7; {\boldmath\textbf{3.5}}; 0.8} \\[1pt]
+\cell{0.52\textwidth}{SI1000, 0.15\,\%: $d_0$ of matching from $d=5$ on; the line through $d=5$, 7, 9 against $d=11$ and 15, in standard errors} & \cell{0.20\textwidth}{2.20--2.70; $\le2.0$; $\le2.0$} & \cell{0.21\textwidth}{{\boldmath\textbf{1.30}}; 0.3; \emph{open}} \\[1pt]
+\end{tabular}
+\end{ruledtabular}
+\end{table}

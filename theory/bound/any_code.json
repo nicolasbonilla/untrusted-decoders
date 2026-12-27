@@ -1,0 +1,57 @@
+[
+ {
+  "circuit": "surface code, standard circuit, one kind",
+  "p*": 0.001284373202869355,
+  "at p*/2": {
+   "q": 0.7080574762655474,
+   "S": 3.061395469453502
+  },
+  "mechanisms at a detector": 12,
+  "largest mechanism": 2,
+  "observables": 1
+ },
+ {
+  "circuit": "surface code, standard circuit, both kinds",
+  "p*": 0.00022622345277749056,
+  "at p*/2": {
+   "q": 0.7071331276233919,
+   "S": 1.6426432656211287
+  },
+  "mechanisms at a detector": 80,
+  "largest mechanism": 4,
+  "observables": 1
+ },
+ {
+  "circuit": "color code, xyz circuit",
+  "p*": 4.853394898329269e-05,
+  "at p*/2": {
+   "q": 0.7071066333577086,
+   "S": 0.8983366621752109
+  },
+  "mechanisms at a detector": 174,
+  "largest mechanism": 8,
+  "observables": 1
+ },
+ {
+  "circuit": "bicycle code [[72,12,6]], one kind",
+  "p*": 0.00021701501665690546,
+  "at p*/2": {
+   "q": 0.7072087105604451,
+   "S": 27.97581804386632
+  },
+  "mechanisms at a detector": 35,
+  "largest mechanism": 6,
+  "observables": 12
+ },
+ {
+  "circuit": "bicycle code [[144,12,12]], one kind",
+  "p*": 0.00021701501665690546,
+  "at p*/2": {
+   "q": 0.7072087105604451,
+   "S": 51.91486342708862
+  },
+  "mechanisms at a detector": 35,
+  "largest mechanism": 6,
+  "observables": 12
+ }
+]

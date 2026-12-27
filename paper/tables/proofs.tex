@@ -1,0 +1,34 @@
+\begin{table}[tbp]
+\caption{\label{stab:proofs}Statements that a proof assistant has checked, with the names that they have there. All rest on the three standard axioms of the system. \emph{Not} covered: that the hypotheses of Theorem~\ref{thm:exponents}(iii) and (iv) hold for square codes, the limits in Proposition~\ref{prop:root}, Theorems~\ref{M-thm:row} and~\ref{M-thm:two}(ii) and (iii), Lemma~\ref{lem:more}, Lemma~\ref{lem:pieces} for ways $R'$ of more than one mechanism, Theorems~\ref{thm:concatenated}, \ref{thm:lownoise}, \ref{thm:joint} and~\ref{thm:grid}, Proposition~\ref{prop:below}, Theorem~\ref{thm:long}, the graph of a definite code, the numbers of the certificates (checked by a program of its own), and the step from the list of kinds of surroundings to codes of every size.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{p{0.47\textwidth}p{0.47\textwidth}}
+statement & name \\
+\colrule
+{\raggedright Theorem~\ref{M-thm:test}, what a test can say about a black box\par} & {\raggedright \texttt{black\_box}, \texttt{no\_test}\par} \\
+{\raggedright mirror symmetry, Eq.~(\ref{M-eq:mirror}), for any number of answers\par} & {\raggedright \texttt{mirror}, \texttt{mirror\_half}\par} \\
+{\raggedright Theorem~\ref{M-thm:exchange}(i), $W\le(1+\Gamma)P$ and $W-P\le\Gamma(P-B)$\par} & {\raggedright \texttt{price}, \texttt{price\_checked}, \texttt{price\_sharp}\par} \\
+{\raggedright Theorem~\ref{M-thm:exchange}(ii), no other rule does better\par} & {\raggedright \texttt{check\_is\_best\_rule}, \texttt{allOrOne\_is\_best}\par} \\
+{\raggedright Theorem~\ref{M-thm:exchange}(iii), no harm to a decoder that sees only $y$\par} & {\raggedright \texttt{check\_harmless}\par} \\
+{\raggedright the same with odds that are known only roughly\par} & {\raggedright \texttt{price\_estimated}, \texttt{check\_harmless\_estimated}\par} \\
+{\raggedright Eq.~(\ref{eq:overlap}), the overlap\par} & {\raggedright \texttt{sqrt\_law}, \texttt{overlap\_eq}\par} \\
+{\raggedright the law in the exponents, Theorem~\ref{thm:exponents}(i) and (ii)\par} & {\raggedright \texttt{rate\_symmetric}, \texttt{rate\_slope}, \texttt{square\_root\_law}\par} \\
+{\raggedright from the exponents to the law, Theorem~\ref{thm:exponents}(iii)\par} & {\raggedright \texttt{law\_of\_concave}, \texttt{geometric\_of\_concave}, \texttt{chords}\par} \\
+{\raggedright Theorem~\ref{thm:exponents}(iv), the same for a check with a wrong table or with weights of explanations\par} & {\raggedright \texttt{law\_of\_concave\_table}\par} \\
+{\raggedright the hyperbola cannot be beaten, for finite codes\par} & {\raggedright \texttt{exchange}, \texttt{frontier}\par} \\
+{\raggedright Theorem~\ref{M-thm:explicit}, every decoder, any code, any weights\par} & {\raggedright \texttt{any\_decoder\_bound\_correlated}, \texttt{any\_decoder\_bound\_weights}\par} \\
+{\raggedright Corollary~\ref{M-cor:line}, $\frac12(\sqrt\Gamma+1/\sqrt\Gamma)$ and the sum over degrees\par} & {\raggedright \texttt{any\_decoder\_bound\_mirror}, \texttt{any\_decoder\_bound\_degree\_mirror}\par} \\
+{\raggedright Theorem~\ref{M-thm:draws}, exact draws and the error of every decoder\par} & {\raggedright \texttt{exact\_draw}, \texttt{kept\_share}, \texttt{decoder\_error\_of\_draws}\par} \\
+{\raggedright Theorem~\ref{M-thm:two}(i), two checks; the last step of (ii)\par} & {\raggedright \texttt{two\_checks}, \texttt{two\_checks\_limit}\par} \\
+{\raggedright Eq.~(\ref{M-eq:unavoidable}), the failures of any decoder tell the limit, for any number of answers\par} & {\raggedright \texttt{limit\_of\_failures}, \texttt{failures\_two}, \texttt{term\_between}\par} \\
+{\raggedright a dear value that is found for some runs only and corrects a cheap one, Sec.~\ref{ssec:published}\par} & {\raggedright \texttt{two\_steps}\par} \\
+{\raggedright the errors that no decoder can mend, Eq.~(\ref{eq:refusal})\par} & {\raggedright \texttt{refusal\_bound\_mirror}\par} \\
+{\raggedright at most one error at a place of a circuit\par} & {\raggedright \texttt{circuitNoise\_le}, \texttt{circuit\_bound\_degree}, \texttt{circuit\_threshold}\par} \\
+{\raggedright paths that need not be counted, for pieces that one mechanism replaces\par} & {\raggedright \texttt{any\_decoder\_bound\_star}\par} \\
+{\raggedright a certificate that remembers the last steps gives a bound\par} & {\raggedright \texttt{Walker.Checked.any\_decoder\_bound}, \texttt{Walker.Checked.circuit\_bound}\par} \\
+{\raggedright one more edge: a single matching is the check; a lie is one more fault\par} & {\raggedright \texttt{one\_more\_edge}, \texttt{lie\_is\_one\_fault}\par} \\
+{\raggedright Proposition~\ref{prop:places} for the running answer, for every division of the side\par} & {\raggedright \texttt{Graph.running\_answer\_closed}, \texttt{Graph.running\_answer\_open}\par} \\
+{\raggedright the same for any code and anything that a decoder may report\par} & {\raggedright \texttt{closed\_run}, \texttt{open\_run}\par} \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}

@@ -1,7 +1,7 @@
 {
   "title": "Guaranteed logical error rates for untrusted decoders in quantum error correction (programs, proofs and data)",
   "upload_type": "software",
-  "description": "<p>Repository of the programs, critical runs, machine-checked proofs and results of N. Bonilla Vargas, <em>Guaranteed logical error rates for untrusted decoders in quantum error correction</em>.</p><p>Version 0.1.0 holds no data: it was made to obtain the DOI that the deposit and the paper cite. The deposit is version 1.0.0.</p>",
+  "description": "<p>Paper (<em>paper/main.pdf</em>, with its Supplemental Material <em>paper/supplement.pdf</em>), programs, critical runs, machine-checked proofs and results of <em>Guaranteed logical error rates for untrusted decoders in quantum error correction</em>.</p><p><strong>Abstract.</strong> Fault-tolerant quantum computation allows at most one logical error in 10<sup>12</sup> rounds of quantum error correction. Neural network decoders are among the most accurate, but errors so rare cannot be counted, and no test helps: we prove that <em>N</em> questions to an unknown decoder cannot exclude a logical error rate of about 1/<em>N</em>. A check changes this. Where one answer explains the events much better, matching, the standard decoder, decides; the untrusted one is heard only near a tie. It can harm only in rare critical runs, which a noise model lets us list. The list bounds the logical error rate of any decoder behind the check, even a malicious one: at 0.1 % simulated noise it is below 10<sup>−12</sup> per round from distance 27 on for a surface-code memory, from 43 on for long circuits of CNOT gates. Ten thousand runs drawn from it measure such rare events: at distance 25 and 0.05 % noise two networks behind the check err about 2 times in 10<sup>19</sup> rounds, matching 6, the worst decoder 26 times. The harm follows a square-root law: with odds of <em>x</em> at the edge of the margin, the worst decoder adds √<em>x</em> errors for each one an all-knowing decoder would remove. We prove it for long codes and, at vanishing noise, large square ones; for odds up to 9, counts agree within about 3 % on three processors, 13 % on a fourth. If a second judge in the check errs <em>r</em> times less often than matching, any decoder may be heard up to odds of about <em>r</em><sup>2</sup>: the worst one erred at most 2 % more than matching in 44 simulated cases. With the odds from all explanations as the judge even the worst one beats correlated matching, in 33 simulated cases up to distance 15 and, by 1 to 6 %, in recorded runs of a processor at distances 5 and 7. The draws also give the best possible decoder: on their simulated test the two most accurate published ones err up to 1.04(2) times as often at distance 7 and about 1.1 times at 11.</p><p>The repository holds the check, a second check inside it, 210,000 critical runs that test any decoder at error rates down to 10<sup>−15</sup>, the program that draws them, the proven bounds with their certificates, the theorems in Lean 4, the odds of the two answers from all explanations, which give the best possible decoder, and the programs from which every number, table and figure of the paper is computed.</p><p>Code under the MIT licence; paper, figures and results under CC BY 4.0.</p>",
   "creators": [
     {
       "name": "Bonilla Vargas, Nicolás",
@@ -14,10 +14,51 @@
   "keywords": [
     "quantum error correction",
     "logical error rate",
+    "fault-tolerant quantum computation",
+    "neural network decoder",
+    "machine learning",
     "surface code",
+    "color code",
     "neural decoder",
+    "AI decoder",
     "untrusted decoder",
-    "reproducible research"
+    "minimum-weight perfect matching",
+    "Lean 4",
+    "reproducible research",
+    "rare events",
+    "optimal decoding"
   ],
-  "version": "0.1.0"
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.13273331",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.14238907",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.14238944",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.6804040",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23335425",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25459425",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ]
 }

@@ -1,0 +1,26 @@
+\begin{table}[t]
+\caption{\label{tab:two}Two checks, with the margin 9 for the gap $D$ outside and 3 for the joint gap $J$ inside. Errors in drawn runs with $d$ rounds, divided by those of matching. Standard errors: at most 3\,\% of the values up to $d=13$, 19\,\% beyond, and 6 to 23\,\% for the networks. More in Sec.~S5 of \SM.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{@{}lcccccc@{}}
+$d$ & 5 & 9 & 13 & 17 & 21 & 25 \\
+\hline
+\multicolumn{7}{@{}l}{worst decoder, behind both checks} \\
+\quad A, 0.05\,\% & \val{two.A.p0.05.d5.worst}{2.1} & \val{two.A.p0.05.d9.worst}{0.65} & \val{two.A.p0.05.d13.worst}{0.20} & \val{two.A.p0.05.d17.worst}{0.071} & \val{two.A.p0.05.d21.worst}{0.032} & \val{two.A.p0.05.d25.worst}{0.020} \\
+\quad A, 0.1\,\% & \val{two.A.p0.1.d5.worst}{2.3} & \val{two.A.p0.1.d9.worst}{0.73} & \val{two.A.p0.1.d13.worst}{0.25} & \val{two.A.p0.1.d17.worst}{0.095} & \val{two.A.p0.1.d21.worst}{0.044} & \val{two.A.p0.1.d25.worst}{0.021} \\
+\quad B, 0.05\,\% & \val{two.B.p0.05.d5.worst}{2.3} & \val{two.B.p0.05.d9.worst}{0.77} & \val{two.B.p0.05.d13.worst}{0.25} & -- & -- & -- \\
+\quad B, 0.1\,\% & \val{two.B.p0.1.d5.worst}{2.3} & \val{two.B.p0.1.d9.worst}{0.86} & \val{two.B.p0.1.d13.worst}{0.30} & \val{two.B.p0.1.d17.worst}{0.11} & \val{two.B.p0.1.d21.worst}{0.052} & -- \\
+\quad B, 0.2\,\% & \val{two.B.p0.2.d5.worst}{2.5} & \val{two.B.p0.2.d9.worst}{1.04} & \val{two.B.p0.2.d13.worst}{0.42} & -- & -- & -- \\
+\multicolumn{7}{@{}l}{behind both checks, circuit A, 0.1\,\%} \\
+\quad Fast & -- & \val{nets.d9.fast}{0.26} & \val{nets.d13.fast}{0.096} & \val{nets.d17.fast}{0.041} & \val{nets.d21.fast}{0.020} & -- \\
+\quad Accurate & -- & \val{nets.d9.accurate}{0.20} & \val{nets.d13.accurate}{0.080} & \val{nets.d17.accurate}{0.038} & \val{nets.d21.accurate}{0.034} & -- \\
+\quad correlated matching & \val{two.A.p0.1.d5.correlated}{0.61} & \val{two.A.p0.1.d9.correlated}{0.19} & \val{two.A.p0.1.d13.correlated}{0.066} & \val{two.A.p0.1.d17.correlated}{0.030} & \val{two.A.p0.1.d21.correlated}{0.019} & \val{two.A.p0.1.d25.correlated}{0.015} \\
+\quad sign of $J$ & \val{two.A.p0.1.d5.sign}{0.50} & \val{two.A.p0.1.d9.sign}{0.17} & \val{two.A.p0.1.d13.sign}{0.064} & \val{two.A.p0.1.d17.sign}{0.030} & \val{two.A.p0.1.d21.sign}{0.020} & \val{two.A.p0.1.d25.sign}{0.015} \\
+\quad best possible & \val{best.A.p0.1.d5.two.G9.g3}{0.40} & \val{best.A.p0.1.d9.two.G9.g3}{0.11} & \val{best.A.p0.1.d13.two.G9.g3}{0.035} & -- & -- & -- \\
+\quad all-knowing & \val{two.A.p0.1.d5.best}{0.13} & \val{two.A.p0.1.d9.best}{0.041} & \val{two.A.p0.1.d13.best}{0.022} & \val{two.A.p0.1.d17.best}{0.016} & \val{two.A.p0.1.d21.best}{0.014} & \val{two.A.p0.1.d25.best}{0.014} \\
+\multicolumn{7}{@{}l}{without a check, circuit A, 0.1\,\%} \\
+\quad correlated matching & \val{two.A.p0.1.d5.correlated.alone}{0.64} & \val{two.A.p0.1.d9.correlated.alone}{0.20} & \val{two.A.p0.1.d13.correlated.alone}{0.067} & \val{two.A.p0.1.d17.correlated.alone}{0.024} & \val{two.A.p0.1.d21.correlated.alone}{0.0079} & \val{two.A.p0.1.d25.correlated.alone}{0.0024} \\
+\quad sign of $J$ & \val{two.A.p0.1.d5.sign.alone}{0.50} & \val{two.A.p0.1.d9.sign.alone}{0.17} & \val{two.A.p0.1.d13.sign.alone}{0.057} & \val{two.A.p0.1.d17.sign.alone}{0.019} & \val{two.A.p0.1.d21.sign.alone}{0.0084} & \val{two.A.p0.1.d25.sign.alone}{0.0024} \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}

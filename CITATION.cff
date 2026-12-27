@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this repository or its results, please cite the paper below."
+title: "Guaranteed logical error rates for untrusted decoders in quantum error correction (programs, proofs and data)"
+type: software
+authors:
+  - family-names: "Bonilla Vargas"
+    given-names: "Nicolás"
+    orcid: "https://orcid.org/0009-0006-6155-4391"
+    affiliation: "Universidad Nacional de Colombia"
+abstract: >-
+  Programs, critical runs, machine-checked proofs and results of the paper "Guaranteed logical error rates for untrusted decoders in quantum error correction".
+  A useful quantum computation allows at most one wrong answer in 10^12 rounds, and no test by questions can show that a decoder about which nothing is known is that good.
+  A check of one more edge in the decoding graph changes this: it lets the decoder decide only where the two best explanations of the recorded events are nearly equally good.
+  The repository holds the check, a second check inside it, 210,000 critical runs that test any decoder at error rates down to 10^-15, the program that draws them, the proven bounds with their certificates,
+  the theorems in Lean 4, the odds of the two answers from all explanations, which give the best possible decoder, and the programs from which every number, table and figure of the paper is computed.
+doi: "10.5281/zenodo.25693095"
+repository-code: "https://github.com/nicolasbonilla/untrusted-decoders"
+version: "1.0.0"
+date-released: "2026-12-27"
+license:
+  - "MIT"
+  - "CC-BY-4.0"
+keywords:
+  - quantum error correction
+  - logical error rate
+  - fault-tolerant quantum computation
+  - neural network decoder
+  - machine learning
+  - surface code
+  - color code
+  - neural decoder
+  - AI decoder
+  - rare events
+  - optimal decoding
+  - untrusted decoder
+  - minimum-weight perfect matching
+  - Lean 4
+  - reproducible research
+preferred-citation:
+  type: generic
+  title: "Guaranteed logical error rates for untrusted decoders in quantum error correction"
+  authors:
+    - family-names: "Bonilla Vargas"
+      given-names: "Nicolás"
+      orcid: "https://orcid.org/0009-0006-6155-4391"
+      affiliation: "Universidad Nacional de Colombia"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.25693095"
+  url: "https://github.com/nicolasbonilla/untrusted-decoders"

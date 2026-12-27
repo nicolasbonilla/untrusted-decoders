@@ -1,0 +1,150 @@
+{
+ "published": "arXiv:2512.07737, Fig. 3a (surface code, SI1000 at 0.15 %, 120 cycles; error for one cycle), read from the vector graphics of the figure: log10 = -2 - (y - 97.38) / 19.66; bars: 95 % confidence, as its caption says",
+ "rows": [
+  {
+   "code": "ours",
+   "p": 0.001,
+   "d": 15,
+   "points": [
+    {
+     "cycles": 15,
+     "looked at": 32400,
+     "odds": 3769,
+     "missing": 0,
+     "ties": 6800,
+     "ratio": 0.01027056119937436,
+     "ratio.se": 0.0012615621474568297,
+     "matching": 1.162567689835858e-08,
+     "matching.se": 6.676284504750699e-11,
+     "best": 1.1940222606874447e-10,
+     "correlated wrong as well": 0.022109375,
+     "lost": 116,
+     "file": "sf10_share.json",
+     "way": "draw",
+     "ends": true,
+     "safe": true
+    }
+   ],
+   "best over matching": [
+    0.01027056119937436,
+    0.0012615621474568297
+   ],
+   "matching": [
+    1.1625676898358578e-08,
+    6.676284504750699e-11
+   ]
+  },
+  {
+   "code": "ours",
+   "p": 0.002,
+   "d": 11,
+   "points": [
+    {
+     "cycles": 11,
+     "looked at": 15242,
+     "odds": 4863,
+     "missing": 0,
+     "ties": 3141,
+     "ratio": 0.06596358216675877,
+     "ratio.se": 0.002245714812071148,
+     "matching": 4.964291642330042e-05,
+     "matching.se": 4.099485885246423e-07,
+     "best": 3.2746245964859155e-06,
+     "correlated wrong as well": 0.09057102718783572,
+     "lost": 42,
+     "file": "sf10_share.json",
+     "way": "draw",
+     "ends": true,
+     "safe": true
+    }
+   ],
+   "best over matching": [
+    0.06596358216675877,
+    0.002245714812071148
+   ],
+   "matching": [
+    4.964291642330042e-05,
+    4.099485885246423e-07
+   ]
+  },
+  {
+   "code": "stim",
+   "p": 0.001,
+   "d": 13,
+   "points": [
+    {
+     "cycles": 13,
+     "looked at": 28535,
+     "odds": 5133,
+     "missing": 0,
+     "ties": 144,
+     "ratio": 0.032839854642799114,
+     "ratio.se": 0.0011047671229433044,
+     "matching": 2.2942825714378614e-08,
+     "matching.se": 1.299366958627845e-10,
+     "best": 7.534390615552675e-10,
+     "correlated wrong as well": 0.04730372301081329,
+     "lost": 104,
+     "file": "sf10_share.json",
+     "way": "draw",
+     "ends": true,
+     "safe": true
+    }
+   ],
+   "best over matching": [
+    0.032839854642799114,
+    0.0011047671229433044
+   ],
+   "matching": [
+    2.2942825714378614e-08,
+    1.299366958627845e-10
+   ]
+  },
+  {
+   "code": "stim",
+   "p": 0.002,
+   "d": 13,
+   "points": [
+    {
+     "cycles": 13,
+     "looked at": 15231,
+     "odds": 3794,
+     "missing": 0,
+     "ties": 59,
+     "ratio": 0.044332105123797844,
+     "ratio.se": 0.0028051329123349386,
+     "matching": 3.664246553646566e-06,
+     "matching.se": 2.9432835832848835e-08,
+     "best": 1.6244376341577352e-07,
+     "correlated wrong as well": 0.06736092802530978,
+     "lost": 46,
+     "file": "sf10_share.json",
+     "way": "draw",
+     "ends": true,
+     "safe": true
+    }
+   ],
+   "best over matching": [
+    0.044332105123797844,
+    0.002805132912334939
+   ],
+   "matching": [
+    3.664246553646566e-06,
+    2.9432835832848835e-08
+   ]
+  }
+ ],
+ "others": {
+  "law": {
+   "3": 1.3205767821068706,
+   "5": 2.0217160425553216,
+   "7": 3.201504901062085,
+   "9": 5.16118324105346,
+   "11": 8.401626292235855,
+   "13": 13.74596209157153,
+   "15": 22.54259422371866
+  },
+  "law of the counts": []
+ },
+ "tests": []
+}

@@ -1,0 +1,451 @@
+{
+ "margin": 3.0,
+ "margin with equal weights": 0.5,
+ "rows": [
+  {
+   "network": "accurate",
+   "d": 13,
+   "T": 13,
+   "basis": "X",
+   "sets": 300,
+   "faults": [
+    4,
+    5
+   ],
+   "equal": {
+    "corrected": 300,
+    "matching alone right": 300,
+    "smallest D": 3.0
+   },
+   "noise 0.001": {
+    "corrected": 300,
+    "matching alone right": 300,
+    "smallest D": 15.568028931768701
+   },
+   "noise 0.002": {
+    "corrected": 300,
+    "matching alone right": 300,
+    "smallest D": 13.487396511995666
+   },
+   "noise 0.003": {
+    "corrected": 300,
+    "matching alone right": 300,
+    "smallest D": 12.269882231182859
+   },
+   "noise 0.006": {
+    "corrected": 300,
+    "matching alone right": 300,
+    "smallest D": 10.187528499585316
+   }
+  },
+  {
+   "network": "accurate",
+   "d": 13,
+   "T": 13,
+   "basis": "Z",
+   "sets": 284,
+   "faults": [
+    4,
+    5
+   ],
+   "equal": {
+    "corrected": 284,
+    "matching alone right": 284,
+    "smallest D": 3.0
+   },
+   "noise 0.001": {
+    "corrected": 284,
+    "matching alone right": 284,
+    "smallest D": 14.91193210542659
+   },
+   "noise 0.002": {
+    "corrected": 284,
+    "matching alone right": 284,
+    "smallest D": 12.831636214344211
+   },
+   "noise 0.003": {
+    "corrected": 284,
+    "matching alone right": 284,
+    "smallest D": 11.614466288357846
+   },
+   "noise 0.006": {
+    "corrected": 284,
+    "matching alone right": 284,
+    "smallest D": 9.533197769374194
+   }
+  },
+  {
+   "network": "fast",
+   "d": 9,
+   "T": 9,
+   "basis": "X",
+   "sets": 283,
+   "faults": [
+    3,
+    4
+   ],
+   "equal": {
+    "corrected": 283,
+    "matching alone right": 283,
+    "smallest D": 1.0
+   },
+   "noise 0.001": {
+    "corrected": 267,
+    "matching alone right": 283,
+    "smallest D": 1.6556798892629025
+   },
+   "noise 0.002": {
+    "corrected": 235,
+    "matching alone right": 283,
+    "smallest D": 0.961749547399009
+   },
+   "noise 0.003": {
+    "corrected": 228,
+    "matching alone right": 283,
+    "smallest D": 0.5555697360233083
+   },
+   "noise 0.006": {
+    "corrected": 166,
+    "matching alone right": 280,
+    "smallest D": -0.13931673732864525
+   }
+  },
+  {
+   "network": "fast",
+   "d": 9,
+   "T": 9,
+   "basis": "Z",
+   "sets": 207,
+   "faults": [
+    3,
+    4
+   ],
+   "equal": {
+    "corrected": 207,
+    "matching alone right": 207,
+    "smallest D": 1.0
+   },
+   "noise 0.001": {
+    "corrected": 197,
+    "matching alone right": 207,
+    "smallest D": 1.6370435491883057
+   },
+   "noise 0.002": {
+    "corrected": 162,
+    "matching alone right": 207,
+    "smallest D": 0.9431718544548389
+   },
+   "noise 0.003": {
+    "corrected": 160,
+    "matching alone right": 207,
+    "smallest D": 0.5370504506463583
+   },
+   "noise 0.006": {
+    "corrected": 147,
+    "matching alone right": 205,
+    "smallest D": -0.15765058097881735
+   }
+  },
+  {
+   "network": "fast",
+   "d": 11,
+   "T": 11,
+   "basis": "X",
+   "sets": 8,
+   "faults": [
+    4,
+    4
+   ],
+   "equal": {
+    "corrected": 8,
+    "matching alone right": 8,
+    "smallest D": 3.0
+   },
+   "noise 0.001": {
+    "corrected": 8,
+    "matching alone right": 8,
+    "smallest D": 15.568028931768701
+   },
+   "noise 0.002": {
+    "corrected": 8,
+    "matching alone right": 8,
+    "smallest D": 13.48739651199567
+   },
+   "noise 0.003": {
+    "corrected": 8,
+    "matching alone right": 8,
+    "smallest D": 12.269882231182862
+   },
+   "noise 0.006": {
+    "corrected": 8,
+    "matching alone right": 8,
+    "smallest D": 10.187528499585317
+   }
+  },
+  {
+   "network": "fast",
+   "d": 11,
+   "T": 11,
+   "basis": "Z",
+   "sets": 3,
+   "faults": [
+    4,
+    4
+   ],
+   "equal": {
+    "corrected": 3,
+    "matching alone right": 3,
+    "smallest D": 3.0
+   },
+   "noise 0.001": {
+    "corrected": 3,
+    "matching alone right": 3,
+    "smallest D": 16.768448116243285
+   },
+   "noise 0.002": {
+    "corrected": 3,
+    "matching alone right": 3,
+    "smallest D": 14.68753007827938
+   },
+   "noise 0.003": {
+    "corrected": 3,
+    "matching alone right": 3,
+    "smallest D": 13.469722342271687
+   },
+   "noise 0.006": {
+    "corrected": 3,
+    "matching alone right": 3,
+    "smallest D": 11.386430331341005
+   }
+  },
+  {
+   "network": "fast",
+   "d": 13,
+   "T": 13,
+   "basis": "X",
+   "sets": 74,
+   "faults": [
+    4,
+    4
+   ],
+   "equal": {
+    "corrected": 74,
+    "matching alone right": 74,
+    "smallest D": 5.0
+   },
+   "noise 0.001": {
+    "corrected": 74,
+    "matching alone right": 74,
+    "smallest D": 22.55799551995574
+   },
+   "noise 0.002": {
+    "corrected": 74,
+    "matching alone right": 74,
+    "smallest D": 19.089885326730823
+   },
+   "noise 0.003": {
+    "corrected": 74,
+    "matching alone right": 74,
+    "smallest D": 17.060270046471885
+   },
+   "noise 0.006": {
+    "corrected": 74,
+    "matching alone right": 74,
+    "smallest D": 13.588203476776766
+   }
+  },
+  {
+   "network": "fast",
+   "d": 13,
+   "T": 13,
+   "basis": "Z",
+   "sets": 110,
+   "faults": [
+    4,
+    4
+   ],
+   "equal": {
+    "corrected": 110,
+    "matching alone right": 110,
+    "smallest D": 5.0
+   },
+   "noise 0.001": {
+    "corrected": 110,
+    "matching alone right": 110,
+    "smallest D": 22.641525745135276
+   },
+   "noise 0.002": {
+    "corrected": 110,
+    "matching alone right": 110,
+    "smallest D": 19.173370534746844
+   },
+   "noise 0.003": {
+    "corrected": 110,
+    "matching alone right": 110,
+    "smallest D": 17.14372040825128
+   },
+   "noise 0.006": {
+    "corrected": 110,
+    "matching alone right": 110,
+    "smallest D": 13.671609660317635
+   }
+  },
+  {
+   "network": "fast",
+   "d": 17,
+   "T": 17,
+   "basis": "X",
+   "sets": 128,
+   "faults": [
+    6,
+    8
+   ],
+   "equal": {
+    "corrected": 128,
+    "matching alone right": 128,
+    "smallest D": 1.0
+   },
+   "noise 0.001": {
+    "corrected": 128,
+    "matching alone right": 128,
+    "smallest D": 4.239534682244155
+   },
+   "noise 0.002": {
+    "corrected": 128,
+    "matching alone right": 128,
+    "smallest D": 3.5458080514295176
+   },
+   "noise 0.003": {
+    "corrected": 128,
+    "matching alone right": 128,
+    "smallest D": 3.139822356051866
+   },
+   "noise 0.006": {
+    "corrected": 119,
+    "matching alone right": 128,
+    "smallest D": 2.445463508322465
+   }
+  },
+  {
+   "network": "fast",
+   "d": 17,
+   "T": 17,
+   "basis": "Z",
+   "sets": 128,
+   "faults": [
+    6,
+    8
+   ],
+   "equal": {
+    "corrected": 128,
+    "matching alone right": 128,
+    "smallest D": 1.0
+   },
+   "noise 0.001": {
+    "corrected": 128,
+    "matching alone right": 128,
+    "smallest D": 3.5834378559018916
+   },
+   "noise 0.002": {
+    "corrected": 123,
+    "matching alone right": 128,
+    "smallest D": 2.890047753778056
+   },
+   "noise 0.003": {
+    "corrected": 123,
+    "matching alone right": 128,
+    "smallest D": 2.48440641322685
+   },
+   "noise 0.006": {
+    "corrected": 123,
+    "matching alone right": 128,
+    "smallest D": 1.791132778111315
+   }
+  },
+  {
+   "network": "fast",
+   "d": 21,
+   "T": 21,
+   "basis": "X",
+   "sets": 31,
+   "faults": [
+    7,
+    8
+   ],
+   "equal": {
+    "corrected": 31,
+    "matching alone right": 31,
+    "smallest D": 5.0
+   },
+   "noise 0.001": {
+    "corrected": 31,
+    "matching alone right": 31,
+    "smallest D": 26.896523181293233
+   },
+   "noise 0.002": {
+    "corrected": 31,
+    "matching alone right": 31,
+    "smallest D": 23.428984972561814
+   },
+   "noise 0.003": {
+    "corrected": 31,
+    "matching alone right": 31,
+    "smallest D": 21.39994210631386
+   },
+   "noise 0.006": {
+    "corrected": 31,
+    "matching alone right": 31,
+    "smallest D": 17.929593490848173
+   }
+  },
+  {
+   "network": "fast",
+   "d": 21,
+   "T": 21,
+   "basis": "Z",
+   "sets": 35,
+   "faults": [
+    7,
+    8
+   ],
+   "equal": {
+    "corrected": 35,
+    "matching alone right": 35,
+    "smallest D": 5.0
+   },
+   "noise 0.001": {
+    "corrected": 35,
+    "matching alone right": 35,
+    "smallest D": 26.240426354951282
+   },
+   "noise 0.002": {
+    "corrected": 35,
+    "matching alone right": 35,
+    "smallest D": 22.773224674910352
+   },
+   "noise 0.003": {
+    "corrected": 35,
+    "matching alone right": 35,
+    "smallest D": 20.744526163488842
+   },
+   "noise 0.006": {
+    "corrected": 35,
+    "matching alone right": 35,
+    "smallest D": 17.275262760637066
+   }
+  }
+ ],
+ "total": {
+  "sets": 1591,
+  "equal": 1591,
+  "equal, matching alone": 1591,
+  "noise 0.001": 1565,
+  "noise 0.001, matching alone": 1591,
+  "noise 0.002": 1493,
+  "noise 0.002, matching alone": 1591,
+  "noise 0.003": 1484,
+  "noise 0.003, matching alone": 1591,
+  "noise 0.006": 1400,
+  "noise 0.006, matching alone": 1586
+ }
+}

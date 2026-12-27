@@ -1,0 +1,38 @@
+\begin{table}[tbp]
+\caption{\label{stab:failures}The limit, read off the failures of different decoders. Last column: sum of $\min(1,e^{-L})$ over the failures, Eq.~(\ref{M-eq:unavoidable}), as a number of errors in all runs, with its standard error. In simulated noise all decoders tell the same limit, good ones and bad ones. On the processor they do not, because the noise model from which $L$ is computed is not exactly that of the machine.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{llrr}
+runs & decoder & failures & limit told by them \\
+\colrule
+simulated, $d=5$, 0.3\,\%, 1\,000\,000 runs &  &  &  \\
+ & matching & 3318 & 1675(39) \\
+ & matching with correlations & 2431 & 1675(39) \\
+ & matching, last layer not seen & 86\,783 & 1649(196) \\
+ & matching, all weights the same & 6230 & 1672(49) \\
+ & always 0 & 153\,976 & 1677(246) \\
+ & the best possible decoder, counted & 1711 &  \\
+\colrule
+processor, $d=5$, 10 cycles, 400\,000 runs &  &  &  \\
+ & matching & 20\,793 & 10\,599(96) \\
+ & correlated matching, standard model & 14\,928 & 10\,418(97) \\
+ & sign of the joint gap & 14\,553 & 10\,978(100) \\
+ & correlated matching, model of the owners & 13\,774 & 11\,164(102) \\
+ & ensemble, standard model & 13\,356 & 10\,582(99) \\
+ & ensemble, model of the owners & 12\,511 & 11\,582(106) \\
+ & Libra, model of the owners & 12\,132 & 11\,551(106) \\
+ & the odds of all runs &  & 9569 \\
+ & the sign of $L$, counted & 11\,569 &  \\
+\colrule
+processor, $d=7$, 13 cycles, 100\,000 runs &  &  &  \\
+ & matching & 4131 & 1468(35) \\
+ & sign of the joint gap & 2423 & 1513(37) \\
+ & correlated matching, standard model & 2415 & 1428(36) \\
+ & correlated matching, model of the owners & 2274 & 1588(38) \\
+ & ensemble, standard model & 2026 & 1446(36) \\
+ & ensemble, model of the owners & 1916 & 1644(39) \\
+ & the odds of all runs &  & 1283 \\
+ & the sign of $L$, counted & 1623 &  \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}

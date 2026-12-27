@@ -1,0 +1,22 @@
+\begin{table}[tbp]
+\caption{\label{stab:places}What a decoder says and what its mistakes cost, larger processor of 2024, margin 3. Errors over those of the reference: for the corrections that the released network found for \emph{another} run, for those of the right run \emph{one cycle late}, and for those of the right run in time. Each: alone (completed by matching with weights of the noise), behind the check of its final answer, behind that of its running answer (step 1; $d=7$), and with the correction checked at every place.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{@{}rrrrrllllllllllll@{}}
+ & & & & & \multicolumn{4}{c}{another run} & \multicolumn{4}{c}{one cycle late} & \multicolumn{4}{c}{in time} \\
+$d$ & cycles & runs & reference & worst & alone & final & run. & places & alone & final & run. & places & alone & final & run. & places \\
+\colrule
+5 & 13 & 400\,000 & 17\,384 & 3.19 & 5.62 & 1.51 & -- & 1.082 & 2.27 & 1.23 & -- & 1.003 & 1.27 & 1.07 & -- & 0.996 \\
+5 & 30 & 160\,000 & 18\,730 & 2.96 & 3.60 & 1.52 & -- & 1.062 & 2.02 & 1.25 & -- & 1.002 & 1.18 & 1.05 & -- & 0.977 \\
+5 & 50 & 160\,000 & 24\,349 & 2.96 & 3.06 & 1.53 & -- & 1.071 & 2.02 & 1.32 & -- & 1.002 & 1.22 & 1.09 & -- & 0.997 \\
+5 & 110 & 28\,300 & 8149 & 2.58 & 1.72 & 1.32 & -- & 1.048 & 1.55 & 1.27 & -- & 1.003 & 1.15 & 1.08 & -- & 0.989 \\
+\colrule
+7 & 10 & 100\,000 & 1607 & 3.14 & 11.68 & 1.54 & 1.32 & 1.044 & 3.97 & 1.25 & 1.11 & 0.999 & 1.72 & 1.09 & 1.04 & 0.979 \\
+7 & 13 & 100\,000 & 2235 & 3.12 & 10.70 & 1.52 & 1.30 & 1.020 & 3.97 & 1.25 & 1.10 & 1.000 & 1.63 & 1.06 & 1.01 & 0.981 \\
+7 & 30 & 100\,000 & 6196 & 3.01 & 6.77 & 1.56 & 1.27 & 1.021 & 3.79 & 1.36 & 1.10 & 1.002 & 1.59 & 1.08 & 1.01 & 0.975 \\
+7 & 50 & 40\,000 & 3550 & 2.98 & 5.29 & 1.59 & 1.28 & 1.034 & 3.49 & 1.39 & 1.11 & 1.000 & 1.59 & 1.13 & 1.03 & 0.986 \\
+7 & 110 & 10\,000 & 1796 & 2.84 & 2.76 & 1.46 & 1.25 & 1.002 & 2.59 & 1.46 & 1.13 & 0.999 & 1.50 & 1.15 & 1.02 & 0.991 \\
+7 & 250 & 2450 & 772 & 2.49 & 1.58 & 1.31 & 1.23 & 1.036 & 1.57 & 1.25 & 1.02 & 1.004 & 1.29 & 1.14 & 1.02 & 0.982 \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}

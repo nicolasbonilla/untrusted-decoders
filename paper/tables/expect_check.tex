@@ -1,0 +1,27 @@
+\begin{table}[tbp]
+\caption{\label{stab:expect_check}Expected and found: the worst decoder, checks of places, the ensemble and the missing layer. Several values stand in the order of the first column; bold: outside of what was written; $\dagger$: outside on the favorable side.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lll}
+quantity & expected & found \\
+\colrule
+\multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{The worst decoder sampled}}} \\[1pt]
+\cell{0.52\textwidth}{smallest quotient of bound and sampled rate over all points and margins} & \cell{0.20\textwidth}{$>1$} & \cell{0.21\textwidth}{1.05} \\[1pt]
+\cell{0.52\textwidth}{an older form of the bound over the sampled rate, 0.1\,\%, $g=3$: $d=5$; 7; 9; 11} & \cell{0.20\textwidth}{2.0--3.5; 5.0--8.0; 10.0--18.0; 18.0--40.0} & \cell{0.21\textwidth}{2.1; 5.2; 11.2; 24.1} \\[1pt]
+\cell{0.52\textwidth}{worst decoder at $g=3$ over the reference (ties count half), every point} & \cell{0.20\textwidth}{4.5--7.0} & \cell{0.21\textwidth}{{\boldmath\textbf{3.3 to 6.4}}} \\[1pt]
+\cell{0.52\textwidth}{the same at 0.2\,\%, $d\ge9$, from the law} & \cell{0.20\textwidth}{3.9--5.5} & \cell{0.21\textwidth}{4.2 to 5.0} \\[1pt]
+\cell{0.52\textwidth}{difference between the bases at $d=9$, 0.1\,\%, in standard errors} & \cell{0.20\textwidth}{$\le2.0$} & \cell{0.21\textwidth}{1.5} \\[1pt]
+\colrule \multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{A check of places, processor of 2024, $g=3$, errors over those of the reference, every length}}} \\[1pt]
+\cell{0.52\textwidth}{corrections of the right run one cycle late, places, largest} & \cell{0.20\textwidth}{$\le1.10$} & \cell{0.21\textwidth}{1.004} \\[1pt]
+\cell{0.52\textwidth}{corrections of another run: places, largest; bit, smallest} & \cell{0.20\textwidth}{$\le1.25$; $\ge1.30$} & \cell{0.21\textwidth}{1.082; 1.31} \\[1pt]
+\cell{0.52\textwidth}{released network as a \emph{second opinion}, $g=1$: places over bit, $d=7$ from 30 cycles; $d=5$} & \cell{0.20\textwidth}{$<1$; $<1$} & \cell{0.21\textwidth}{{\boldmath\textbf{1.033}}; {\boldmath\textbf{1.010}}} \\[1pt]
+\colrule \multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{The ensemble of 65 matchings, 13 cycles}}} \\[1pt]
+\cell{0.52\textwidth}{errors over single matching: $d=7$; 5} & \cell{0.20\textwidth}{0.86--0.95; 0.91--0.97} & \cell{0.21\textwidth}{{\boldmath\textbf{0.8595}}$^\dagger$; 0.925} \\[1pt]
+\cell{0.52\textwidth}{errors over the published ensemble: $d=7$; 5} & \cell{0.20\textwidth}{0.98--1.08; 0.98--1.08} & \cell{0.21\textwidth}{1.003; 1.017} \\[1pt]
+\colrule \multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{The released network without the last layer of detectors, processor of 2024}}} \\[1pt]
+\cell{0.52\textwidth}{same outcome as published in every experiment, smallest share: $d=3$; 5; 7} & \cell{0.20\textwidth}{$\ge99.90$; $\ge99.90$; $\ge99.90$} & \cell{0.21\textwidth}{{\boldmath\textbf{99.88}}; 99.95; {\boldmath\textbf{99.86}}} \\[1pt]
+\cell{0.52\textwidth}{errors with the layer over without, same uniform weights: $d=5$; 7} & \cell{0.20\textwidth}{$\le0.60$; $\le0.20$} & \cell{0.21\textwidth}{0.50; {\boldmath\textbf{0.34}}} \\[1pt]
+\cell{0.52\textwidth}{the network with the layer over plain matching with the layer: $d=3$; 5; 7} & \cell{0.20\textwidth}{$<1.00$; $<1.00$; $<1.00$} & \cell{0.21\textwidth}{0.76; 0.81; 0.85} \\[1pt]
+\end{tabular}
+\end{ruledtabular}
+\end{table}

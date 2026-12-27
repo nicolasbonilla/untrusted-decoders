@@ -1,0 +1,23 @@
+\begin{table}[tbp]
+\caption{\label{stab:expect_recorded}Expected and found: the exact odds of recorded runs. Several values stand in the order of the first column; bold: outside of what was written; $\dagger$: outside on the favorable side.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lll}
+quantity & expected & found \\
+\colrule
+\multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{The published test: $d=5$, 10 cycles, the 200\,000 runs with odd numbers}}} \\[1pt]
+\cell{0.52\textwidth}{errors of the most likely answer: noise model learned with the runs; standard model} & \cell{0.20\textwidth}{5782--5812; 6104--6154} & \cell{0.21\textwidth}{5805; 6116} \\[1pt]
+\colrule \multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{Beyond it: $d=7$, 13 cycles, all 100\,000 runs; eight runs had been looked at}}} \\[1pt]
+\cell{0.52\textwidth}{errors of the most likely answer (matching with correlations, deposited: 2274)} & \cell{0.20\textwidth}{1650--1820} & \cell{0.21\textwidth}{{\boldmath\textbf{1623}}$^\dagger$} \\[1pt]
+\cell{0.52\textwidth}{no deposited decoder makes fewer errors in the same runs beyond three standard errors} & \cell{0.20\textwidth}{all} & \cell{0.21\textwidth}{4 of 4} \\[1pt]
+\cell{0.52\textwidth}{logarithm of the measured odds per unit of $L$, $|L|$ from 1 to 4: $d=5$; $d=7$} & \cell{0.20\textwidth}{0.75--0.97; 0.75--0.97} & \cell{0.21\textwidth}{0.87; 0.88} \\[1pt]
+\cell{0.52\textwidth}{$y/\sqrt x$ with $L$, $d=7$: $g=1$; 2; 3} & \cell{0.20\textwidth}{0.96--1.02; 0.96--1.02; 0.92--1.01} & \cell{0.21\textwidth}{{\boldmath\textbf{0.910}}; 0.981; 0.935} \\[1pt]
+\cell{0.52\textwidth}{errors of the worst decoder behind the check with $L$ at $g=1$ over those of matching with correlations alone, $d=7$} & \cell{0.20\textwidth}{$<1.00$} & \cell{0.21\textwidth}{{\boldmath\textbf{1.13}}} \\[1pt]
+\colrule \multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{The same runs again, with wider sums; written when the first result was known}}} \\[1pt]
+\cell{0.52\textwidth}{errors of the most likely answer} & \cell{0.20\textwidth}{1590--1650} & \cell{0.21\textwidth}{1634} \\[1pt]
+\colrule \multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{Longer runs: $d=7$, 30 cycles, all 100\,000 runs; none had been looked at}}} \\[1pt]
+\cell{0.52\textwidth}{errors of the most likely answer over those of Libra; over those of the ensemble of matchings} & \cell{0.20\textwidth}{0.90--0.96; 0.82--0.89} & \cell{0.21\textwidth}{0.94; 0.86} \\[1pt]
+\cell{0.52\textwidth}{any decoder behind the margins 9 and 1, and 9 and 3: errors of the worst one over those of matching} & \cell{0.20\textwidth}{0.86--0.98; 1.75--2.05} & \cell{0.21\textwidth}{0.92; 1.82} \\[1pt]
+\end{tabular}
+\end{ruledtabular}
+\end{table}

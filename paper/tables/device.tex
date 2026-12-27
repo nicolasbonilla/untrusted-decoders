@@ -1,0 +1,19 @@
+\begin{table}[tbp]
+\caption{\label{stab:device}Exact odds of recorded runs, larger processor of 2024, both bases and all places together. Noise model: that of the owners, fitted for correlated matching, or their standard one. Errors in the same runs of matching, of the deposited decoders (correlated matching, the ensemble of matchings and the most accurate one), of the sign of the joint gap, and of the sign of $L$. Slope: logit of the share of right signs per unit of $L$, for $|L|$ from 1 to 4; for exact odds it is one. Last: the square-root law for a check with $L$. Dash: the sums of these runs stopped as soon as it was sure that $|L|>2.5$. ``Again'': a second calculation.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{rrlrrrrrrrllll}
+ & & noise & & & \multicolumn{3}{c}{deposited} & & & & \multicolumn{3}{c}{$\sqrt{WB}/P$, $g=$} \\
+$d$ & cycles & model & runs & matching & correlated & ensemble & best & sign of $J$ & sign of $L$ & slope & 1 & 2 & 3 \\
+\colrule
+5 & 10 & own & 200\,000 (even) & 10\,288 & 6822 & 6214 & 6023 & 7227 & 5764 & 0.86(1) & 0.967(7) & 0.909(9) & 0.818(11) \\
+5 & 10 & own & 200\,000 (odd) & 10\,505 & 6952 & 6297 & 6109 & 7326 & 5805 & 0.87(1) & 0.971(6) & 0.908(12) & 0.824(13) \\
+5 & 10 & standard & 200\,000 (odd) & 10\,809 & 6952 & 6297 & 6109 & 7517 & 6116 & 0.72(1) & 0.980(6) & 0.937(8) & 0.876(11) \\
+\colrule
+7 & 10 & own & 100\,000 & 2986 & 1644 & 1372 & 1314 & 1654 & 1206 & -- & 0.979(14) & 0.962(19) & -- \\
+7 & 13 & own & 100\,000 & 4131 & 2274 & 1916 & -- & 2423 & 1623 & 0.88(2) & 0.968(9) & 0.927(18) & 0.845(20) \\
+7 & 13 & own & 100\,000 (again) & 4131 & 2274 & 1916 & -- & 2423 & 1634 & -- & 0.981(9) & 0.961(19) & -- \\
+7 & 30 & own & 100\,000 & 11\,327 & 6412 & 5572 & 5105 & 7048 & 4966 & -- & 0.996(6) & 0.995(8) & -- \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}

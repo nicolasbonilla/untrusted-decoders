@@ -1,0 +1,29 @@
+\begin{table}[tbp]
+\caption{\label{stab:expect_newest}Expected and found: how the errors fall with the distance, and two checks at larger distances. Several values stand in the order of the first column; bold: outside of what was written; $\dagger$: outside on the favorable side.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lll}
+quantity & expected & found \\
+\colrule
+\multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{How the errors of matching fall with the distance, Eq.~(\ref{eq:distance}); circuit B, exact draws, $d\ge7$}}} \\[1pt]
+\cell{0.52\textwidth}{$\chi^2$ per degree of freedom with the power 3/2 at 0.05; 0.1\,\%} & \cell{0.20\textwidth}{$\le2.00$; $\le2.00$} & \cell{0.21\textwidth}{0.84; 0.47} \\[1pt]
+\cell{0.52\textwidth}{the powers 1 and 2 are worse; power left free, mean of both noise levels} & \cell{0.20\textwidth}{yes; 1.20--1.90} & \cell{0.21\textwidth}{31, 7, 11; 1.68} \\[1pt]
+\cell{0.52\textwidth}{$P$ told from distances up to 17 against the draws at $d=21$, 25 and 31: largest difference in standard errors} & \cell{0.20\textwidth}{$\le2.5$} & \cell{0.21\textwidth}{2.1} \\[1pt]
+\cell{0.52\textwidth}{the law from $d=7$ to 13 against all larger distances: largest difference in \%} & \cell{0.20\textwidth}{$\le10.0$} & \cell{0.21\textwidth}{7.1} \\[1pt]
+\colrule \multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{Three simpler memories; $n$: directions in which a line of faults can be moved; power $n-\frac12$}}} \\[1pt]
+\cell{0.52\textwidth}{$\chi^2$ per degree of freedom, repetition code with $d$ rounds ($n=1$); rotated code, perfect measurements ($n=1$); rotated code with $d$ rounds ($n=2$)} & \cell{0.20\textwidth}{$\le2.00$; $\le2.00$; $\le2.00$} & \cell{0.21\textwidth}{1.11; {\boldmath\textbf{2.01}}; 0.23} \\[1pt]
+\cell{0.52\textwidth}{$\chi^2$ with a power larger or smaller by one half, less that of $n-\frac12$, the smaller of the two} & \cell{0.20\textwidth}{$\ge9$; $\ge9$; $\ge9$} & \cell{0.21\textwidth}{12; {\boldmath\textbf{$-13$}}; {\boldmath\textbf{1}}} \\[1pt]
+\cell{0.52\textwidth}{power left free, $n=1$: standard errors above $-1$} & \cell{0.20\textwidth}{$\ge5$; $\ge5$} & \cell{0.21\textwidth}{13; 22} \\[1pt]
+\colrule \multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{Behind both checks, $|D|\le9$ and $|J|\le3$, at larger distances: errors over those of matching}}} \\[1pt]
+\cell{0.52\textwidth}{worst decoder, circuit A, 0.1\,\%: $d=15$; 17; 21; 25} & \cell{0.20\textwidth}{0.13--0.175; 0.08--0.11; 0.034--0.052; 0.019--0.032} & \cell{0.21\textwidth}{0.153; 0.095; 0.044; 0.021} \\[1pt]
+\cell{0.52\textwidth}{the same at 0.05\,\%: $d=17$; 21; 25} & \cell{0.20\textwidth}{0.058--0.084; 0.025--0.038; 0.016--0.025} & \cell{0.21\textwidth}{0.071; 0.032; 0.020} \\[1pt]
+\cell{0.52\textwidth}{circuit B, 0.1\,\%: $d=15$; 17; 21} & \cell{0.20\textwidth}{0.155--0.22; 0.09--0.14; 0.035--0.065} & \cell{0.21\textwidth}{0.187; 0.112; 0.052} \\[1pt]
+\cell{0.52\textwidth}{all-knowing decoder, circuit A, all distances from 15 on} & \cell{0.20\textwidth}{0.012--0.022} & \cell{0.21\textwidth}{0.014 to 0.018} \\[1pt]
+\cell{0.52\textwidth}{$d=21$, 0.1\,\%, A: correlated matching over the all-knowing decoder; matching over the worst one} & \cell{0.20\textwidth}{$\le1.30$; $\ge20.0$} & \cell{0.21\textwidth}{{\boldmath\textbf{1.33}}; 22.7} \\[1pt]
+\cell{0.52\textwidth}{there: Fast; Accurate; both fall with the distance from $d=13$ on} & \cell{0.20\textwidth}{$<0.045$; $<0.045$; yes} & \cell{0.21\textwidth}{0.020; 0.034; yes} \\[1pt]
+\colrule \multicolumn{3}{l}{\cell{0.96\textwidth}{\emph{The two prices add up, Eq.~(\ref{M-eq:add}): measured errors over this sum at points that came later, circuit B at 0.05\,\%, $d=5$ to 15, and at 0.2\,\%, $d=15$}}} \\[1pt]
+\cell{0.52\textwidth}{margins 9 and 3: worst decoder; all-knowing decoder; sign of $J$} & \cell{0.20\textwidth}{0.88--1.08; 0.80--1.25; 0.90--1.22} & \cell{0.21\textwidth}{0.92 to 0.96; 0.99 to 1.18; 0.97 to 1.01} \\[1pt]
+\cell{0.52\textwidth}{worst decoder, $d\ge9$, margins $G=6$, 8, 9 and $g=1$ to 4} & \cell{0.20\textwidth}{0.75--1.20} & \cell{0.21\textwidth}{{\boldmath\textbf{0.7496 to 0.9979}}} \\[1pt]
+\end{tabular}
+\end{ruledtabular}
+\end{table}
