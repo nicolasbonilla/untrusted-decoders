@@ -1,0 +1,23 @@
+{
+  "title": "Guaranteed logical error rates for untrusted decoders in quantum error correction (programs, proofs and data)",
+  "upload_type": "software",
+  "description": "<p>Repository of the programs, critical runs, machine-checked proofs and results of N. Bonilla Vargas, <em>Guaranteed logical error rates for untrusted decoders in quantum error correction</em>.</p><p>Version 0.1.0 holds no data: it was made to obtain the DOI that the deposit and the paper cite. The deposit is version 1.0.0.</p>",
+  "creators": [
+    {
+      "name": "Bonilla Vargas, Nicolás",
+      "affiliation": "Universidad Nacional de Colombia",
+      "orcid": "0009-0006-6155-4391"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "quantum error correction",
+    "logical error rate",
+    "surface code",
+    "neural decoder",
+    "untrusted decoder",
+    "reproducible research"
+  ],
+  "version": "0.1.0"
+}
