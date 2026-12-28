@@ -7,6 +7,7 @@ Universidad Nacional de Colombia, Bogotá, Colombia · SRH University, Munich, G
 
 [![Paper](https://img.shields.io/badge/paper-PDF-b31b1b.svg)](paper/main.pdf)
 [![Supplemental Material](https://img.shields.io/badge/supplement-PDF-b31b1b.svg)](paper/supplement.pdf)
+[![Extended version](https://img.shields.io/badge/extended_version-PDF-b31b1b.svg)](paper/extended/main.pdf)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25693095.svg)](https://doi.org/10.5281/zenodo.25693095)
 [![Lean 4](https://img.shields.io/badge/proofs-Lean%204-5e4fa2.svg)](lean/README.md)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-green.svg)](LICENSE)
@@ -23,11 +24,12 @@ about which nothing is known cannot exclude an error rate of about 1/*N*, whatev
 A check of **one more edge in the decoding graph** changes this. It lets the decoder decide where the best explanations for the two answers are nearly equally good, and takes the better one elsewhere. Behind it a decoder can do
 harm only in a few **critical runs**, and for a given noise model those can be listed, bounded, and drawn one by one. Ten thousand of them test any decoder within a few per cent, whether it errs once in 10³ runs or once in 10¹⁶.
 
-- **With a second check inside the first, distrust costs nothing against matching alone**: in simulated noise of 0.05 and 0.1 % that the checks know, in two circuits, even the worst decoder behind the two errs less often than matching at every distance from 9 on that we drew, by a factor that grows with the distance: 3 to 4 at distance 13 and 19 to 23 at 21 (0.1 %, two circuits), 47 to 50 at 25 (0.1 and 0.05 %, one circuit). This is a theorem for codes that are long in one direction, if the second check knows the noise well enough and the first margin is wide enough, and for large square codes if the noise is low enough.
-- **How far may a decoder be heard that nobody knows? Up to odds of about *r*²**, if the inner judge errs *r* times less often than matching: there the worst decoder breaks even with matching. It erred at most 2 % more often in all 44 simulated cases up to distance 25, and 4 to 11 % less often than matching with fixed weights in recorded runs of a superconducting processor at distances 5 and 7. At the noise of present machines, 0.3 to 0.5 %, the rule had been written down before the runs: there the worst decoder made 0.77 to 0.99 times the errors of matching at all 28 points from distance 7 to 13.
-- **The yardstick can be harder than matching.** With the odds from all explanations as the inner judge even the worst decoder errs less often than *correlated* matching, in all 33 simulated cases up to distance 15, by counting on the test on which the best published decoders are compared (1809 errors in 5.60 million runs at distance 11, where correlated matching makes about 2181) and, by 1 to 6 %, in five sets of recorded runs at distances 5 and 7. Those odds take seconds for a run, but they are needed only where both gaps are in doubt: at 0.1 % noise in one experiment of 11 000 at distance 7 and of 27 million at distance 13.
+- **A guarantee for every decoder, even a malicious one.** The sum over the list bounds the error rate behind the check: at 0.1 % simulated circuit noise it is below 10⁻¹² per round from distance 27 on for a surface-code memory and from 43 on for long circuits of CNOT gates.
+- **A test at any error rate.** Every critical run is drawn with its exact probability. The runs are in this repository, and a program draws new ones: [test your decoder](#test-your-decoder-in-a-minute).
+- **A law for the price of distrust.** With the margin 3 a liar makes in large codes about 4 times the errors of matching, whatever the distance, and a decoder that is told the right answer about 4 times fewer. We prove the law for codes that are long in one direction, and in recorded runs of four processors the odds of the doubtful runs follow it.
+- **A second check that turns the price into a gain.** In simulated noise of 0.05 and 0.1 % that the checks know even the worst decoder behind [both](#two-checks-trust-nobody-and-still-beat-matching) errs less often than matching at every distance from 9 to 25 that we drew, and the gain grows with the distance. With a slower second check it beats even *correlated* matching, a harder standard, also in recorded runs of a processor.
 
-All of this is as good as the noise model.
+The guarantee and the test are as good as the noise model. The law and the rule for two checks can be tried on a machine by counting.
 
 <p align="center"><img src="docs/img/fig_critical.png" width="920" alt="A decoder that may be anything is followed by a check; the probability of critical runs for distances up to 31; questions that a test needs with and without the check"></p>
 
@@ -127,7 +129,7 @@ carries a bound for every decoder; it is the closed bound of [`untrusted/guarant
 | *the sign of the joint gap, without any check* | 0.50 | 0.17 | 0.057 | 0.019 | 0.008 | 0.002 |
 | *a decoder that is told the right answer* | 0.13 | 0.041 | 0.022 | 0.016 | 0.014 | 0.014 |
 
-Up to distance 15 the worst decoder still costs a factor of four to five (about nine at 25), but now against the joint gap, a better judge than matching. The two prices simply add up: with *P* the error rate of matching and *P*<sub>J</sub> that of the sign of the joint gap, the worst decoder behind margins *G* and *g* makes about *e*<sup>*g*/2</sup> *P*<sub>J</sub> + *e*<sup>−*G*/2</sup> *P* errors, within 10 % at all 44 points that we drew (*G* = 9, *g* = 3), and nothing in this is fitted. Behind the two checks no real decoder reaches the last line: the best possible one, which sees only the events, makes 0.035 at distance 13. At distance 25 the checks themselves make most of the errors that are left, and it hardly matters any more who decides. In small codes, below
+Even the worst decoder makes fewer errors than matching from distance 9 on, by a factor that grows with the distance: 3 to 4 at distance 13 and 19 to 23 at 21 (0.1 %, two circuits), 47 to 50 at 25 (0.1 and 0.05 %, one circuit). Up to distance 15 it still costs a factor of four to five (about nine at 25), but now against the joint gap, a better judge than matching. The two prices simply add up: with *P* the error rate of matching and *P*<sub>J</sub> that of the sign of the joint gap, the worst decoder behind margins *G* and *g* makes about *e*<sup>*g*/2</sup> *P*<sub>J</sub> + *e*<sup>−*G*/2</sup> *P* errors, within 10 % at all 44 points that we drew (*G* = 9, *g* = 3), and nothing in this is fitted. Behind the two checks no real decoder reaches the last line: the best possible one, which sees only the events, makes 0.035 at distance 13. At distance 25 the checks themselves make most of the errors that are left, and it hardly matters any more who decides. In small codes, below
 distance 9, matching alone is safer than a bad decoder behind the margins 9 and 3. On recorded runs of a superconducting processor at distance 7 the worst decoder makes 0.88 to 0.92 of the errors of matching behind the margins 9 and 1, and about twice as many behind 9 and 3. In qubits: for one error in 10¹² rounds at 0.05 % noise, a code with the *worst* decoder behind one check needs 13 % more qubits than a code with matching, and with the worst decoder behind both checks 16 % fewer.
 
 ```python
@@ -137,7 +139,7 @@ two = TwoChecks(circuit.detector_error_model(decompose_errors=True), outer=9.0, 
 safe = two(shots, answers)            # answers of ANY decoder
 ```
 
-**Which inner margin?** If the inner judge errs *r* times less often than matching, set it to 2 ln *r*, which lets any decoder speak up to odds of *r*². The worst one then errs about as often as matching (Eq. (13) of the paper): this is the point of break-even, so stay below it. No decoder is needed to find this margin, only runs with known answers:
+**Which inner margin?** If the inner judge errs *r* times less often than matching, set it to 2 ln *r*, which lets any decoder speak up to odds of *r*². The worst one then errs about as often as matching (Eq. (13) of the paper): this is the point of break-even, so stay below it. It erred at most 2 % more often in all 44 simulated cases up to distance 25, and 4 to 11 % less often than matching with fixed weights in recorded runs of a superconducting processor at distances 5 and 7. At the noise of present machines, 0.3 to 0.5 %, the rule had been written down before the runs: there the worst decoder made 0.77 to 0.99 times the errors of matching at all 28 points from distance 7 to 13. No decoder is needed to find this margin, only runs with known answers:
 
 ```python
 margin, worst = two.heard_up_to(two.gaps(shots), truth)      # worst: errors of the worst decoder over those of matching
@@ -155,6 +157,8 @@ k = np.abs(J) <= 4
 J[k] = BestPossible(circuit).odds(shots[k])
 margin, worst = two.heard_up_to((D, J), truth, yardstick=errors_of_correlated_matching)
 ```
+
+Judged in this way even the worst decoder errs less often than correlated matching, in all 33 simulated cases up to distance 15, by counting on the test on which the best published decoders are compared (1809 errors in 5.60 million runs at distance 11, where correlated matching makes about 2181) and, by 1 to 6 %, in five sets of recorded runs at distances 5 and 7. The odds take seconds for a run, but they are needed only where both gaps are in doubt: at 0.1 % noise in one experiment of 11 000 at distance 7 and of 27 million at distance 13.
 
 <p align="center"><img src="docs/img/fig_trust.png" width="480" alt="Errors of the worst decoder over those of matching against the lead r of the inner judge, if it is heard up to odds of r, r squared and r cubed: below one, one, and above one; 44 simulated cases and recorded runs of a processor"></p>
 
@@ -180,14 +184,16 @@ correlated matching, behind both                     0.958       0.584
 matching: wrong outcomes counted                      2314        1058
 ```
 
-The bound for every decoder holds here too, for all outcomes and final bits of a whole row of patches at once, however often neighbours are joined (three rounds or more each time), up to 0.25 % noise: Theorem S5, `joint_bound` in
+The bound for every decoder holds here too, for all outcomes and final bits of a whole row of patches at once, however often neighbours are joined (three rounds or more each time), up to 0.25 % noise: Theorem S2 of the Supplemental Material, `joint_bound` in
 [`untrusted/guarantee.py`](untrusted/guarantee.py). **It also holds for whole circuits of CNOT gates**, run by joining patches on a grid in both bases. With margin 3, joinings of d rounds and computations of 10 d rounds or more the probability that any parity of the outcomes
-that is fixed without noise comes out wrong stays below 10⁻¹² for every patch and round from distance 43 on at 0.1 % noise and from 29 on at 0.05 %, whatever decoders are used: Theorem S6, `grid_bound`.
+that is fixed without noise comes out wrong stays below 10⁻¹² for every patch and round from distance 43 on at 0.1 % noise and from 29 on at 0.05 %, whatever decoders are used: Theorem 8, `grid_bound`.
 
 For a joint measurement the price is that of a memory: on critical runs at 0.1 % noise the worst decoder behind one check (margin 3) makes 3.1, 3.5, 3.7 and 3.8 times the errors of matching at distances 5, 7, 9
 and 11. Behind both checks (margins 9 and 3) it makes 0.73 and 0.45 times as many at 9 and 11 (`processors/joint_read.json`).
 
 ## How far is a decoder from the best possible one?
+
+*This part belongs to the [extended version](paper/extended/main.pdf) of the paper.*
 
 For a critical run the exact odds of the two answers can be computed from *all* explanations of its events. So the error rate of the best decoder that is possible can be measured where errors are far too rare to count, and
 every other decoder can be compared with it.
@@ -215,7 +221,7 @@ That is all there is to gain with this circuit and this noise, for networks too.
 | Libra | 1.01(1) | 1.03(1) | 1.04(2) |  | 1.13(4) |
 | AlphaQubit 2 | 1.00(1) | 1.02(1) | 1.03(2) | 1.04(3) | 1.14(4) |
 
-The brackets hold the statistical error. As far as four tests can tell (Supplemental Material, Sec. S5), the calculation behind the limit loses no more than a few per cent; at distance 11 the outcomes of 5.9 million runs fit best with a limit that is 3 % higher and allow a limit that is 5 % higher at most; then the two losses would be 1.08 and 1.07. At distance 9 only AlphaQubit 2 has a published value.
+The brackets hold the statistical error. As far as four tests can tell (Supplemental Material of the extended version, Sec. S5), the calculation behind the limit loses no more than a few per cent; at distance 11 the outcomes of 5.9 million runs fit best with a limit that is 3 % higher and allow a limit that is 5 % higher at most; then the two losses would be 1.08 and 1.07. At distance 9 only AlphaQubit 2 has a published value.
 
 Within the errors, what matching loses is an exponential of the distance (odd distances from 5 to 15), and the lines of all noise rates and both circuits begin near the same place:
 
@@ -255,29 +261,31 @@ correlated matching          488    2.440e-03            1.44 +- 0.04          1
 
 ## What the paper says
 
+The [paper](paper/main.pdf) keeps to the guarantee, the test, the price and the two checks. Its [extended version](paper/extended/main.pdf), with a [Supplemental Material](paper/extended/supplement.pdf) of its own, holds what the paper leaves out: how far matching, its relatives and the most accurate published decoders are from the best possible one, the proofs of the law for concatenated codes and for square codes at vanishing noise, and long runs that are checked round by round. Theorems 1 to 8 have the same numbers in both.
+
 **1. A black box cannot be tested with few questions.** *N* questions, chosen in any way, cannot exclude an error rate of about 1/*N* (Theorem 1). Importance sampling, splitting and the search for bad cases assume something about the decoder.
 
-**2. The check has a price, and the price follows a law.** The margin *g* is the largest gap at which the decoder may decide, that is, the largest difference in weight (the logarithm of the odds) between the best explanations of the two answers; Γ = *e*<sup>*g*</sup> are the odds there (*g* = 3: Γ = 20, √Γ = 4.5).
-If the check knows the exact odds, the errors that the worst decoder can add are at most Γ times those that a decoder that is told the right answer can remove, and no other check makes a better bargain (Theorem 2). In large codes a liar raises the errors of matching by the same factor by which an all-knowing decoder lowers them, *whatever the check believes about the noise*; if it knows the odds, the factor is √Γ. We prove
-this for codes that are long in one direction, with circuit noise and faulty checks (Theorem 3), for concatenated codes, and for square surface codes at vanishing noise. For square codes at fixed noise it is not
-proven: there it is a computation in simulated noise of 0.05 to 0.25 %, down to 1.5 failures in 10¹⁸ runs, and a measurement on processors.
-
-**3. Critical runs can be listed.** The sum over the list bounds the error of *every* decoder behind the check, also of a malicious one, for any code (Theorem 4). For the rotated surface code with circuit noise up to 0.25 % it falls exponentially with
-the distance (Theorem 5). In circuit A, at 0.1 % noise and from distance 27 on, no decoder behind the check with the margin 3 errs with probability above 10⁻¹² per round.
+**2. Critical runs can be listed.** The sum over the list bounds the error of *every* decoder behind the check, also of a malicious one, for any code (Theorem 2). For the rotated surface code with circuit noise up to 0.25 % it falls exponentially with
+the distance (Theorem 3). In circuit A, at 0.1 % noise and from distance 27 on, no decoder behind the check with the margin 3 errs with probability above 10⁻¹² per round.
 
 <p align="center"><img src="docs/img/fig_tests.png" width="920" alt="Left: bound on the error per round for every decoder, against the distance; right: correlated matching and two released networks on critical runs, with and without the check"></p>
 
-**4. Critical runs can be drawn, exactly.** Each one comes with the probability that it has among all critical runs (Theorem 6). There is no fit, no extrapolation, and no assumption about the decoder. Matching at distance 25 and 0.05 % noise errs in 1.482(7) of 10¹⁷ runs in circuit A, and in 1.491(9) of 10¹⁸ in circuit B.
+**3. Critical runs can be drawn, exactly.** Each one comes with the probability that it has among all critical runs (Theorem 4). There is no fit, no extrapolation, and no assumption about the decoder. Matching at distance 25 and 0.05 % noise errs in 1.482(7) of 10¹⁷ runs in circuit A, and in 1.491(9) of 10¹⁸ in circuit B.
 The rule of thumb behind cost estimates of quantum computers, 0.1 (100 *p*)<sup>(*d*+1)/2</sup> per round, holds within a factor of 1.7 in one circuit, at 22 points with 0.05 and 0.1 % noise and over 14 orders of magnitude; in the standard circuit it is too high, at 0.1 % noise by a factor that grows from 1.8 at distance 5 to 4.3 at distance 21.
 
+**4. The check has a price, and the price follows a law.** The margin *g* is the largest gap at which the decoder may decide, that is, the largest difference in weight (the logarithm of the odds) between the best explanations of the two answers; Γ = *e*<sup>*g*</sup> are the odds there (*g* = 3: Γ = 20, √Γ = 4.5).
+If the check knows the exact odds, the errors that the worst decoder can add are at most Γ times those that a decoder that is told the right answer can remove, and no other check makes a better bargain (Theorem 5). In large codes a liar raises the errors of matching by the same factor by which an all-knowing decoder lowers them, *whatever the check believes about the noise*; if it knows the odds, the factor is √Γ. We prove
+this for codes that are long in one direction, with circuit noise and faulty checks (Theorem 6), and in the extended version for concatenated codes and for square surface codes at vanishing noise. For square codes at fixed noise it is not
+proven: there it is a computation in simulated noise of 0.05 to 0.25 %, down to 1.5 failures in 10¹⁸ runs, and a measurement on processors.
+
 **5. Two checks hold every decoder below matching.** If the inner check knows the exact odds of the events that it reads, the worst decoder errs at most as often as the outer check insists on a wrong answer, plus 1 + *e*<sup>*g*</sup> times the error rate of the best decoder that sees these events (Theorem 7). This holds for every code, every noise and every outer check. In codes that are long in one direction only the first
-term is left: the worst decoder errs as often as an all-knowing one, and, with a wide outer margin, less often than matching. For this the inner check need not know the noise exactly. In large square codes the same holds at low noise: at vanishing noise the inner check need not even know the relative rates of the faults, and if matching counts faults and the inner check knows the exact odds, or counts faults as well, one very small noise is low enough for all distances. For square codes at the noise of real machines, and for the joint gap, which needs no odds, it is a computation in simulated noise.
+term is left: the worst decoder errs as often as an all-knowing one, and, with a wide outer margin, less often than matching. For this the inner check need not know the noise exactly. In large square codes the same holds at low noise (extended version): at vanishing noise the inner check need not even know the relative rates of the faults, and if matching counts faults and the inner check knows the exact odds, or counts faults as well, one very small noise is low enough for all distances. For square codes at the noise of real machines, and for the joint gap, which needs no odds, it is a computation in simulated noise.
 
 **6. The law can be tested on machines by counting.** Let *x* be the odds, right against wrong, of the reference at the edge of the margin, and *y* its odds among all open runs. The law says *y* = √*x*. There is
 nothing to fit, and no noise model is needed. On average it holds within about 3 % on three superconducting processors, at distances from 5 on and margins up to 3, for surface codes and a color code, in 1 to 70 cycles, also on data that had not been opened when the limits were
 written down. On a fourth processor the noise changes from run to run, and the law misses by 13 % at margin 3; among runs that are alike the formula for finite codes holds again.
 
-<p align="center"><img src="docs/img/fig_test.png" width="920" alt="Odds of the reference in all open runs against its odds at the edge of the margin, for four processors, on the line of the square root; the same law among runs that are alike, one curve for all machines; the slope against the length; predictions for long runs"></p>
+<p align="center"><img src="docs/img/fig_processors_short.png" width="920" alt="Left: error per cycle of a network with a silent mistake, alone and behind the check, against the distance; middle: odds of the reference in all open runs against its odds at the edge of the margin, for four processors, on the line of the square root; right: errors in long runs, predicted from short ones"></p>
 
 **7. On today's processors, at distances up to 7, good decoders lose almost nothing behind one check, and bad ones are held.** (In large codes a good decoder pays for a single check: at distance 21 and 0.1 % noise correlated matching makes about 0.007 of the errors of matching alone and 0.23 behind it. This is what the second check is for.) [Published networks](https://arxiv.org/abs/2610.03869) that were trained on data of a superconducting processor make about as many errors at distance 7 as the reference (matching with weights that use both kinds of events) when they are alone. Behind the check
 they make 12 % fewer. In doubtful runs they judge better than matching. What they lose, they lose where the odds are clear, and that the check takes back. A check can also harm: in two color-code experiments with a disturbance that the noise model lacks, a network that had learned it errs in 14 and 12 % of the runs alone and in 46 and 44 % behind the check.
@@ -313,7 +321,7 @@ python tests/test_all.py                       # the statements of the paper on 
 ```
 
 **Long runs.** In a long run there is a doubt somewhere almost always, and a check of the final answer then lets every common mistake pass. `RunningCheck` asks the decoder after every round which answer it would give
-if the run ended there, one more *row* in the graph and still one matching. The worst decoder errs in exactly the same runs as before (Proposition S3, machine-checked), everybody else is held better: after 200 rounds at distance 7 a decoder with a
+if the run ended there, one more *row* in the graph and still one matching. The worst decoder errs in exactly the same runs as before (Proposition S3 of the extended version, machine-checked), everybody else is held better: after 200 rounds at distance 7 a decoder with a
 faulty memory makes 1.8 times the errors of matching alone, 1.4 times with its final answer checked and 1.1 times with its running answer checked (`examples/07_running_answer.py`).
 
 ## Check the proofs
@@ -322,7 +330,7 @@ faulty memory makes 1.8 times the errors of matching alone, 1.4 times with its f
   inequalities. `python certificates/check_all.py certificates/half` does the same for the four with weights in halves, `python certificates/verify_joint.py` for the 10 of the joint measurements (3.5 million),
   and `python certificates/verify_grid.py` for the 16 of the circuits of CNOT gates (26.8 million, some minutes).
 * **Machine-checked proofs.** [`lean/`](lean/README.md) holds the theorems about every decoder in Lean 4, 230 theorems and lemmas without a gap, and a table that says which statement of the paper is which.
-* **What is not machine-checked** is listed there too: the limits (Theorems 3, 7(ii) and (iii), S2 and S3), and the step from the kinds of surroundings to codes of every size. These proofs are in the Supplemental Material.
+* **What is not machine-checked** is listed there too: the limits (Theorems 6 and 7(ii); in the extended version also 7(iii), S2 and S3), and the step from the kinds of surroundings to codes of every size. These proofs are in the Supplemental Material of the two texts.
 
 ## Reproduce the numbers of the paper
 

@@ -8,13 +8,13 @@ How far is ANOTHER decoder from this limit?  Its own failures tell, and nothing 
 
     left, error = decoder.left(events, truth)     the runs in which the other decoder was WRONG, and their right answers
 
-The best possible decoder makes `left` times as many errors as the other one, whatever that is: the mean of min(1, e^-L), L the odds for the right answer (paper, Sec. VII).  A thousand failures give it within 0.02.
+The best possible decoder makes `left` times as many errors as the other one, whatever that is: the mean of min(1, e^-L), L the odds for the right answer (extended version of the paper, Sec. VII).  A thousand failures give it within 0.02.
 
 The runs in which another decoder is UNDECIDED tell the same, and nobody has to know who was right in them:
 
     loss, error = decoder.loss_from_ties(events, gap)     runs in which the gap of the other decoder, the logarithm of its odds, is near zero
 
-It makes `loss` times as many errors as the best possible one: 1 / mean of cosh(gap / 2) / cosh(L / 2) (paper, Sec. VII, "Ties tell the loss").  This holds if its gap is the exact one plus a noise that does
+It makes `loss` times as many errors as the best possible one: 1 / mean of cosh(gap / 2) / cosh(L / 2) (extended version, Sec. VII, "A goal for networks").  This holds if its gap is the exact one plus a noise that does
 not depend on it; in simulated circuit noise from 0.05 to 0.3 % and on a processor it was right within a few per cent for losses up to 10, and too low by up to a fifth for larger ones.
 
 No decoder can err less often than the sign of L.  The exact odds cost milliseconds to seconds for one run, and in nearly all runs nobody needs them.  So three questions are asked in turn:

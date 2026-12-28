@@ -3,7 +3,7 @@
 """
 place_curve.py -- what one more qubit is worth, for places of d cycles, from the histograms in doubts.jsonl.gz.
 
-A run of c cycles is a row of n = c / d places (Theorem S6).  With K = Pr(|D| > g) and S = E[sign D; |D| > g] of the runs, a place has k = K^(1/n) and s = S^(1/n), and its three errors are
+A run of c cycles is a row of n = c / d places (Theorem S7).  With K = Pr(|D| > g) and S = E[sign D; |D| > g] of the runs, a place has k = K^(1/n) and s = S^(1/n), and its three errors are
     W = 1 - (k + s) / 2,   P = (1 - s(0)) / 2,   B = (k - s) / 2 .
 With one more qubit of the error rate p it errs with P+(p) = min over g of (1 - p) B(g) + p W(g).  The law makes this 2 sqrt(p (1 - p)) P, and a normal law of the doubts gives Eq. (probit),
 which knows P alone.  Several experiments: mean over the places.  Nothing is fitted.  Standard errors: 100 Poisson draws of all counts.

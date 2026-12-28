@@ -50,7 +50,7 @@ def test_lightest_explanations():
 
 
 def test_exchange_and_overlap():
-    """Theorem 2 and the overlap bound with exact odds"""
+    """Theorem 5 and the overlap bound with exact odds"""
     prob, _ = tables(Graph(memory(3, 2, 0.02).detector_error_model(decompose_errors=True)), np.ones(10 ** 4))
     low, high = prob.min(axis=0), prob.max(axis=0)
     P, Z = low.sum(), 2 * np.sqrt(low * high).sum()
@@ -245,7 +245,7 @@ def paths(graph):
 
 
 def test_bound_for_every_decoder():
-    """Theorem 4 and its corollary against the exact error of the worst decoder"""
+    """Theorem 2 and its corollary against the exact error of the worst decoder"""
     graph = Graph(memory(3, 1, 0.004).detector_error_model(decompose_errors=True))
     prob, least = tables(graph, graph.w)
     L = list(paths(graph))
@@ -264,7 +264,7 @@ def test_bound_for_every_decoder():
 
 
 def test_threshold():
-    """Theorem 5: one certificate with whole numbers, and the worst decoder sampled behind the check of the theorem"""
+    """Theorem 3: one certificate with whole numbers, and the worst decoder sampled behind the check of the theorem"""
     folder = os.path.join(ROOT, "certificates")
     r = subprocess.run([sys.executable, "-I", "-B", os.path.join(folder, "verify.py"), os.path.join(folder, "table_stim_X_0.0020.json")], capture_output=True, text=True)
     assert r.returncode == 0 and "inequalities hold" in r.stdout, r.stderr
@@ -279,7 +279,7 @@ def test_threshold():
 
 
 def test_grid_certificates():
-    """Theorem S6: one of the certificates with whole numbers, the formula, and the circuit of a CNOT gate made of joint measurements"""
+    """Theorem 8: one of the certificates with whole numbers, the formula, and the circuit of a CNOT gate made of joint measurements"""
     folder = os.path.join(ROOT, "certificates")
     code = "import sys; sys.path.insert(0, sys.argv[1]); import verify_grid as V; V.check(sys.argv[2])"
     r = subprocess.run([sys.executable, "-I", "-B", "-c", code, folder, os.path.join(folder, "grid", "grid_0_across_0.0005.json")], capture_output=True, text=True)
@@ -292,7 +292,7 @@ def test_grid_certificates():
 
 
 def test_joint_certificates():
-    """Theorem S5: the certificates for one noise with whole numbers, and the bound against the sums over the list of given circuits"""
+    """Joint measurements (Theorem S5 of the extended version, S2 of the paper): the certificates for one noise with whole numbers, and the bound against the sums over the list of given circuits"""
     folder = os.path.join(ROOT, "certificates")
     r = subprocess.run([sys.executable, "-I", "-B", os.path.join(folder, "verify_joint.py"), os.path.join(folder, "joint"), "0.0010"], capture_output=True, text=True)
     assert r.returncode == 0 and "all hold" in r.stdout, r.stderr

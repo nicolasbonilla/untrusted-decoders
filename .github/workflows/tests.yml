@@ -23,3 +23,5 @@ jobs:
           python results/values.py
           python results/values.py --check paper/main.tex
           python results/values.py --check paper/supplement.tex
+          python results/values.py --check paper/extended/main.tex
+          python results/values.py --check paper/extended/supplement.tex

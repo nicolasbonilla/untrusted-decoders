@@ -13,4 +13,4 @@ for (record, d), groups in L.sets().items():
         continue
     r = L.law(groups)
     print("%-18s %2d %10d | %s" % (record, d, r["runs"], "   ".join("%7.2f %6.2f %6.2f  " % (x, q * math.sqrt(x), math.sqrt(x)) for q, x in (r["test"][g] for g in (1, 2, 3)))))
-print("\nThe runs of the other maker's processor are not alike: its noise changes from run to run by a third, and the law holds there near the tie only (Sec. VIII of the paper).")
+print("\nThe runs of the other maker's processor are not alike: its noise changes from run to run by a third, and the law holds there near the tie only (Sec. VII of the paper).")

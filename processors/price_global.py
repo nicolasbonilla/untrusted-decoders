@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 price_global.py -- for the groups of price_final.py: the slope of the calibration as it is usually fitted, ln odds = a x for the whole experiment
-(it falls with the number of cycles), beside the local slope of Theorem S6; and the measured calibration curves
+(it falls with the number of cycles), beside the local slope of Theorem S7; and the measured calibration curves
 P(wrong | |D| = x) of a few lengths against the prediction with one number for all of them.
 
     python price_global.py KEY OUT      (from runs/output)

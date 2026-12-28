@@ -15,8 +15,8 @@ abstract: >-
   the theorems in Lean 4, the odds of the two answers from all explanations, which give the best possible decoder, and the programs from which every number, table and figure of the paper is computed.
 doi: "10.5281/zenodo.25693095"
 repository-code: "https://github.com/nicolasbonilla/untrusted-decoders"
-version: "1.0.0"
-date-released: "2026-12-27"
+version: "1.1.0"
+date-released: "2026-12-28"
 license:
   - "MIT"
   - "CC-BY-4.0"

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-grid_layout.py -- a place for every patch and a list of joinings for every circuit of CNOT gates, by the rules of Theorem S6.  It shows that the theorem covers all such circuits; it does not try to save patches or time.
+grid_layout.py -- a place for every patch and a list of joinings for every circuit of CNOT gates, by the rules of Theorem 8.  It shows that the theorem covers all such circuits; it does not try to save patches or time.
 
 The logical qubits rest at the places (4 i + 1, i + 1).  Neighbours come together for a gate: the upper one moves three places to the left and stands above and to the right of the lower one.  Two places touch both of them, and an
 auxiliary patch in either place makes a CNOT gate in one of the two directions.  An auxiliary patch has the control beside it and the target above or below it; on its other sides stand a patch that is kept in |0>, beside it, and

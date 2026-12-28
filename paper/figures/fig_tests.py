@@ -40,7 +40,6 @@ a.set_xticks([5, 11, 17, 23, 29]); a.set_yticks([1e-15, 1e-12, 1e-9, 1e-6, 1e-3]
 # (b) decoders on critical runs, circuit A, 0.1 %, behind one check with margin 3; (c) the same behind two checks, margins 9 and 3
 LOOK = {"correlated": (GREEN, "s", "correlated matching"), "fast": (PURPLE, "v", "Fast"), "accurate": ("#d6336c", "^", "Accurate")}
 P = sorted((r["d"], r["W.open"][r["margins"].index(3.0)], r["B.open"][r["margins"].index(3.0)]) for r in D0 if r["p"] == 0.001 and r["d"] <= 27)      # every run with |D| = 3 is open, as for the points
-W = night("limit_worth.json")
 Z = sorted((r for r in night("two_read.json") or [] if r["code"] == "ours" and r["p"] == 0.001 and r["d"] % 2), key=lambda r: r["d"])
 N = sorted((r for r in night("two_nets.json") or [] if r["code"] == "ours" and r["p"] == 0.001 and r["d"] % 2), key=lambda r: r["d"])
 KEY = "G9 g3 "
@@ -50,9 +49,6 @@ for ax, q in ((b, P), (c2, TWO)):
     ax.fill_between(x, [z[2] for z in q], [z[1] for z in q], color=ORANGE, alpha=0.13, lw=0, zorder=1)
     ax.plot(x, [z[1] for z in q], color=ORANGE, lw=1.4, zorder=3); ax.plot(x, [z[2] for z in q], color=BLUE, lw=1.4, zorder=3)
     ax.axhline(1, color=INK, lw=1.2, zorder=2)
-    if W:
-        z = sorted((r["d"], 1 / r["matching"]) for r in W if r["code"] == "ours" and r["p"] == 0.001 and r["d"] % 2)
-        ax.plot([v[0] for v in z], [v[1] for v in z], color=INK2, lw=1.0, marker="D", ms=3.2, ls=(0, (1, 1.2)), zorder=4)
 R = night("drawn_read.json")
 if R:
     R = [r for r in R["points"] if r["code"] == "ours" and r["p"] == 0.001 and r["basis"] == "X" and r["T"] == r["d"]]
@@ -81,9 +77,8 @@ for ax, s in ((b, "one check"), (c2, "two checks")):
 b.set_ylabel("Errors / errors of matching"); b.set_yticks([0.01, 0.1, 1, 10, 100], ["0.01", "0.1", "1", "10", "100"]); c2.set_yticks([0.01, 0.1, 1, 10, 100], [""] * 5)
 b.annotate("worst", xy=(P[-1][0], P[-1][1]), xytext=(0, 3), textcoords="offset points", ha="right", va="bottom", fontsize=7)
 b.annotate("all-knowing", xy=(P[-1][0], P[-1][2]), xytext=(0, -3), textcoords="offset points", ha="right", va="top", fontsize=7, linespacing=1.0)
-b.annotate("best possible", xy=(13.8, 0.0113), xytext=(0, 0), textcoords="offset points", ha="right", va="center", fontsize=7)
 c2.annotate("matching", xy=(26.4, 1), xytext=(3, 0), textcoords="offset points", ha="left", va="center", fontsize=7, annotation_clip=False)
-c2.annotate("worst", xy=(TWO[-1][0], TWO[-1][1]), xytext=(4, 1), textcoords="offset points", ha="left", va="center", fontsize=7, annotation_clip=False)
-c2.annotate("all-knowing", xy=(TWO[-1][0], TWO[-1][2]), xytext=(4, -4), textcoords="offset points", ha="left", va="center", fontsize=7, annotation_clip=False)
+c2.text(14.2, 0.30, "worst", ha="left", va="center", fontsize=7)
+c2.text(13.2, 0.0098, "all-knowing", ha="center", va="center", fontsize=7)
 letter(a, "(a)", x=-0.05, y=1.01); letter(b, "(b)", x=-0.05, y=1.01); letter(c2, "(c)", x=0.0, y=1.01)
 save(fig, "fig_tests_try" if TRY else "fig_tests")

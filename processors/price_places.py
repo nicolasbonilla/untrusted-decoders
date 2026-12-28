@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-price_places.py -- the price of an untrusted decoder, place by place, read from experiments of any length (Theorem S6).
+price_places.py -- the price of an untrusted decoder, place by place, read from experiments of any length (Theorem S7).
 
 A long experiment is a row of independent places and its answer is one bit.  Behind a check with margin g let U be the expected number of open places
 and B the expected number of closed places that are wrong.  Exactly, for independent places with small numbers each,

@@ -151,5 +151,5 @@ c.set(xscale="log", yscale="log", xlim=(2e-4, 1.3), ylim=(2e-4, 1.3), xlabel="Er
 c.text(1.1, 0.03, "worst", ha="right", va="center")
 c.text(0.00035, 0.045, "all-knowing", ha="left", va="center")
 c.set_xticks([1e-3, 1e-2, 1e-1, 1]); c.set_yticks([1e-3, 1e-1])
-letter(a, "a", x=-0.09, y=1.0); letter(r2, "b", x=-0.13, y=1.0); letter(b, "c", x=-0.17, y=1.0); letter(c, "d", x=-0.17, y=1.0)
+letter(a, "(a)", x=-0.09, y=1.0); letter(r2, "(b)", x=-0.13, y=1.0); letter(b, "(c)", x=-0.23, y=1.0); letter(c, "(d)", x=-0.23, y=1.0)
 save(fig, "fig_test")

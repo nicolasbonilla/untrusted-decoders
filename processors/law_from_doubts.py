@@ -3,14 +3,14 @@
 """
 law_from_doubts.py -- the law on processors, read from the histograms in doubts.jsonl.gz.  Nothing but the Python language is needed.
 
-    python law_from_doubts.py                   the test of Table II (y against the square root of x), the price at margin 3 and the curve of one more qubit, record by record
-    python law_from_doubts.py --decoders        published decoders alone and behind the check with margin 3 (Table III and the tables of Sec. S6)
+    python law_from_doubts.py                   the test at the edge of the margin (y against the square root of x), the price at margin 3 and the curve of one more qubit, record by record
+    python law_from_doubts.py --decoders        published decoders alone and behind the check with margin 3 (the tables of Sec. S6)
     python law_from_doubts.py --plain           the first table with the weights of the noise model alone: another check, the same law
     python law_from_doubts.py --compare         compares every count with the stored results of the programs that read the runs themselves
 
 What is computed.  D is the doubt with a sign, positive where the reference is right.  With K = Pr(|D| > g) and S = E[sign D; |D| > g] a run of several places loses, per run,
     M = -ln S(0) / 2  (reference),   H = -ln(K S / S(0)) / 2  (what the worst decoder adds),   G = -ln(K S(0) / S) / 2  (what the best one removes);
-these numbers add up over independent places (Theorem S6), so they are summed over the experiments of a set.  y = H / G are the odds among all open places, x = dH / dG the odds at the
+these numbers add up over independent places (Theorem S7), so they are summed over the experiments of a set.  y = H / G are the odds among all open places, x = dH / dG the odds at the
 edge of the margin.  The law: y = sqrt(x), and one more qubit with error rate p leaves 2 sqrt(p (1 - p)) of the errors.  The curve of one more qubit is that of pieces of d cycles
 (place_curve.py); it is divided by this half circle and by Eq. (probit) of the paper, which knows the error rate of such a piece and nothing else.
 """

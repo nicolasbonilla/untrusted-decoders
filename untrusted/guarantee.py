@@ -1,4 +1,4 @@
-"""The proven bound (Theorem 5 of the paper): behind the check EVERY decoder errs with probability at most
+"""The proven bound (Theorem 3 of the paper): behind the check EVERY decoder errs with probability at most
 
     C exp(s g / 2) * T (d + 1) / 2 * r^(d - 2)
 
@@ -10,8 +10,8 @@ come from the certificates in ../certificates; `python certificates/check_all.py
 is the check of the theorem for Stim's circuit: one weight for each of six directions in space and time, and one for each side.
 
 `joint_bound` is the same for joint measurements of logical qubits by lattice surgery, any number of them along a row of such patches: for all outcomes Z Z and all bits Z at the end together
-(Theorem S5; `python certificates/verify_joint.py` verifies the constants).  `grid_bound` is the same for whole
-computations, patches on a grid that are joined in both bases: every circuit of CNOT gates (Theorem S6; `python certificates/verify_grid.py`).
+(Theorem S5 of the extended version, S2 of the paper; `python certificates/verify_joint.py` verifies the constants).  `grid_bound` is the same for whole
+computations, patches on a grid that are joined in both bases: every circuit of CNOT gates (Theorem 8; `python certificates/verify_grid.py`).
 """
 import json
 import math

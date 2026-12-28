@@ -1,0 +1,25 @@
+\begin{table}[tbp]
+\caption{\label{stab:proofs}Statements that a proof assistant has checked, with the names that they have there. All rest on the three standard axioms of the system. \emph{Not} covered: the limits in Proposition~\ref{prop:root}, Theorems~\ref{M-thm:row} and~\ref{M-thm:two}(ii), Lemma~\ref{lem:more}, Lemma~\ref{lem:pieces} for ways $R'$ of more than one mechanism, Theorems~\ref{thm:joint}, \ref{thm:grid} and~\ref{thm:long}, the graph of a definite code, the numbers of the certificates (checked by a program of its own), and the step from the list of kinds of surroundings to codes of every size.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{p{0.47\textwidth}p{0.47\textwidth}}
+statement & name \\
+\colrule
+{\raggedright Theorem~\ref{M-thm:test}, what a test can say about a black box\par} & {\raggedright \texttt{black\_box}, \texttt{no\_test}\par} \\
+{\raggedright mirror symmetry, Eq.~(\ref{M-eq:mirror}), for any number of answers\par} & {\raggedright \texttt{mirror}, \texttt{mirror\_half}\par} \\
+{\raggedright Theorem~\ref{M-thm:exchange}(i), $W\le(1+\Gamma)P$ and $W-P\le\Gamma(P-B)$\par} & {\raggedright \texttt{price}, \texttt{price\_checked}, \texttt{price\_sharp}\par} \\
+{\raggedright Theorem~\ref{M-thm:exchange}(ii), no other rule does better\par} & {\raggedright \texttt{check\_is\_best\_rule}, \texttt{allOrOne\_is\_best}\par} \\
+{\raggedright Theorem~\ref{M-thm:exchange}(iii), no harm to a decoder that sees only $y$\par} & {\raggedright \texttt{check\_harmless}\par} \\
+{\raggedright the same with odds that are known only roughly\par} & {\raggedright \texttt{price\_estimated}, \texttt{check\_harmless\_estimated}\par} \\
+{\raggedright Eq.~(\ref{eq:overlap}), the overlap\par} & {\raggedright \texttt{sqrt\_law}, \texttt{overlap\_eq}\par} \\
+{\raggedright the hyperbola cannot be beaten, for finite codes\par} & {\raggedright \texttt{exchange}, \texttt{frontier}\par} \\
+{\raggedright Theorem~\ref{M-thm:explicit}, every decoder, any code, any weights\par} & {\raggedright \texttt{any\_decoder\_bound\_correlated}, \texttt{any\_decoder\_bound\_weights}\par} \\
+{\raggedright Corollary~\ref{M-cor:line}, $\frac12(\sqrt\Gamma+1/\sqrt\Gamma)$ and the sum over degrees\par} & {\raggedright \texttt{any\_decoder\_bound\_mirror}, \texttt{any\_decoder\_bound\_degree\_mirror}\par} \\
+{\raggedright Theorem~\ref{M-thm:draws}, exact draws and the error of every decoder\par} & {\raggedright \texttt{exact\_draw}, \texttt{kept\_share}, \texttt{decoder\_error\_of\_draws}\par} \\
+{\raggedright Theorem~\ref{M-thm:two}(i), two checks; the last step of (ii)\par} & {\raggedright \texttt{two\_checks}, \texttt{two\_checks\_limit}\par} \\
+{\raggedright paths that need not be counted, for pieces that one mechanism replaces\par} & {\raggedright \texttt{any\_decoder\_bound\_star}\par} \\
+{\raggedright a certificate that remembers the last steps gives a bound\par} & {\raggedright \texttt{Walker.Checked.any\_decoder\_bound}, \texttt{Walker.Checked.circuit\_bound}\par} \\
+{\raggedright one more edge: a single matching is the check; a lie is one more fault\par} & {\raggedright \texttt{one\_more\_edge}, \texttt{lie\_is\_one\_fault}\par} \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}

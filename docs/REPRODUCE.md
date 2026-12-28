@@ -2,13 +2,16 @@
 
 Everything below starts in the root of the repository. Three levels: minutes, hours, and the runs themselves.
 
+There are two texts, the paper (`paper/main.tex`) and its extended version (`paper/extended/main.tex`). Theorems 1 to 8 and Corollary 1 have the same numbers in both. **Numbers with an S are those of the extended version**, in this guide, in the guides of `lean/` and `theory/` and in the programs; its Theorems S4, S5, S6 and S7 are Theorems S1, S2, S3 and S4 in the Supplemental Material of the paper.
+Numbers in the comments of older programs follow version 1.0.0. There Theorems 2 to 6 stood in another order: the present Theorems 2, 3, 4, 5 and 6 were Theorems 4, 5, 6, 2 and 3.
+
 ## 1. Minutes, on a laptop
 
 ```bash
 pip install -r requirements-all.txt
 
 python tests/test_all.py                              # the statements of the paper on small codes, most of them without sampling
-python certificates/check_all.py                      # the 20 certificates of Theorem 5: 2.4 million inequalities between whole numbers
+python certificates/check_all.py                      # the 20 certificates of Theorem 3: 2.4 million inequalities between whole numbers
 python certificates/check_all.py certificates/half    # the four with weights in halves (one check for all sizes)
 python certificates/verify_joint.py                   # the 10 of Theorem S5, joint measurements of logical qubits: 3.5 million
 python certificates/verify_grid.py                    # the 16 of Theorem S6, circuits of logical CNOT gates: 26.8 million, some minutes
@@ -18,11 +21,12 @@ python processors/law_from_doubts.py --compare        # 5896 counts of the proce
 python processors/doubt_shape.py processors/doubt_shape.json   # the law of the gaps near the tie, from the same histograms (Fig. S2)
 python processors/place_curve.py processors/place_curve.json   # what one more qubit is worth, piece by piece of d cycles, from the same histograms
 python results/values.py                              # every number of the text, from the stored results
-python results/values.py --check paper/main.tex       # ... against the text; the same for paper/supplement.tex
+python results/values.py --check paper/main.tex       # ... against the text; the same for paper/supplement.tex and for the two files in paper/extended/
 python paper/make_tables.py                           # the tables
+python paper/short_tables.py                          # those of the paper that are a part of a table of the extended version
 python paper/expectations.py                          # what was written down before the runs against what came
 python paper/figures/fig_critical.py                  # the figures: every program of this folder makes one
-cd paper && sh build.sh main && sh build.sh supplement    # the text (needs LaTeX)
+cd paper && sh build.sh main && sh build.sh supplement    # the text (needs LaTeX); in paper/extended/ the same for the extended version
 ```
 
 In the source of the paper a number is written `\val{key}{text}`; the key is an entry of `results/values.json`, and `results/values.py` says how it is computed.
@@ -42,13 +46,13 @@ Run these in `theory/`.
 | `bound/low_noise.json`, `bound/low_noise_test.json` | `python low_noise.py bound/low_noise.json`, `python low_noise.py --test bound/low_noise_test.json` | Theorem S3: chains of faults in square codes, tested against all small sets of faults |
 | `one_edge.json` | `python one_edge.py .. one_edge.json` | the check as one more edge: the same answers as two matchings, and its time |
 | `one_row.json`, `one_row_places.json` | `python one_row.py .. one_row.json`, `python one_row_places.py .. one_row_places.json` | long runs: the final answer, the running answer or the whole correction checked |
-| `row_check.json` | `python row_check.py row_check.json` | conditions of Theorem 3 for strips of the surface code |
+| `row_check.json` | `python row_check.py row_check.json` | conditions of Theorem 6 for strips of the surface code |
 | `two_checks_rows.json`, `two_checks_perfect.json`, `two_checks_tables.json`, `two_checks_random.json` | `python two_checks_row.py rows two_checks_rows.json`, `python two_checks_row.py perfect two_checks_perfect.json 4000 10`, `python two_checks_row.py tables two_checks_tables.json`, `python two_checks_row.py random two_checks_random.json` | Theorem 7: its conditions in strips of the surface code, how fast the better judge wins, wrong tables in both checks, its inequality on small codes |
 | `two_checks_low_noise.json` | `python two_checks_low_noise.py two_checks_low_noise.json 11` (a minute) | Theorem 7(iii): what its proof asks of the two circuits |
 | `doubtful_sets.json` | for `A X` with seed 11 and `B Z` with seed 12: `python doubtful_sets.py doubtful_sets.json A X D DRAWS 11 along` with D, DRAWS = 3, 0; 5, 80000; 7, 120000; 9, 160000; 11, 160000; 13, 200000; for `B X` with seed 13 up to distance 7 (numba; about three hours; distance 3 takes seconds) | the limit of zero noise at distances 3 to 13: two checks (Theorem S3) and what matching loses |
 | `long_codes.jsonl` | `python long_codes.py CODE d m T p CHECK N BATCHES SEED OUT.jsonl`, once for each line of the file | strips with up to 81 columns |
 | `bound/price_exact.jsonl`, `bound/price_exact_color.jsonl` | `python price_exact.py d p SPREAD SHOTS SEED OUT.jsonl`, and the same with `price_exact_color.py` | exact odds of square codes |
-| `bound/finite_ways.jsonl`, `strip_ways.jsonl`, `finite_whole.jsonl`, `strip_whole.jsonl` | `python recompute_ways.py WORKERS`; the largest sizes: runs `law-waves` | the sums of Theorem 4 |
+| `bound/finite_ways.jsonl`, `strip_ways.jsonl`, `finite_whole.jsonl`, `strip_whole.jsonl` | `python recompute_ways.py WORKERS`; the largest sizes: runs `law-waves` | the sums of Theorem 2 |
 | `bound/same_ways.jsonl` | `python same_check.py TABLE d BASIS p MARGIN ...`, once for each line | the same with the weights of one certificate |
 | `bound/other_rates.jsonl` | `python other_rates.py bound/other_rates.jsonl BASIS p f d`, once for each line | the same if all faults are `f` times as likely as the check assumes, for margins up to 12 |
 | `bound/rule_test.json` | `python ../certificates/test_rule.py CERTIFICATE.json CIRCUIT BASIS D T SHOTS BOOST SEED`, `python check_ways.py` | what the proof forbids does not occur on real wrong paths |
@@ -89,7 +93,7 @@ For the circuits of CNOT gates `python certificates/grid_kinds.py certificates/g
 | `ladder_read.json`, `half_circle_ladder.json`, `ladder_window.json`, `law_curves.json` | `law-ladder-a1` to `-a5`, `-b1` to `-b3`, `-c1` to `-c4` | `python ladder_read.py ladder_read.json ../runs/output/law-ladder-*/*_ladder.json`, and the same with `half_circle_ladder.py`, `ladder_window.py` (the two conditions of Theorem S1(iv)) and `law_curves.py` (Fig. 1) |
 | `ladder_spoiled.json` | `law-spoil-1` to `-5` | `python ladder_spoiled.py ladder_spoiled.json ../runs/output/law-spoil-*/*_ladder.json`: the check with a table that is wrong on purpose |
 | `typical_records.json` | none, it samples | `python typical_records.py typical_records.json ../runs ours:5:0.001:2000:9 ours:7:0.001:1000:9 ours:9:0.001:400:9 ours:13:0.001:200:9`: how unlikely the record of an ordinary run is (Sec. II) |
-| `draw_read.json` | `law-draw-a1`, `-a2`, `-b1` | `python draw_read.py draw_read.json ../runs/output/law-draw-*/*_exact.json`: exact draws (Theorem 6) down to 1.5 failures in 10¹⁸ runs |
+| `draw_read.json` | `law-draw-a1`, `-a2`, `-b1` | `python draw_read.py draw_read.json ../runs/output/law-draw-*/*_exact.json`: exact draws (Theorem 4) down to 1.5 failures in 10¹⁸ runs |
 | `draw_checks.json` | none | `python draw_checks.py draw_checks.json`: the draws against sums over all sets of faults, against counting, and against the sampler of the circuit |
 | `draw_histograms.json` | none, it samples | `python draw_histograms.py draw_histograms.json`: the histogram of the drawn gaps at distance 3 against the list of all sets of up to six faults |
 | `distance_law.json` | `law-draw-*`, `law-ladder-*` | `python distance_law.py distance_law.json draw_read.json ../theory/bound/finite_ways.jsonl ladder_read.json`: how the errors of matching fall with the distance |

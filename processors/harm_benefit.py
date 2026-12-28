@@ -4,7 +4,7 @@
 harm_benefit.py -- harm = errors that a liar behind the check can add (W - P), benefit = errors that a perfect adviser could remove (P - B).
 For one answer bit and the odds D of the right answer: harm = Pr(0 < D < g), benefit = Pr(-g < D < 0), and the mirror symmetry
 f(-x) = exp(-a x) f(x) gives  1 <= harm/benefit <= exp(a g)  always, and exp(a g / 2) (the geometric mean) when the even part of the law is
-flat over the margin.  Test without any fit: s(g) = 2 ln(harm/benefit) / g must not depend on g.  Per place, as in Theorem S6.
+flat over the margin.  Test without any fit: s(g) = 2 ln(harm/benefit) / g must not depend on g.  Per place, as in Theorem S7.
 
     python harm_benefit.py OUT        (from processors)
 """
